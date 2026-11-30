@@ -1,17 +1,22 @@
 {
  "name": "Soundtracks",
  "tag": "soundtrack",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
+  {
+   "title": "Skyfall",
+   "artist": "Adele",
+   "year": 2012
+  },
   {
    "title": "This is Halloween",
    "artist": "Danny Elfman",
    "year": 1996
   },
   {
-   "title": "Skyfall",
-   "artist": "Adele",
-   "year": 2012
+   "title": "Duvet",
+   "artist": "bôa",
+   "year": 1998
   },
   {
    "title": "A Thousand Years",
@@ -19,14 +24,14 @@
    "year": 2011
   },
   {
-   "title": "Decode",
-   "artist": "Paramore",
-   "year": 2008
-  },
-  {
    "title": "Cornfield Chase",
    "artist": "Hans Zimmer",
    "year": 2014
+  },
+  {
+   "title": "Decode",
+   "artist": "Paramore",
+   "year": 2008
   },
   {
    "title": "Scotty Doesn't Know",
@@ -34,19 +39,14 @@
    "year": 2004
   },
   {
+   "title": "Ghostbusters",
+   "artist": "Ray Parker Jr.",
+   "year": 1984
+  },
+  {
    "title": "I'll Make a Man Out of You",
    "artist": "Donny Osmond",
    "year": 2001
-  },
-  {
-   "title": "Jack's Lament",
-   "artist": "Danny Elfman",
-   "year": 1993
-  },
-  {
-   "title": "Possibility",
-   "artist": "Lykke Li",
-   "year": 2009
   },
   {
    "title": "Shallow",
@@ -59,6 +59,11 @@
    "year": 2011
   },
   {
+   "title": "Possibility",
+   "artist": "Lykke Li",
+   "year": 2009
+  },
+  {
    "title": "Theme of Laura",
    "artist": "Akira Yamaoka",
    "year": 2001
@@ -69,24 +74,14 @@
    "year": 1998
   },
   {
-   "title": "Chick Habit",
-   "artist": "April March",
-   "year": 1995
-  },
-  {
    "title": "Time",
    "artist": "Hans Zimmer",
    "year": 1993
   },
   {
-   "title": "Halloween Theme",
-   "artist": "John Carpenter",
-   "year": 1998
-  },
-  {
-   "title": "Holding Out For A Hero",
-   "artist": "Frou Frou",
-   "year": 2004
+   "title": "Chick Habit",
+   "artist": "April March",
+   "year": 1995
   },
   {
    "title": "Life Is a Highway",
@@ -94,19 +89,24 @@
    "year": 2006
   },
   {
-   "title": "What's This?",
-   "artist": "Danny Elfman",
-   "year": 1988
-  },
-  {
    "title": "See You Again (feat. Charlie Puth)",
    "artist": "Wiz Khalifa",
    "year": 2015
   },
   {
-   "title": "Far From Any Road",
-   "artist": "The Handsome Family",
-   "year": 2003
+   "title": "Holding Out For A Hero",
+   "artist": "Frou Frou",
+   "year": 2004
+  },
+  {
+   "title": "Sweet Transvestite",
+   "artist": "Tim Curry",
+   "year": 1973
+  },
+  {
+   "title": "Piledriver Waltz",
+   "artist": "Alex Turner",
+   "year": 2011
   },
   {
    "title": "Falling",
@@ -124,14 +124,19 @@
    "year": 1999
   },
   {
+   "title": "Talk Show Host",
+   "artist": "Radiohead",
+   "year": 1996
+  },
+  {
+   "title": "Far From Any Road",
+   "artist": "The Handsome Family",
+   "year": 2003
+  },
+  {
    "title": "Bang Bang (My Baby Shot Me Down)",
    "artist": "Nancy Sinatra",
    "year": 1966
-  },
-  {
-   "title": "Piledriver Waltz",
-   "artist": "Alex Turner",
-   "year": 2011
   },
   {
    "title": "Girl, You'll Be a Woman Soon",
@@ -139,13 +144,23 @@
    "year": 1992
   },
   {
-   "title": "Talk Show Host",
-   "artist": "Radiohead",
-   "year": 1996
+   "title": "Now We Are Free",
+   "artist": "Hans Zimmer",
+   "year": 2001
   },
   {
-   "title": "Sis puella magica!",
-   "artist": "梶浦由記",
+   "title": "Jack's Lament",
+   "artist": "Danny Elfman",
+   "year": 1993
+  },
+  {
+   "title": "Sally's Song",
+   "artist": "Catherine O'Hara",
+   "year": 1993
+  },
+  {
+   "title": "From Past to Present",
+   "artist": "Jeremy Soule",
    "year": 2011
   },
   {
@@ -154,24 +169,9 @@
    "year": 2010
   },
   {
-   "title": "Now We Are Free",
-   "artist": "Hans Zimmer",
-   "year": 2001
-  },
-  {
-   "title": "Accidentally in Love",
-   "artist": "Counting Crows",
-   "year": 2003
-  },
-  {
-   "title": "It Will Rain",
-   "artist": "Bruno Mars",
+   "title": "Sis puella magica!",
+   "artist": "梶浦由記",
    "year": 2011
-  },
-  {
-   "title": "Concerning Hobbits",
-   "artist": "Howard Shore",
-   "year": 2001
   },
   {
    "title": "Yellow Flicker Beat",
@@ -179,13 +179,43 @@
    "year": 2014
   },
   {
-   "title": "Burn",
-   "artist": "The Cure",
-   "year": 1994
+   "title": "Concerning Hobbits",
+   "artist": "Howard Shore",
+   "year": 2001
   },
   {
-   "title": "From Past to Present",
-   "artist": "Jeremy Soule",
+   "title": "A World of Madness",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "It Will Rain",
+   "artist": "Bruno Mars",
+   "year": 2011
+  },
+  {
+   "title": "Accidentally in Love",
+   "artist": "Counting Crows",
+   "year": 2003
+  },
+  {
+   "title": "Glass in the Park",
+   "artist": "Alex Turner",
+   "year": 2011
+  },
+  {
+   "title": "Immortals",
+   "artist": "Fall Out Boy",
+   "year": 2014
+  },
+  {
+   "title": "You're Not Here",
+   "artist": "Akira Yamaoka",
+   "year": 2004
+  },
+  {
+   "title": "Lily's Theme",
+   "artist": "Alexandre Desplat",
    "year": 2011
   },
   {
@@ -194,44 +224,9 @@
    "year": 2008
   },
   {
-   "title": "You're Not Here",
-   "artist": "Akira Yamaoka",
-   "year": 2004
-  },
-  {
-   "title": "Immortals",
-   "artist": "Fall Out Boy",
-   "year": 2014
-  },
-  {
-   "title": "Glass in the Park",
-   "artist": "Alex Turner",
-   "year": 2011
-  },
-  {
-   "title": "White Noiz",
-   "artist": "Akira Yamaoka",
-   "year": 2001
-  },
-  {
-   "title": "The Phantom of the Opera",
-   "artist": "Andrew Lloyd Webber",
-   "year": 1987
-  },
-  {
-   "title": "Lily's Theme",
-   "artist": "Alexandre Desplat",
-   "year": 2011
-  },
-  {
    "title": "Married Life",
    "artist": "Michael Giacchino",
    "year": 2008
-  },
-  {
-   "title": "Real Gone",
-   "artist": "Sheryl Crow",
-   "year": 2006
   },
   {
    "title": "In the House - In a Heartbeat",
@@ -239,14 +234,29 @@
    "year": 2002
   },
   {
-   "title": "I Won't Say (I'm In Love)",
-   "artist": "Susan Egan",
-   "year": 2001
-  },
-  {
    "title": "Mad World",
    "artist": "Gary Jules",
    "year": 2003
+  },
+  {
+   "title": "White Noiz",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Real Gone",
+   "artist": "Sheryl Crow",
+   "year": 2006
+  },
+  {
+   "title": "What's This?",
+   "artist": "Danny Elfman",
+   "year": 1988
+  },
+  {
+   "title": "Burn",
+   "artist": "The Cure",
+   "year": 1994
   },
   {
    "title": "Dumbledore's Farewell",
@@ -259,29 +269,14 @@
    "year": 2009
   },
   {
-   "title": "Reflection",
-   "artist": "Lea Salonga",
-   "year": 1998
+   "title": "Scarface (Push It To The Limit)",
+   "artist": "Paul Engemann",
+   "year": 1983
   },
   {
-   "title": "Twin Peaks Theme",
-   "artist": "Angelo Badalamenti",
-   "year": 1990
-  },
-  {
-   "title": "Main Titles",
-   "artist": "Danny Elfman",
-   "year": 1988
-  },
-  {
-   "title": "Hearing Damage",
-   "artist": "Thom Yorke",
-   "year": 2009
-  },
-  {
-   "title": "Null Moon",
-   "artist": "Akira Yamaoka",
-   "year": 2001
+   "title": "The Phantom of the Opera",
+   "artist": "Andrew Lloyd Webber",
+   "year": 1987
   },
   {
    "title": "Promise",
@@ -289,24 +284,54 @@
    "year": 2001
   },
   {
-   "title": "Exploration",
-   "artist": "Bruno Coulais",
+   "title": "I Won't Say (I'm In Love)",
+   "artist": "Susan Egan",
+   "year": 2001
+  },
+  {
+   "title": "Turning Page",
+   "artist": "Sleeping at Last",
+   "year": 2011
+  },
+  {
+   "title": "Reflection",
+   "artist": "Lea Salonga",
+   "year": 1998
+  },
+  {
+   "title": "Null Moon",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Love Theme",
+   "artist": "Vangelis",
+   "year": 1989
+  },
+  {
+   "title": "Hearing Damage",
+   "artist": "Thom Yorke",
    "year": 2009
   },
   {
-   "title": "Hot Patootie - Bless My Soul",
-   "artist": "Meat Loaf",
-   "year": 1995
+   "title": "Dragonborn",
+   "artist": "Jeremy Soule",
+   "year": 2011
   },
   {
-   "title": "Scarface (Push It To The Limit)",
-   "artist": "Paul Engemann",
-   "year": 1983
+   "title": "Twin Peaks Theme",
+   "artist": "Angelo Badalamenti",
+   "year": 1990
   },
   {
-   "title": "Heaven's Night",
-   "artist": "Akira Yamaoka",
-   "year": 2001
+   "title": "The Streets of Whiterun",
+   "artist": "Jeremy Soule",
+   "year": 2011
+  },
+  {
+   "title": "Lujon",
+   "artist": "Henry Mancini",
+   "year": 1961
   },
   {
    "title": "Comptine d'un autre été, L'Après-midi",
@@ -314,9 +339,24 @@
    "year": 2019
   },
   {
-   "title": "Love Theme",
-   "artist": "Vangelis",
-   "year": 1989
+   "title": "Heaven's Night",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Hiding Tonight",
+   "artist": "Alex Turner",
+   "year": 2011
+  },
+  {
+   "title": "Halloween Theme",
+   "artist": "John Carpenter",
+   "year": 1998
+  },
+  {
+   "title": "It's Hard to Get Around the Wind",
+   "artist": "Alex Turner",
+   "year": 2011
   },
   {
    "title": "Anyone Else But You",
@@ -329,14 +369,14 @@
    "year": 2009
   },
   {
-   "title": "Dragonborn",
-   "artist": "Jeremy Soule",
-   "year": 2011
+   "title": "Hedwig's Theme",
+   "artist": "John Williams",
+   "year": 2001
   },
   {
-   "title": "May It Be",
-   "artist": "Enya",
-   "year": 2001
+   "title": "Always See Your Face",
+   "artist": "Love",
+   "year": 1969
   },
   {
    "title": "Into the Night",
@@ -349,8 +389,8 @@
    "year": 1984
   },
   {
-   "title": "Ezio's Family",
-   "artist": "Jesper Kyd",
+   "title": "Exploration",
+   "artist": "Bruno Coulais",
    "year": 2009
   },
   {
@@ -359,14 +399,39 @@
    "year": 2001
   },
   {
+   "title": "Ezio's Family",
+   "artist": "Jesper Kyd",
+   "year": 2009
+  },
+  {
+   "title": "May It Be",
+   "artist": "Enya",
+   "year": 2001
+  },
+  {
+   "title": "Society",
+   "artist": "Eddie Vedder",
+   "year": 2005
+  },
+  {
    "title": "Golden",
    "artist": "HUNTR/X",
    "year": 2026
   },
   {
-   "title": "Double Trouble",
-   "artist": "John Williams",
-   "year": 2004
+   "title": "Eye of the Tiger",
+   "artist": "Survivor",
+   "year": 1982
+  },
+  {
+   "title": "Full Moon",
+   "artist": "The Black Ghosts",
+   "year": 2007
+  },
+  {
+   "title": "Evenstar",
+   "artist": "Howard Shore",
+   "year": 2009
   },
   {
    "title": "The Imperial March (Darth Vader's Theme)",
@@ -374,8 +439,143 @@
    "year": 1980
   },
   {
+   "title": "One More Kiss, Dear",
+   "artist": "Vangelis",
+   "year": 1994
+  },
+  {
+   "title": "Forest",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Hot Patootie - Bless My Soul",
+   "artist": "Meat Loaf",
+   "year": 1995
+  },
+  {
    "title": "Le festin",
    "artist": "Camille",
+   "year": 2007
+  },
+  {
+   "title": "Blade Runner Blues",
+   "artist": "Vangelis",
+   "year": 1993
+  },
+  {
+   "title": "Anakin vs. Obi-Wan",
+   "artist": "John Williams",
+   "year": 2005
+  },
+  {
+   "title": "Theme from Jurassic Park",
+   "artist": "John Williams",
+   "year": 1993
+  },
+  {
+   "title": "You've Got A Friend In Me",
+   "artist": "Randy Newman",
+   "year": 1995
+  },
+  {
+   "title": "What It Sounds Like",
+   "artist": "HUNTR/X",
+   "year": 2025
+  },
+  {
+   "title": "Colors of the Wind",
+   "artist": "Judy Kuhn",
+   "year": 1995
+  },
+  {
+   "title": "Extreme Ways",
+   "artist": "Moby",
+   "year": 2002
+  },
+  {
+   "title": "Love Psalm",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Lux Aeterna",
+   "artist": "Clint Mansell",
+   "year": 2000
+  },
+  {
+   "title": "Leaving Hogwarts",
+   "artist": "John Williams",
+   "year": 2001
+  },
+  {
+   "title": "The Batman Theme",
+   "artist": "Danny Elfman",
+   "year": 1989
+  },
+  {
+   "title": "The Son of Flynn",
+   "artist": "Daft Punk",
+   "year": 2010
+  },
+  {
+   "title": "Davy Jones",
+   "artist": "Hans Zimmer",
+   "year": 2006
+  },
+  {
+   "title": "Ice Dance",
+   "artist": "Danny Elfman",
+   "year": 1990
+  },
+  {
+   "title": "Jack Sparrow",
+   "artist": "Hans Zimmer",
+   "year": 2006
+  },
+  {
+   "title": "Eyes on Fire",
+   "artist": "Blue Foundation",
+   "year": 2007
+  },
+  {
+   "title": "American Beauty",
+   "artist": "Thomas Newman",
+   "year": 2000
+  },
+  {
+   "title": "The Call",
+   "artist": "Regina Spektor",
+   "year": 2008
+  },
+  {
+   "title": "sans.",
+   "artist": "Toby Fox",
+   "year": 2015
+  },
+  {
+   "title": "La Valse d'Amélie",
+   "artist": "Yann Tiersen",
+   "year": 2001
+  },
+  {
+   "title": "Dream Is Collapsing",
+   "artist": "Hans Zimmer",
+   "year": 2010
+  },
+  {
+   "title": "Lose Yourself",
+   "artist": "Eminem",
+   "year": 2002
+  },
+  {
+   "title": "Main Titles",
+   "artist": "Danny Elfman",
+   "year": 1988
+  },
+  {
+   "title": "Arrival to Earth",
+   "artist": "Steve Jablonsky",
    "year": 2007
   },
   {
@@ -384,88 +584,78 @@
    "year": 1975
   },
   {
-   "title": "It's Hard to Get Around the Wind",
-   "artist": "Alex Turner",
-   "year": 2011
+   "title": "Memories of Green",
+   "artist": "Vangelis",
+   "year": 1980
   },
   {
-   "title": "Forest",
-   "artist": "Akira Yamaoka",
-   "year": 2001
-  },
-  {
-   "title": "Suspiria",
-   "artist": "Goblin",
-   "year": 1977
-  },
-  {
-   "title": "Theme from Jurassic Park",
-   "artist": "John Williams",
+   "title": "Poor Jack",
+   "artist": "Danny Elfman",
    "year": 1993
   },
   {
-   "title": "Remains of the Day",
-   "artist": "Danny Elfman",
-   "year": 2005
+   "title": "Misty Mountains",
+   "artist": "Richard Armitage",
+   "year": 2012
   },
   {
-   "title": "Eyes on Fire",
-   "artist": "Blue Foundation",
-   "year": 2007
+   "title": "Garbage Truck",
+   "artist": "Sex Bob-Omb",
+   "year": 2010
   },
   {
-   "title": "Prologue",
-   "artist": "John Williams",
-   "year": 1989
-  },
-  {
-   "title": "You've Got A Friend In Me",
-   "artist": "Randy Newman",
-   "year": 1995
-  },
-  {
-   "title": "Leaving Hogwarts",
-   "artist": "John Williams",
-   "year": 2001
-  },
-  {
-   "title": "Extreme Ways",
-   "artist": "Moby",
-   "year": 2002
-  },
-  {
-   "title": "Society",
-   "artist": "Eddie Vedder",
-   "year": 2005
-  },
-  {
-   "title": "The Son of Flynn",
+   "title": "Derezzed",
    "artist": "Daft Punk",
    "year": 2010
   },
   {
-   "title": "Nabbed",
-   "artist": "Danny Elfman",
-   "year": 1993
-  },
-  {
-   "title": "Victor's Piano Solo",
-   "artist": "Danny Elfman",
-   "year": 2005
-  },
-  {
-   "title": "Ice Dance",
-   "artist": "Danny Elfman",
-   "year": 1990
-  },
-  {
-   "title": "Evenstar",
+   "title": "Many Meetings",
    "artist": "Howard Shore",
-   "year": 2009
+   "year": 2001
   },
   {
-   "title": "The Batman Theme",
-   "artist": "Danny Elfman",
+   "title": "New World",
+   "artist": "Björk",
+   "year": 2000
+  },
+  {
+   "title": "Wait for Me",
+   "artist": "Vangelis",
+   "year": 1994
+  },
+  {
+   "title": "A Window to the Past",
+   "artist": "John Williams",
+   "year": 2004
+  },
+  {
+   "title": "Honor Him",
+   "artist": "Hans Zimmer",
+   "year": 2000
+  },
+  {
+   "title": "Magdalene",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "The Reverse Will",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "The Grid",
+   "artist": "Daft Punk",
+   "year": 2010
+  },
+  {
+   "title": "Moon River",
+   "artist": "Henry Mancini",
+   "year": 1964
+  },
+  {
+   "title": "Prologue",
+   "artist": "John Williams",
    "year": 1989
   },
   {
@@ -474,79 +664,14 @@
    "year": 1971
   },
   {
-   "title": "Love Psalm",
-   "artist": "Akira Yamaoka",
-   "year": 2001
+   "title": "Lost Stars",
+   "artist": "Adam Levine",
+   "year": 2014
   },
   {
-   "title": "Colors of the Wind",
-   "artist": "Judy Kuhn",
-   "year": 1995
-  },
-  {
-   "title": "Jack Sparrow",
-   "artist": "Hans Zimmer",
-   "year": 2006
-  },
-  {
-   "title": "Anakin vs. Obi-Wan",
-   "artist": "John Williams",
+   "title": "Hard Sun",
+   "artist": "Eddie Vedder",
    "year": 2005
-  },
-  {
-   "title": "The Call",
-   "artist": "Regina Spektor",
-   "year": 2008
-  },
-  {
-   "title": "The Grid",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "Christmas Eve Montage",
-   "artist": "Danny Elfman",
-   "year": 1993
-  },
-  {
-   "title": "To the Rescue",
-   "artist": "Danny Elfman",
-   "year": 1989
-  },
-  {
-   "title": "Blade Runner Blues",
-   "artist": "Vangelis",
-   "year": 1993
-  },
-  {
-   "title": "American Beauty",
-   "artist": "Thomas Newman",
-   "year": 2000
-  },
-  {
-   "title": "Arrival to Earth",
-   "artist": "Steve Jablonsky",
-   "year": 2007
-  },
-  {
-   "title": "Davy Jones",
-   "artist": "Hans Zimmer",
-   "year": 2006
-  },
-  {
-   "title": "Derezzed",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "Lux Aeterna",
-   "artist": "Clint Mansell",
-   "year": 2000
-  },
-  {
-   "title": "Lose Yourself",
-   "artist": "Eminem",
-   "year": 2002
   },
   {
    "title": "I Like To Move It",
@@ -554,22 +679,142 @@
    "year": 2008
   },
   {
-   "title": "Dream Is Collapsing",
+   "title": "This Is Berk",
+   "artist": "John Powell",
+   "year": 2010
+  },
+  {
+   "title": "Cantina Band",
+   "artist": "John Williams",
+   "year": 1997
+  },
+  {
+   "title": "Simple and Clean",
+   "artist": "宇多田ヒカル",
+   "year": 2003
+  },
+  {
+   "title": "Hopelessly Devoted To You",
+   "artist": "Olivia Newton-John",
+   "year": 1978
+  },
+  {
+   "title": "I'm On My Way",
+   "artist": "The Proclaimers",
+   "year": 1988
+  },
+  {
+   "title": "Over the Rainbow",
+   "artist": "Judy Garland",
+   "year": 1939
+  },
+  {
+   "title": "Rachel's Song",
+   "artist": "Vangelis",
+   "year": 1994
+  },
+  {
+   "title": "Within You",
+   "artist": "David Bowie",
+   "year": 1986
+  },
+  {
+   "title": "Goodnight Moon",
+   "artist": "Shivaree",
+   "year": 1999
+  },
+  {
+   "title": "S.T.A.Y.",
    "artist": "Hans Zimmer",
-   "year": 2010
+   "year": 1994
   },
   {
-   "title": "Garbage Truck",
-   "artist": "Sex Bob-Omb",
-   "year": 2010
+   "title": "Blush Response",
+   "artist": "Vangelis",
+   "year": 1994
   },
   {
-   "title": "Half Remembered Dream",
-   "artist": "Hans Zimmer",
-   "year": 2010
+   "title": "Anakin's Betrayal",
+   "artist": "John Williams",
+   "year": 2026
   },
   {
-   "title": "Magdalene",
+   "title": "Tears in Rain",
+   "artist": "Vangelis",
+   "year": 1993
+  },
+  {
+   "title": "Golgotha Tenement Blues",
+   "artist": "Machines of Loving Grace",
+   "year": 1994
+  },
+  {
+   "title": "Victor's Piano Solo",
+   "artist": "Danny Elfman",
+   "year": 2005
+  },
+  {
+   "title": "Theme From Taxi Driver",
+   "artist": "Bernard Herrmann",
+   "year": 1976
+  },
+  {
+   "title": "All I Want Is You",
+   "artist": "Barry Louis Polisar",
+   "year": 1977
+  },
+  {
+   "title": "The Day of Night",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Double Trouble",
+   "artist": "John Williams",
+   "year": 2004
+  },
+  {
+   "title": "You're the Best",
+   "artist": "Joe Esposito",
+   "year": 1995
+  },
+  {
+   "title": "Clockwork Little Happiness",
+   "artist": "Akira Yamaoka",
+   "year": 2003
+  },
+  {
+   "title": "Go The Distance",
+   "artist": "Roger Bart",
+   "year": 1996
+  },
+  {
+   "title": "I Can Make You a Man",
+   "artist": "Tim Curry",
+   "year": 1975
+  },
+  {
+   "title": "The Sixth Station",
+   "artist": "久石譲",
+   "year": 2002
+  },
+  {
+   "title": "Main Titles",
+   "artist": "Vangelis",
+   "year": 1963
+  },
+  {
+   "title": "That Thing You Do!",
+   "artist": "The Wonders",
+   "year": 1996
+  },
+  {
+   "title": "She",
+   "artist": "Elvis Costello",
+   "year": 1999
+  },
+  {
+   "title": "Ashes and Ghost",
    "artist": "Akira Yamaoka",
    "year": 2001
   },
@@ -579,124 +824,49 @@
    "year": 2005
   },
   {
-   "title": "Within You",
-   "artist": "David Bowie",
-   "year": 1986
+   "title": "The Riders of Rohan",
+   "artist": "Howard Shore",
+   "year": 2002
   },
   {
-   "title": "Many Meetings",
+   "title": "The Bridge of Khazad Dum",
    "artist": "Howard Shore",
    "year": 2001
   },
   {
-   "title": "Memories of Green",
-   "artist": "Vangelis",
-   "year": 1980
-  },
-  {
-   "title": "Moon River",
-   "artist": "Henry Mancini",
-   "year": 1964
-  },
-  {
-   "title": "Over at the Frankenstein Place",
-   "artist": "Richard O'Brien",
-   "year": 1973
-  },
-  {
-   "title": "Over the Rainbow",
-   "artist": "Judy Garland",
-   "year": 1939
-  },
-  {
-   "title": "You're the Best",
-   "artist": "Joe Esposito",
-   "year": 1995
-  },
-  {
-   "title": "Simple and Clean",
-   "artist": "宇多田ヒカル",
-   "year": 2003
-  },
-  {
-   "title": "Wait for Me",
-   "artist": "Vangelis",
-   "year": 1994
-  },
-  {
-   "title": "This Is Berk",
-   "artist": "John Powell",
-   "year": 2010
-  },
-  {
-   "title": "A Window to the Past",
-   "artist": "John Williams",
+   "title": "Your Rain",
+   "artist": "Akira Yamaoka",
    "year": 2004
   },
   {
-   "title": "Hard Sun",
-   "artist": "Eddie Vedder",
-   "year": 2005
+   "title": "I Will Always Love You",
+   "artist": "Whitney Houston",
+   "year": 1992
   },
   {
-   "title": "Lost Stars",
-   "artist": "Adam Levine",
-   "year": 2014
+   "title": "One Summer's Day",
+   "artist": "久石譲",
+   "year": 2002
   },
   {
-   "title": "Goodnight Moon",
-   "artist": "Shivaree",
-   "year": 1999
+   "title": "Conquest of Paradise",
+   "artist": "Vangelis",
+   "year": 1992
+  },
+  {
+   "title": "Breath of Life",
+   "artist": "Florence + the Machine",
+   "year": 2011
+  },
+  {
+   "title": "This Magic Moment",
+   "artist": "Lou Reed",
+   "year": 1995
   },
   {
    "title": "Maniac",
    "artist": "Michael Sembello",
    "year": 1983
-  },
-  {
-   "title": "I'm On My Way",
-   "artist": "The Proclaimers",
-   "year": 1988
-  },
-  {
-   "title": "New World",
-   "artist": "Björk",
-   "year": 2000
-  },
-  {
-   "title": "That Thing You Do!",
-   "artist": "The Wonders",
-   "year": 1996
-  },
-  {
-   "title": "Sally's Song",
-   "artist": "Amy Lee",
-   "year": 2008
-  },
-  {
-   "title": "Golgotha Tenement Blues",
-   "artist": "Machines of Loving Grace",
-   "year": 1994
-  },
-  {
-   "title": "Rachel's Song",
-   "artist": "Vangelis",
-   "year": 1994
-  },
-  {
-   "title": "All I Want Is You",
-   "artist": "Barry Louis Polisar",
-   "year": 1977
-  },
-  {
-   "title": "S.T.A.Y.",
-   "artist": "Hans Zimmer",
-   "year": 1994
-  },
-  {
-   "title": "The Day of Night",
-   "artist": "Akira Yamaoka",
-   "year": 2001
   },
   {
    "title": "Chilly Down",
@@ -709,9 +879,19 @@
    "year": 2010
   },
   {
-   "title": "Ashes and Ghost",
-   "artist": "Akira Yamaoka",
+   "title": "Hallelujah",
+   "artist": "Rufus Wainwright",
    "year": 2001
+  },
+  {
+   "title": "You'll Be In My Heart",
+   "artist": "Phil Collins",
+   "year": 1999
+  },
+  {
+   "title": "Little Green Bag",
+   "artist": "George Baker Selection",
+   "year": 1969
   },
   {
    "title": "Underground",
@@ -719,44 +899,59 @@
    "year": 1986
   },
   {
-   "title": "Breath of Life",
-   "artist": "Florence + the Machine",
-   "year": 2011
+   "title": "Long Nights",
+   "artist": "Eddie Vedder",
+   "year": 2007
   },
   {
-   "title": "Hopelessly Devoted To You",
-   "artist": "Olivia Newton-John",
-   "year": 1978
-  },
-  {
-   "title": "Tears in Rain",
-   "artist": "Vangelis",
-   "year": 1993
-  },
-  {
-   "title": "Main Titles",
-   "artist": "Vangelis",
-   "year": 1963
-  },
-  {
-   "title": "Blush Response",
-   "artist": "Vangelis",
+   "title": "This Land",
+   "artist": "Hans Zimmer",
    "year": 1994
   },
   {
-   "title": "The Sixth Station",
-   "artist": "久石譲",
+   "title": "Tender Sugar",
+   "artist": "Akira Yamaoka",
+   "year": 2004
+  },
+  {
+   "title": "A Stray Child",
+   "artist": "Akira Yamaoka",
+   "year": 2003
+  },
+  {
+   "title": "System",
+   "artist": "Chester Bennington",
    "year": 2002
   },
   {
-   "title": "Theme From Taxi Driver",
-   "artist": "Bernard Herrmann",
-   "year": 1976
+   "title": "Angel's Thanatos",
+   "artist": "Akira Yamaoka",
+   "year": 2001
+  },
+  {
+   "title": "Crockett's Theme",
+   "artist": "Jan Hammer",
+   "year": 1986
+  },
+  {
+   "title": "Promentory",
+   "artist": "Trevor Jones",
+   "year": 1992
   },
   {
    "title": "Laura Palmer's Theme",
    "artist": "Angelo Badalamenti",
    "year": 1990
+  },
+  {
+   "title": "The King of the Golden Hall",
+   "artist": "Howard Shore",
+   "year": 2002
+  },
+  {
+   "title": "Space Jam",
+   "artist": "Quad City DJ's",
+   "year": 1996
   },
   {
    "title": "The Time Warp",
@@ -774,159 +969,14 @@
    "year": 2006
   },
   {
-   "title": "Little Green Bag",
-   "artist": "George Baker Selection",
-   "year": 1969
-  },
-  {
-   "title": "One Summer's Day",
-   "artist": "久石譲",
-   "year": 2002
-  },
-  {
-   "title": "Go The Distance",
-   "artist": "Roger Bart",
-   "year": 1996
-  },
-  {
-   "title": "This Magic Moment",
-   "artist": "Lou Reed",
-   "year": 1995
-  },
-  {
-   "title": "Crockett's Theme",
-   "artist": "Jan Hammer",
-   "year": 1986
-  },
-  {
-   "title": "Hallelujah",
-   "artist": "Rufus Wainwright",
-   "year": 2001
-  },
-  {
-   "title": "System",
-   "artist": "Chester Bennington",
-   "year": 2002
-  },
-  {
-   "title": "Conquest of Paradise",
-   "artist": "Vangelis",
-   "year": 1992
-  },
-  {
-   "title": "Recognizer",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "This Is Halloween",
-   "artist": "Marilyn Manson",
-   "year": 2006
-  },
-  {
-   "title": "Oogie Boogie's Song",
-   "artist": "Danny Elfman",
-   "year": 2006
-  },
-  {
-   "title": "Angel's Thanatos",
-   "artist": "Akira Yamaoka",
-   "year": 2001
-  },
-  {
-   "title": "Tender Sugar",
-   "artist": "Akira Yamaoka",
-   "year": 2004
-  },
-  {
-   "title": "She",
-   "artist": "Elvis Costello",
-   "year": 1999
-  },
-  {
-   "title": "You'll Be In My Heart",
-   "artist": "Phil Collins",
-   "year": 1999
-  },
-  {
-   "title": "Singin' in the Rain",
-   "artist": "Gene Kelly",
-   "year": 1952
-  },
-  {
-   "title": "From Now On",
-   "artist": "The Features",
-   "year": 2011
-  },
-  {
-   "title": "Promentory",
-   "artist": "Trevor Jones",
-   "year": 1992
-  },
-  {
-   "title": "Rinzler",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "Only The Beginning of The Adventure",
-   "artist": "Harry Gregson-Williams",
-   "year": 2005
-  },
-  {
-   "title": "Profondo Rosso",
-   "artist": "Goblin",
-   "year": 1979
-  },
-  {
-   "title": "This Land",
-   "artist": "Hans Zimmer",
-   "year": 1994
-  },
-  {
-   "title": "Son Of Man",
-   "artist": "Phil Collins",
-   "year": 1999
-  },
-  {
-   "title": "Banana Splits",
-   "artist": "The Dickies",
-   "year": 1979
-  },
-  {
    "title": "Cruel to Be Kind",
    "artist": "Letters to Cleo",
    "year": 1999
   },
   {
-   "title": "Never Knew I Needed",
-   "artist": "Ne-Yo",
-   "year": 2009
-  },
-  {
-   "title": "Long Nights",
-   "artist": "Eddie Vedder",
-   "year": 2007
-  },
-  {
-   "title": "Heavy in Your Arms",
-   "artist": "Florence + the Machine",
-   "year": 2010
-  },
-  {
-   "title": "The Legend of Ashitaka",
-   "artist": "久石譲",
-   "year": 1999
-  },
-  {
-   "title": "Stuck in the Middle With You",
-   "artist": "Stealers Wheel",
-   "year": 1972
-  },
-  {
-   "title": "Doctor Finklestein / In the Forest",
-   "artist": "Danny Elfman",
-   "year": 1993
+   "title": "Over at the Frankenstein Place",
+   "artist": "Richard O'Brien",
+   "year": 1973
   },
   {
    "title": "Why Do We Fall?",
@@ -934,54 +984,9 @@
    "year": 2012
   },
   {
-   "title": "Main Title",
-   "artist": "Jerry Goldsmith",
-   "year": 1964
-  },
-  {
-   "title": "Vois sur ton chemin",
-   "artist": "Bruno Coulais",
-   "year": 2004
-  },
-  {
-   "title": "I've Seen It All",
-   "artist": "Björk",
-   "year": 2000
-  },
-  {
-   "title": "Arena",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "Two Worlds",
-   "artist": "Phil Collins",
-   "year": 1999
-  },
-  {
-   "title": "Axel F",
-   "artist": "Harold Faltermeyer",
-   "year": 1984
-  },
-  {
-   "title": "An American Trilogy",
-   "artist": "Elvis Presley",
-   "year": 1972
-  },
-  {
-   "title": "(The Legend Of) Miss Baltimore Crabs",
-   "artist": "Michelle Pfeiffer",
-   "year": 2007
-  },
-  {
-   "title": "Gretchen Ross",
-   "artist": "Michael Andrews",
-   "year": 2001
-  },
-  {
-   "title": "Bang Bang",
-   "artist": "Nancy Sinatra",
-   "year": 2007
+   "title": "Singin' in the Rain",
+   "artist": "Gene Kelly",
+   "year": 1952
   },
   {
    "title": "A Gift of a Thistle",
@@ -989,19 +994,14 @@
    "year": 2025
   },
   {
-   "title": "Theme From Schindler's List",
-   "artist": "John Williams",
-   "year": 1997
+   "title": "Only The Beginning of The Adventure",
+   "artist": "Harry Gregson-Williams",
+   "year": 2005
   },
   {
-   "title": "Fall",
-   "artist": "Daft Punk",
-   "year": 2010
-  },
-  {
-   "title": "No Sacrifice, No Victory",
-   "artist": "Steve Jablonsky",
-   "year": 2007
+   "title": "Stuck in the Middle With You",
+   "artist": "Stealers Wheel",
+   "year": 1972
   }
  ]
 }

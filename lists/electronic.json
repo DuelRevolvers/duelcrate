@@ -1,7 +1,7 @@
 {
  "name": "Electronic",
  "tag": "electronic",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "On Melancholy Hill",
@@ -24,14 +24,14 @@
    "year": 2013
   },
   {
-   "title": "Enjoy the Silence",
-   "artist": "Depeche Mode",
-   "year": 1985
-  },
-  {
    "title": "Feel Good Inc.",
    "artist": "Gorillaz",
    "year": 2004
+  },
+  {
+   "title": "Enjoy the Silence",
+   "artist": "Depeche Mode",
+   "year": 1985
   },
   {
    "title": "Crimewave",
@@ -54,14 +54,14 @@
    "year": 2011
   },
   {
-   "title": "Headlock",
-   "artist": "Imogen Heap",
-   "year": 2005
-  },
-  {
    "title": "One More Time",
    "artist": "Daft Punk",
    "year": 2000
+  },
+  {
+   "title": "Headlock",
+   "artist": "Imogen Heap",
+   "year": 2005
   },
   {
    "title": "Disparate Youth",
@@ -69,13 +69,18 @@
    "year": 2012
   },
   {
-   "title": "Vanished",
-   "artist": "Crystal Castles",
+   "title": "Walking on a Dream",
+   "artist": "Empire of the Sun",
    "year": 2008
   },
   {
-   "title": "Walking on a Dream",
-   "artist": "Empire of the Sun",
+   "title": "Veridis Quo",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Vanished",
+   "artist": "Crystal Castles",
    "year": 2008
   },
   {
@@ -84,29 +89,24 @@
    "year": 2010
   },
   {
-   "title": "Veridis Quo",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
    "title": "Everything in Its Right Place",
    "artist": "Radiohead",
    "year": 2000
   },
   {
-   "title": "Feel So Close",
-   "artist": "Calvin Harris",
-   "year": 2011
-  },
-  {
-   "title": "Sexy Boy",
-   "artist": "Air",
-   "year": 1998
-  },
-  {
    "title": "Harder, Better, Faster, Stronger",
    "artist": "Daft Punk",
    "year": 2001
+  },
+  {
+   "title": "Something About Us",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Feel So Close",
+   "artist": "Calvin Harris",
+   "year": 2011
   },
   {
    "title": "Time to Pretend",
@@ -119,19 +119,14 @@
    "year": 2011
   },
   {
+   "title": "Sexy Boy",
+   "artist": "Air",
+   "year": 1998
+  },
+  {
    "title": "Electric Feel",
    "artist": "MGMT",
    "year": 2007
-  },
-  {
-   "title": "Something About Us",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "Don't Trust Me",
-   "artist": "3OH!3",
-   "year": 2008
   },
   {
    "title": "I'm God",
@@ -149,9 +144,9 @@
    "year": 2015
   },
   {
-   "title": "Angel",
-   "artist": "Massive Attack",
-   "year": 1998
+   "title": "Xtal",
+   "artist": "Aphex Twin",
+   "year": 1992
   },
   {
    "title": "Clint Eastwood",
@@ -159,14 +154,24 @@
    "year": 2000
   },
   {
-   "title": "Sleepyhead",
-   "artist": "Passion Pit",
+   "title": "Digital Love",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Angel",
+   "artist": "Massive Attack",
+   "year": 1998
+  },
+  {
+   "title": "Don't Trust Me",
+   "artist": "3OH!3",
    "year": 2008
   },
   {
-   "title": "Xtal",
-   "artist": "Aphex Twin",
-   "year": 1992
+   "title": "Sleepyhead",
+   "artist": "Passion Pit",
+   "year": 2008
   },
   {
    "title": "Army of Me",
@@ -174,34 +179,14 @@
    "year": 1994
   },
   {
-   "title": "Dancing on My Own",
-   "artist": "Robyn",
-   "year": 2010
-  },
-  {
-   "title": "Digital Love",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
    "title": "Aerodynamic",
    "artist": "Daft Punk",
    "year": 2001
   },
   {
-   "title": "C U Next Tuesday",
-   "artist": "Ke$ha",
-   "year": 2010
-  },
-  {
-   "title": "Idioteque",
-   "artist": "Radiohead",
-   "year": 2000
-  },
-  {
-   "title": "Untrust Us",
+   "title": "Kerosene",
    "artist": "Crystal Castles",
-   "year": 2006
+   "year": 2012
   },
   {
    "title": "Pulsewidth",
@@ -214,14 +199,24 @@
    "year": 1997
   },
   {
-   "title": "Breathe",
-   "artist": "The Prodigy",
-   "year": 1996
+   "title": "Idioteque",
+   "artist": "Radiohead",
+   "year": 2000
   },
   {
-   "title": "Lights",
-   "artist": "Ellie Goulding",
+   "title": "Dancing on My Own",
+   "artist": "Robyn",
    "year": 2010
+  },
+  {
+   "title": "Rock That Body",
+   "artist": "Black Eyed Peas",
+   "year": 2009
+  },
+  {
+   "title": "Untrust Us",
+   "artist": "Crystal Castles",
+   "year": 2006
   },
   {
    "title": "Around the World",
@@ -229,7 +224,92 @@
    "year": 1996
   },
   {
+   "title": "C U Next Tuesday",
+   "artist": "Ke$ha",
+   "year": 2010
+  },
+  {
+   "title": "Lights",
+   "artist": "Ellie Goulding",
+   "year": 2010
+  },
+  {
    "title": "Empathy",
+   "artist": "Crystal Castles",
+   "year": 2010
+  },
+  {
+   "title": "Breathe",
+   "artist": "The Prodigy",
+   "year": 1996
+  },
+  {
+   "title": "Wake Me Up",
+   "artist": "Avicii",
+   "year": 2013
+  },
+  {
+   "title": "Paper Planes",
+   "artist": "M.I.A.",
+   "year": 2007
+  },
+  {
+   "title": "Venus as a Boy",
+   "artist": "Björk",
+   "year": 1993
+  },
+  {
+   "title": "19-2000",
+   "artist": "Gorillaz",
+   "year": 2001
+  },
+  {
+   "title": "Flim",
+   "artist": "Aphex Twin",
+   "year": 1997
+  },
+  {
+   "title": "Knights",
+   "artist": "Crystal Castles",
+   "year": 2007
+  },
+  {
+   "title": "Bait & Switch",
+   "artist": "KMFDM",
+   "year": 2009
+  },
+  {
+   "title": "Cinnamon Girl",
+   "artist": "Lana Del Rey",
+   "year": 2019
+  },
+  {
+   "title": "Playground Love",
+   "artist": "Air",
+   "year": 2003
+  },
+  {
+   "title": "Where's Your Head At",
+   "artist": "Basement Jaxx",
+   "year": 2001
+  },
+  {
+   "title": "Fall in Love",
+   "artist": "Phantogram",
+   "year": 2013
+  },
+  {
+   "title": "Crave you",
+   "artist": "Flight Facilities",
+   "year": 2010
+  },
+  {
+   "title": "Heads Will Roll",
+   "artist": "Yeah Yeah Yeahs",
+   "year": 2009
+  },
+  {
+   "title": "Suffocation",
    "artist": "Crystal Castles",
    "year": 2010
   },
@@ -239,74 +319,24 @@
    "year": 2011
   },
   {
-   "title": "Rock That Body",
-   "artist": "Black Eyed Peas",
-   "year": 2009
-  },
-  {
-   "title": "Paper Planes",
-   "artist": "M.I.A.",
-   "year": 2007
-  },
-  {
-   "title": "Wake Me Up",
-   "artist": "Avicii",
-   "year": 2013
-  },
-  {
-   "title": "19-2000",
-   "artist": "Gorillaz",
+   "title": "Face to Face",
+   "artist": "Daft Punk",
    "year": 2001
   },
   {
-   "title": "Fall in Love",
-   "artist": "Phantogram",
+   "title": "Party Rock Anthem",
+   "artist": "LMFAO",
+   "year": 2011
+  },
+  {
+   "title": "Burn",
+   "artist": "Ellie Goulding",
    "year": 2013
   },
   {
-   "title": "Knights",
-   "artist": "Crystal Castles",
-   "year": 2007
-  },
-  {
-   "title": "Where's Your Head At",
-   "artist": "Basement Jaxx",
-   "year": 2001
-  },
-  {
-   "title": "Heads Will Roll",
-   "artist": "Yeah Yeah Yeahs",
-   "year": 2009
-  },
-  {
-   "title": "Bait & Switch",
-   "artist": "KMFDM",
-   "year": 2009
-  },
-  {
-   "title": "Playground Love",
-   "artist": "Air",
-   "year": 2003
-  },
-  {
-   "title": "Venus as a Boy",
+   "title": "Hyperballad",
    "artist": "Björk",
-   "year": 1993
-  },
-  {
-   "title": "Flim",
-   "artist": "Aphex Twin",
-   "year": 1997
-  },
-  {
-   "title": "Cinnamon Girl",
-   "artist": "Lana Del Rey",
-   "year": 2019
-  },
-  {
-   "title": "Suffocation",
-   "artist": "Crystal Castles",
-   "year": 2010
+   "year": 1996
   },
   {
    "title": "Robot Rock",
@@ -324,14 +354,9 @@
    "year": 2010
   },
   {
-   "title": "Transgender",
-   "artist": "Crystal Castles",
-   "year": 2012
-  },
-  {
-   "title": "Genesis",
-   "artist": "Justice",
-   "year": 2007
+   "title": "La La La",
+   "artist": "Naughty Boy",
+   "year": 2013
   },
   {
    "title": "After Dark",
@@ -339,54 +364,14 @@
    "year": 2014
   },
   {
-   "title": "Bang Bang Bang Bang",
-   "artist": "Sohodolls",
-   "year": 2007
+   "title": "How Deep Is Your Love",
+   "artist": "Calvin Harris",
+   "year": 2015
   },
   {
-   "title": "Party Rock Anthem",
-   "artist": "LMFAO",
-   "year": 2011
-  },
-  {
-   "title": "Firestarter",
-   "artist": "The Prodigy",
-   "year": 1995
-  },
-  {
-   "title": "D.A.N.C.E.",
-   "artist": "Justice",
-   "year": 2006
-  },
-  {
-   "title": "Rocketeer",
-   "artist": "Far East Movement",
-   "year": 2011
-  },
-  {
-   "title": "Burn",
-   "artist": "Ellie Goulding",
-   "year": 2013
-  },
-  {
-   "title": "Ghosts 'n' Stuff",
-   "artist": "deadmau5",
-   "year": 2008
-  },
-  {
-   "title": "Face to Face",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "Crave you",
-   "artist": "Flight Facilities",
-   "year": 2010
-  },
-  {
-   "title": "Hyperballad",
-   "artist": "Björk",
-   "year": 1996
+   "title": "Transgender",
+   "artist": "Crystal Castles",
+   "year": 2012
   },
   {
    "title": "Precious",
@@ -394,14 +379,9 @@
    "year": 2005
   },
   {
-   "title": "Bernadette",
-   "artist": "IAMX",
-   "year": 2011
-  },
-  {
-   "title": "Big Time Sensuality",
+   "title": "Jóga",
    "artist": "Björk",
-   "year": 1993
+   "year": 1996
   },
   {
    "title": "Pagan Poetry",
@@ -409,9 +389,9 @@
    "year": 2001
   },
   {
-   "title": "How Deep Is Your Love",
-   "artist": "Calvin Harris",
-   "year": 2015
+   "title": "Bang Bang Bang Bang",
+   "artist": "Sohodolls",
+   "year": 2007
   },
   {
    "title": "Cherry Blossom Girl",
@@ -419,19 +399,9 @@
    "year": 2004
   },
   {
-   "title": "Your Woman",
-   "artist": "White Town",
-   "year": 1996
-  },
-  {
-   "title": "Jóga",
-   "artist": "Björk",
-   "year": 1996
-  },
-  {
-   "title": "La La La",
-   "artist": "Naughty Boy",
-   "year": 2013
+   "title": "Kids with Guns",
+   "artist": "Gorillaz",
+   "year": 2005
   },
   {
    "title": "Praise You",
@@ -439,34 +409,44 @@
    "year": 1998
   },
   {
+   "title": "Genesis",
+   "artist": "Justice",
+   "year": 2007
+  },
+  {
+   "title": "Ghosts 'n' Stuff",
+   "artist": "deadmau5",
+   "year": 2008
+  },
+  {
+   "title": "D.A.N.C.E.",
+   "artist": "Justice",
+   "year": 2006
+  },
+  {
+   "title": "Big Time Sensuality",
+   "artist": "Björk",
+   "year": 1993
+  },
+  {
+   "title": "Firestarter",
+   "artist": "The Prodigy",
+   "year": 1995
+  },
+  {
+   "title": "Fingerbib",
+   "artist": "Aphex Twin",
+   "year": 1996
+  },
+  {
    "title": "Bad Girls",
    "artist": "M.I.A.",
    "year": 2010
   },
   {
-   "title": "What Do They Know?",
-   "artist": "Mindless Self Indulgence",
-   "year": 2005
-  },
-  {
-   "title": "Kids with Guns",
-   "artist": "Gorillaz",
-   "year": 2005
-  },
-  {
    "title": "Alberto Balsalm",
    "artist": "Aphex Twin",
    "year": 1995
-  },
-  {
-   "title": "Courtship Dating",
-   "artist": "Crystal Castles",
-   "year": 2008
-  },
-  {
-   "title": "Blow",
-   "artist": "Ke$ha",
-   "year": 2010
   },
   {
    "title": "Hidden Place",
@@ -479,9 +459,9 @@
    "year": 2005
   },
   {
-   "title": "Policy of Truth",
-   "artist": "Depeche Mode",
-   "year": 1985
+   "title": "Porcelain",
+   "artist": "Moby",
+   "year": 1999
   },
   {
    "title": "Ageispolis",
@@ -489,9 +469,14 @@
    "year": 1992
   },
   {
-   "title": "Fingerbib",
-   "artist": "Aphex Twin",
-   "year": 1996
+   "title": "Rocketeer",
+   "artist": "Far East Movement",
+   "year": 2011
+  },
+  {
+   "title": "Bernadette",
+   "artist": "IAMX",
+   "year": 2011
   },
   {
    "title": "Voyager",
@@ -499,9 +484,39 @@
    "year": 2001
   },
   {
-   "title": "Richman",
-   "artist": "3OH!3",
-   "year": 2008
+   "title": "Blow",
+   "artist": "Ke$ha",
+   "year": 2010
+  },
+  {
+   "title": "What Do They Know?",
+   "artist": "Mindless Self Indulgence",
+   "year": 2005
+  },
+  {
+   "title": "Your Woman",
+   "artist": "White Town",
+   "year": 1996
+  },
+  {
+   "title": "400 Lux",
+   "artist": "Lorde",
+   "year": 2013
+  },
+  {
+   "title": "Policy of Truth",
+   "artist": "Depeche Mode",
+   "year": 1985
+  },
+  {
+   "title": "Shake It",
+   "artist": "Metro Station",
+   "year": 2007
+  },
+  {
+   "title": "Within",
+   "artist": "Daft Punk",
+   "year": 2023
   },
   {
    "title": "Kid A",
@@ -509,7 +524,42 @@
    "year": 2000
   },
   {
-   "title": "Within",
+   "title": "Courtship Dating",
+   "artist": "Crystal Castles",
+   "year": 2008
+  },
+  {
+   "title": "Superheroes",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Da Funk",
+   "artist": "Daft Punk",
+   "year": 1995
+  },
+  {
+   "title": "Tennis Court",
+   "artist": "Lorde",
+   "year": 2012
+  },
+  {
+   "title": "Human After All",
+   "artist": "Daft Punk",
+   "year": 2005
+  },
+  {
+   "title": "Richman",
+   "artist": "3OH!3",
+   "year": 2008
+  },
+  {
+   "title": "It's No Good",
+   "artist": "Depeche Mode",
+   "year": 1997
+  },
+  {
+   "title": "Contact",
    "artist": "Daft Punk",
    "year": 2023
   },
@@ -519,64 +569,9 @@
    "year": 2010
   },
   {
-   "title": "Shake It",
-   "artist": "Metro Station",
-   "year": 2007
-  },
-  {
    "title": "Omen",
    "artist": "The Prodigy",
    "year": 2009
-  },
-  {
-   "title": "Superheroes",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "Tennis Court",
-   "artist": "Lorde",
-   "year": 2012
-  },
-  {
-   "title": "400 Lux",
-   "artist": "Lorde",
-   "year": 2013
-  },
-  {
-   "title": "It's No Good",
-   "artist": "Depeche Mode",
-   "year": 1997
-  },
-  {
-   "title": "Since I Left You",
-   "artist": "The Avalanches",
-   "year": 2000
-  },
-  {
-   "title": "Human After All",
-   "artist": "Daft Punk",
-   "year": 2005
-  },
-  {
-   "title": "Personal Jesus",
-   "artist": "Depeche Mode",
-   "year": 1985
-  },
-  {
-   "title": "Da Funk",
-   "artist": "Daft Punk",
-   "year": 1995
-  },
-  {
-   "title": "Pluto",
-   "artist": "Björk",
-   "year": 1997
-  },
-  {
-   "title": "Contact",
-   "artist": "Daft Punk",
-   "year": 2023
   },
   {
    "title": "Giorgio by Moroder",
@@ -584,14 +579,14 @@
    "year": 2016
   },
   {
-   "title": "Wait",
-   "artist": "M83",
-   "year": 2011
+   "title": "Pluto",
+   "artist": "Björk",
+   "year": 1997
   },
   {
-   "title": "El Mañana",
-   "artist": "Gorillaz",
-   "year": 2005
+   "title": "All Is Full of Love",
+   "artist": "Björk",
+   "year": 1997
   },
   {
    "title": "Ribs",
@@ -599,9 +594,34 @@
    "year": 2013
   },
   {
-   "title": "Technologic",
+   "title": "Heliosphan",
+   "artist": "Aphex Twin",
+   "year": 1992
+  },
+  {
+   "title": "It's Not Up to You",
+   "artist": "Björk",
+   "year": 2001
+  },
+  {
+   "title": "Since I Left You",
+   "artist": "The Avalanches",
+   "year": 2000
+  },
+  {
+   "title": "Personal Jesus",
+   "artist": "Depeche Mode",
+   "year": 1985
+  },
+  {
+   "title": "Wait",
+   "artist": "M83",
+   "year": 2011
+  },
+  {
+   "title": "End of Line",
    "artist": "Daft Punk",
-   "year": 2005
+   "year": 2010
   },
   {
    "title": "The Game of Love",
@@ -614,9 +634,9 @@
    "year": 2000
   },
   {
-   "title": "All Is Full of Love",
-   "artist": "Björk",
-   "year": 1997
+   "title": "DARE",
+   "artist": "Gorillaz",
+   "year": 2005
   },
   {
    "title": "The Nights",
@@ -624,44 +644,34 @@
    "year": 2014
   },
   {
+   "title": "Faded",
+   "artist": "Alan Walker",
+   "year": 2015
+  },
+  {
+   "title": "El Mañana",
+   "artist": "Gorillaz",
+   "year": 2005
+  },
+  {
+   "title": "Right Here, Right Now",
+   "artist": "Fatboy Slim",
+   "year": 1998
+  },
+  {
    "title": "Blackout",
    "artist": "Breathe Carolina",
    "year": 2011
   },
   {
-   "title": "DARE",
-   "artist": "Gorillaz",
+   "title": "Technologic",
+   "artist": "Daft Punk",
    "year": 2005
   },
   {
-   "title": "It's Not Up to You",
-   "artist": "Björk",
-   "year": 2001
-  },
-  {
-   "title": "Heliosphan",
-   "artist": "Aphex Twin",
-   "year": 1992
-  },
-  {
-   "title": "Poker Face",
-   "artist": "Lady Gaga",
-   "year": 2008
-  },
-  {
-   "title": "Deceptacon",
-   "artist": "Le Tigre",
-   "year": 1999
-  },
-  {
-   "title": "Baptism",
-   "artist": "Crystal Castles",
-   "year": 2008
-  },
-  {
-   "title": "World in My Eyes",
-   "artist": "Depeche Mode",
-   "year": 1990
+   "title": "Someone Great",
+   "artist": "LCD Soundsystem",
+   "year": 2007
   },
   {
    "title": "Windowlicker",
@@ -674,54 +684,19 @@
    "year": 2008
   },
   {
-   "title": "My Tears Are Becoming a Sea",
-   "artist": "M83",
-   "year": 2011
-  },
-  {
-   "title": "Right Here, Right Now",
-   "artist": "Fatboy Slim",
-   "year": 1998
-  },
-  {
-   "title": "Faded",
-   "artist": "Alan Walker",
-   "year": 2015
-  },
-  {
-   "title": "Born Slippy .NUXX",
-   "artist": "Underworld",
-   "year": 1995
-  },
-  {
    "title": "Human Behaviour",
    "artist": "Björk",
    "year": 1993
   },
   {
-   "title": "Stress",
-   "artist": "Justice",
-   "year": 2007
+   "title": "Poker Face",
+   "artist": "Lady Gaga",
+   "year": 2008
   },
   {
-   "title": "Galvanize",
-   "artist": "The Chemical Brothers",
-   "year": 2004
-  },
-  {
-   "title": "A Little Bit Harder",
-   "artist": "She Wants Revenge",
-   "year": 2009
-  },
-  {
-   "title": "QKThr",
-   "artist": "Aphex Twin",
-   "year": 2001
-  },
-  {
-   "title": "Pogo",
-   "artist": "Digitalism",
-   "year": 2007
+   "title": "My Tears Are Becoming a Sea",
+   "artist": "M83",
+   "year": 2011
   },
   {
    "title": "Possibly Maybe",
@@ -729,44 +704,14 @@
    "year": 1995
   },
   {
-   "title": "Sail",
-   "artist": "AWOLNATION",
-   "year": 2010
-  },
-  {
-   "title": "Magic Spells",
-   "artist": "Crystal Castles",
-   "year": 2007
-  },
-  {
-   "title": "Lights Out",
-   "artist": "Mindless Self Indulgence",
-   "year": 2008
-  },
-  {
-   "title": "Roygbiv",
-   "artist": "Boards of Canada",
-   "year": 1996
-  },
-  {
-   "title": "High Life",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "Have You Got It in You?",
-   "artist": "Imogen Heap",
-   "year": 2005
-  },
-  {
    "title": "i",
    "artist": "Aphex Twin",
    "year": 1992
   },
   {
-   "title": "Dissolved Girl",
-   "artist": "Massive Attack",
-   "year": 1998
+   "title": "World in My Eyes",
+   "artist": "Depeche Mode",
+   "year": 1990
   },
   {
    "title": "Broken",
@@ -774,14 +719,64 @@
    "year": 2010
   },
   {
-   "title": "Frontier Psychiatrist",
-   "artist": "The Avalanches",
-   "year": 2000
+   "title": "Deceptacon",
+   "artist": "Le Tigre",
+   "year": 1999
   },
   {
-   "title": "Enjoy",
-   "artist": "Björk",
+   "title": "Born Slippy .NUXX",
+   "artist": "Underworld",
    "year": 1995
+  },
+  {
+   "title": "Galvanize",
+   "artist": "The Chemical Brothers",
+   "year": 2004
+  },
+  {
+   "title": "Roygbiv",
+   "artist": "Boards of Canada",
+   "year": 1996
+  },
+  {
+   "title": "New Star in the Sky (Chanson pour Solal)",
+   "artist": "Air",
+   "year": 1998
+  },
+  {
+   "title": "A Little Bit Harder",
+   "artist": "She Wants Revenge",
+   "year": 2009
+  },
+  {
+   "title": "Sail",
+   "artist": "AWOLNATION",
+   "year": 2010
+  },
+  {
+   "title": "High Life",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Baptism",
+   "artist": "Crystal Castles",
+   "year": 2008
+  },
+  {
+   "title": "What You Know",
+   "artist": "Two Door Cinema Club",
+   "year": 2010
+  },
+  {
+   "title": "Pogo",
+   "artist": "Digitalism",
+   "year": 2007
+  },
+  {
+   "title": "Olson",
+   "artist": "Boards of Canada",
+   "year": 1998
   },
   {
    "title": "Just Dance",
@@ -789,18 +784,63 @@
    "year": 2008
   },
   {
+   "title": "Enjoy",
+   "artist": "Björk",
+   "year": 1995
+  },
+  {
+   "title": "Magic Spells",
+   "artist": "Crystal Castles",
+   "year": 2007
+  },
+  {
+   "title": "Dissolved Girl",
+   "artist": "Massive Attack",
+   "year": 1998
+  },
+  {
+   "title": "IZ-US",
+   "artist": "Aphex Twin",
+   "year": 1997
+  },
+  {
+   "title": "Lights Out",
+   "artist": "Mindless Self Indulgence",
+   "year": 2008
+  },
+  {
+   "title": "QKThr",
+   "artist": "Aphex Twin",
+   "year": 2001
+  },
+  {
+   "title": "Cocoon",
+   "artist": "Björk",
+   "year": 2001
+  },
+  {
+   "title": "Lonely Star",
+   "artist": "The Weeknd",
+   "year": 2011
+  },
+  {
+   "title": "Have You Got It in You?",
+   "artist": "Imogen Heap",
+   "year": 2005
+  },
+  {
    "title": "Hunter",
    "artist": "Björk",
    "year": 1997
   },
   {
-   "title": "Vroom Vroom",
-   "artist": "Charli xcx",
-   "year": 2016
+   "title": "Stress",
+   "artist": "Justice",
+   "year": 2007
   },
   {
-   "title": "What You Know",
-   "artist": "Two Door Cinema Club",
+   "title": "Lotus Flower",
+   "artist": "Radiohead",
    "year": 2010
   },
   {
@@ -809,29 +849,9 @@
    "year": 2002
   },
   {
-   "title": "Lonely Star",
-   "artist": "The Weeknd",
-   "year": 2011
-  },
-  {
-   "title": "Olson",
-   "artist": "Boards of Canada",
-   "year": 1998
-  },
-  {
    "title": "Revolution 909",
    "artist": "Daft Punk",
    "year": 1996
-  },
-  {
-   "title": "Hearing Damage",
-   "artist": "Thom Yorke",
-   "year": 2009
-  },
-  {
-   "title": "Shots",
-   "artist": "LMFAO",
-   "year": 2011
   },
   {
    "title": "Motherboard",
@@ -839,24 +859,14 @@
    "year": 2013
   },
   {
-   "title": "Cocoon",
-   "artist": "Björk",
-   "year": 2001
+   "title": "Halcyon + On + On",
+   "artist": "Orbital",
+   "year": 1993
   },
   {
-   "title": "Hey Boy Hey Girl",
-   "artist": "The Chemical Brothers",
-   "year": 1999
-  },
-  {
-   "title": "Celestica",
-   "artist": "Crystal Castles",
-   "year": 2010
-  },
-  {
-   "title": "Affection",
-   "artist": "Crystal Castles",
-   "year": 2012
+   "title": "Vroom Vroom",
+   "artist": "Charli xcx",
+   "year": 2016
   },
   {
    "title": "Two Weeks",
@@ -864,29 +874,9 @@
    "year": 2014
   },
   {
-   "title": "Lotus Flower",
-   "artist": "Radiohead",
-   "year": 2010
-  },
-  {
-   "title": "Let There Be Light",
-   "artist": "Justice",
-   "year": 2005
-  },
-  {
    "title": "Risingson",
    "artist": "Massive Attack",
    "year": 1994
-  },
-  {
-   "title": "The Rockafeller Skank",
-   "artist": "Fatboy Slim",
-   "year": 1998
-  },
-  {
-   "title": "Two Months Off",
-   "artist": "Underworld",
-   "year": 2002
   },
   {
    "title": "Your Love",
@@ -894,29 +884,14 @@
    "year": 2009
   },
   {
-   "title": "Nuclear Seasons",
-   "artist": "Charli xcx",
-   "year": 2011
+   "title": "The Rockafeller Skank",
+   "artist": "Fatboy Slim",
+   "year": 1998
   },
   {
-   "title": "Addicted to You",
-   "artist": "Avicii",
-   "year": 2013
-  },
-  {
-   "title": "Television Rules the Nation / Crescendolls",
-   "artist": "Daft Punk",
-   "year": 2006
-  },
-  {
-   "title": "Phantom",
-   "artist": "Justice",
-   "year": 2006
-  },
-  {
-   "title": "Beyond",
-   "artist": "Daft Punk",
-   "year": 2013
+   "title": "Hey Boy Hey Girl",
+   "artist": "The Chemical Brothers",
+   "year": 1999
   },
   {
    "title": "Nightvision",
@@ -924,64 +899,24 @@
    "year": 2001
   },
   {
-   "title": "Halcyon + On + On",
-   "artist": "Orbital",
-   "year": 1993
-  },
-  {
-   "title": "Can You Feel My Heart",
-   "artist": "Bring Me the Horizon",
-   "year": 2013
-  },
-  {
-   "title": "Around The World / Harder, Better, Faster, Stronger",
-   "artist": "Daft Punk",
-   "year": 2007
-  },
-  {
-   "title": "Year of Silence",
+   "title": "Celestica",
    "artist": "Crystal Castles",
    "year": 2010
   },
   {
-   "title": "Monster",
-   "artist": "Lady Gaga",
+   "title": "Hearing Damage",
+   "artist": "Thom Yorke",
    "year": 2009
   },
   {
-   "title": "Natural Blues",
-   "artist": "Moby",
-   "year": 1999
+   "title": "Frontier Psychiatrist",
+   "artist": "The Avalanches",
+   "year": 2000
   },
   {
-   "title": "Television Rules the Nation",
-   "artist": "Daft Punk",
-   "year": 2005
-  },
-  {
-   "title": "Halo",
-   "artist": "Depeche Mode",
-   "year": 1990
-  },
-  {
-   "title": "IZ-US",
-   "artist": "Aphex Twin",
-   "year": 1997
-  },
-  {
-   "title": "E.T.",
-   "artist": "Katy Perry",
-   "year": 2010
-  },
-  {
-   "title": "Hide and Seek",
-   "artist": "Imogen Heap",
-   "year": 2005
-  },
-  {
-   "title": "Phantom Pt. II",
-   "artist": "Justice",
-   "year": 2007
+   "title": "Addicted to You",
+   "artist": "Avicii",
+   "year": 2013
   },
   {
    "title": "We Are the Music Makers",
@@ -989,13 +924,78 @@
    "year": 1992
   },
   {
-   "title": "Two Hearts in 3/4 Time",
-   "artist": "The Avalanches",
-   "year": 2000
+   "title": "Two Months Off",
+   "artist": "Underworld",
+   "year": 2002
+  },
+  {
+   "title": "Beyond",
+   "artist": "Daft Punk",
+   "year": 2013
+  },
+  {
+   "title": "Shots",
+   "artist": "LMFAO",
+   "year": 2011
+  },
+  {
+   "title": "Affection",
+   "artist": "Crystal Castles",
+   "year": 2012
+  },
+  {
+   "title": "Baby I'm Yours",
+   "artist": "Breakbot",
+   "year": 2012
+  },
+  {
+   "title": "Nuclear Seasons",
+   "artist": "Charli xcx",
+   "year": 2011
+  },
+  {
+   "title": "Let Me Love You",
+   "artist": "DJ Snake",
+   "year": 2016
+  },
+  {
+   "title": "La femme d'argent",
+   "artist": "Air",
+   "year": 1998
   },
   {
    "title": "Every Planet We Reach Is Dead",
    "artist": "Gorillaz",
+   "year": 2005
+  },
+  {
+   "title": "Natural Blues",
+   "artist": "Moby",
+   "year": 1999
+  },
+  {
+   "title": "Television Rules the Nation / Crescendolls",
+   "artist": "Daft Punk",
+   "year": 2006
+  },
+  {
+   "title": "Crescendolls",
+   "artist": "Daft Punk",
+   "year": 2001
+  },
+  {
+   "title": "Last Living Souls",
+   "artist": "Gorillaz",
+   "year": 2005
+  },
+  {
+   "title": "Unison",
+   "artist": "Björk",
+   "year": 2001
+  },
+  {
+   "title": "Let There Be Light",
+   "artist": "Justice",
    "year": 2005
   },
   {

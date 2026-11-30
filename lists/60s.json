@@ -1,7 +1,7 @@
 {
  "name": "60s",
  "tag": "60s",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Be My Baby",
@@ -9,13 +9,18 @@
    "year": 1963
   },
   {
+   "title": "Happy Together",
+   "artist": "The Turtles",
+   "year": 1966
+  },
+  {
    "title": "The House of the Rising Sun",
    "artist": "The Animals",
    "year": 1964
   },
   {
-   "title": "Happy Together",
-   "artist": "The Turtles",
+   "title": "Wouldn't It Be Nice",
+   "artist": "The Beach Boys",
    "year": 1966
   },
   {
@@ -34,24 +39,24 @@
    "year": 1966
   },
   {
+   "title": "Dream a Little Dream of Me",
+   "artist": "The Mamas & the Papas",
+   "year": 1968
+  },
+  {
    "title": "These Boots Are Made for Walkin'",
    "artist": "Nancy Sinatra",
    "year": 1966
   },
   {
+   "title": "The End of the World",
+   "artist": "Skeeter Davis",
+   "year": 1962
+  },
+  {
    "title": "Femme Fatale",
    "artist": "The Velvet Underground",
    "year": 1966
-  },
-  {
-   "title": "Sunday Morning",
-   "artist": "The Velvet Underground",
-   "year": 1972
-  },
-  {
-   "title": "You Don't Own Me",
-   "artist": "Lesley Gore",
-   "year": 1963
   },
   {
    "title": "Hey Jude",
@@ -64,6 +69,11 @@
    "year": 1964
   },
   {
+   "title": "Sunday Morning",
+   "artist": "The Velvet Underground",
+   "year": 1972
+  },
+  {
    "title": "Pale Blue Eyes",
    "artist": "The Velvet Underground",
    "year": 1969
@@ -74,19 +84,14 @@
    "year": 1966
   },
   {
+   "title": "You Don't Own Me",
+   "artist": "Lesley Gore",
+   "year": 1963
+  },
+  {
    "title": "500 Miles",
    "artist": "Peter, Paul & Mary",
    "year": 1962
-  },
-  {
-   "title": "Paint It Black",
-   "artist": "The Rolling Stones",
-   "year": 1966
-  },
-  {
-   "title": "Season of the Witch",
-   "artist": "Donovan",
-   "year": 1966
   },
   {
    "title": "Put Your Head on My Shoulder",
@@ -104,9 +109,19 @@
    "year": 1969
   },
   {
+   "title": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "year": 1966
+  },
+  {
    "title": "Dedicated To The One I Love",
    "artist": "The Mamas & the Papas",
    "year": 1967
+  },
+  {
+   "title": "I Just Wasn't Made for These Times",
+   "artist": "The Beach Boys",
+   "year": 1966
   },
   {
    "title": "In Dreams",
@@ -114,9 +129,9 @@
    "year": 1963
   },
   {
-   "title": "She's A Rainbow",
-   "artist": "The Rolling Stones",
-   "year": 1967
+   "title": "Don't Talk (Put Your Head on My Shoulder)",
+   "artist": "The Beach Boys",
+   "year": 1966
   },
   {
    "title": "The Boxer",
@@ -124,14 +139,14 @@
    "year": 1969
   },
   {
-   "title": "Bad Moon Rising",
-   "artist": "Creedence Clearwater Revival",
-   "year": 1969
+   "title": "She's A Rainbow",
+   "artist": "The Rolling Stones",
+   "year": 1967
   },
   {
-   "title": "It's My Party",
-   "artist": "Lesley Gore",
-   "year": 1963
+   "title": "Sloop John B",
+   "artist": "The Beach Boys",
+   "year": 1966
   },
   {
    "title": "A Man Without Love",
@@ -139,34 +154,9 @@
    "year": 1968
   },
   {
-   "title": "Stand by Me",
-   "artist": "Ben E. King",
-   "year": 1962
-  },
-  {
-   "title": "Puppy Love",
-   "artist": "Paul Anka",
-   "year": 1960
-  },
-  {
-   "title": "Don't Talk (Put Your Head on My Shoulder)",
-   "artist": "The Beach Boys",
-   "year": 1966
-  },
-  {
-   "title": "Spooky",
-   "artist": "Dusty Springfield",
-   "year": 1970
-  },
-  {
-   "title": "All Day and All of the Night",
-   "artist": "The Kinks",
-   "year": 1964
-  },
-  {
-   "title": "Oh, Pretty Woman",
-   "artist": "Roy Orbison",
-   "year": 1964
+   "title": "It's My Party",
+   "artist": "Lesley Gore",
+   "year": 1963
   },
   {
    "title": "Soldier Boy",
@@ -174,14 +164,64 @@
    "year": 1962
   },
   {
+   "title": "Bad Moon Rising",
+   "artist": "Creedence Clearwater Revival",
+   "year": 1969
+  },
+  {
+   "title": "Oh, Pretty Woman",
+   "artist": "Roy Orbison",
+   "year": 1964
+  },
+  {
+   "title": "Stand by Me",
+   "artist": "Ben E. King",
+   "year": 1962
+  },
+  {
+   "title": "All Day and All of the Night",
+   "artist": "The Kinks",
+   "year": 1964
+  },
+  {
    "title": "Unchained Melody",
    "artist": "The Righteous Brothers",
    "year": 1965
   },
   {
+   "title": "You Still Believe in Me",
+   "artist": "The Beach Boys",
+   "year": 1966
+  },
+  {
+   "title": "Puppy Love",
+   "artist": "Paul Anka",
+   "year": 1960
+  },
+  {
+   "title": "That's Not Me",
+   "artist": "The Beach Boys",
+   "year": 1966
+  },
+  {
+   "title": "Eleanor Rigby",
+   "artist": "The Beatles",
+   "year": 1966
+  },
+  {
+   "title": "Good Vibrations",
+   "artist": "The Beach Boys",
+   "year": 1970
+  },
+  {
    "title": "Daydream Believer",
    "artist": "The Monkees",
    "year": 1967
+  },
+  {
+   "title": "Venus in Furs",
+   "artist": "The Velvet Underground",
+   "year": 1966
   },
   {
    "title": "Sunshine, Lollipops And Rainbows",
@@ -194,19 +234,9 @@
    "year": 1968
   },
   {
-   "title": "Venus in Furs",
-   "artist": "The Velvet Underground",
+   "title": "Season of the Witch",
+   "artist": "Donovan",
    "year": 1966
-  },
-  {
-   "title": "You Still Believe in Me",
-   "artist": "The Beach Boys",
-   "year": 1966
-  },
-  {
-   "title": "Good Vibrations",
-   "artist": "The Beach Boys",
-   "year": 1970
   },
   {
    "title": "Sunshine of Your Love",
@@ -214,34 +244,9 @@
    "year": 1967
   },
   {
-   "title": "Ain't No Mountain High Enough",
-   "artist": "Marvin Gaye",
-   "year": 1996
-  },
-  {
-   "title": "Eleanor Rigby",
-   "artist": "The Beatles",
-   "year": 1966
-  },
-  {
    "title": "Fortunate Son",
    "artist": "Creedence Clearwater Revival",
    "year": 1969
-  },
-  {
-   "title": "Somebody to Love",
-   "artist": "Jefferson Airplane",
-   "year": 1967
-  },
-  {
-   "title": "America",
-   "artist": "Simon & Garfunkel",
-   "year": 1968
-  },
-  {
-   "title": "White Room",
-   "artist": "Cream",
-   "year": 1968
   },
   {
    "title": "Caroline, No",
@@ -249,9 +254,39 @@
    "year": 1966
   },
   {
-   "title": "Monster Mash",
-   "artist": "Bobby 'Boris' Pickett",
-   "year": 1973
+   "title": "America",
+   "artist": "Simon & Garfunkel",
+   "year": 1968
+  },
+  {
+   "title": "Spooky",
+   "artist": "Dusty Springfield",
+   "year": 1970
+  },
+  {
+   "title": "White Room",
+   "artist": "Cream",
+   "year": 1968
+  },
+  {
+   "title": "Ain't No Mountain High Enough",
+   "artist": "Marvin Gaye",
+   "year": 1996
+  },
+  {
+   "title": "Here Today",
+   "artist": "The Beach Boys",
+   "year": 1966
+  },
+  {
+   "title": "Stephanie Says",
+   "artist": "The Velvet Underground",
+   "year": 1982
+  },
+  {
+   "title": "Somebody to Love",
+   "artist": "Jefferson Airplane",
+   "year": 1967
   },
   {
    "title": "People Are Strange",
@@ -259,19 +294,14 @@
    "year": 1967
   },
   {
-   "title": "April Come She Will",
-   "artist": "Simon & Garfunkel",
-   "year": 1966
-  },
-  {
-   "title": "Do You Believe In Magic?",
-   "artist": "The Lovin' Spoonful",
-   "year": 1965
-  },
-  {
    "title": "Brown Eyed Girl",
    "artist": "Van Morrison",
    "year": 1967
+  },
+  {
+   "title": "April Come She Will",
+   "artist": "Simon & Garfunkel",
+   "year": 1966
   },
   {
    "title": "These Days",
@@ -284,9 +314,9 @@
    "year": 1965
   },
   {
-   "title": "Time of the Season",
-   "artist": "The Zombies",
-   "year": 1968
+   "title": "Do You Believe In Magic?",
+   "artist": "The Lovin' Spoonful",
+   "year": 1965
   },
   {
    "title": "Like a Rolling Stone",
@@ -294,39 +324,9 @@
    "year": 1963
   },
   {
-   "title": "The Wanderer",
-   "artist": "Dion",
-   "year": 1961
-  },
-  {
-   "title": "Bang Bang (My Baby Shot Me Down)",
-   "artist": "Nancy Sinatra",
-   "year": 1966
-  },
-  {
-   "title": "Homeward Bound",
-   "artist": "Simon & Garfunkel",
-   "year": 1966
-  },
-  {
-   "title": "Turn! Turn! Turn! (To Everything There Is a Season)",
-   "artist": "The Byrds",
-   "year": 1965
-  },
-  {
-   "title": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
-   "artist": "Scott McKenzie",
-   "year": 1967
-  },
-  {
    "title": "I'm Waiting for the Day",
    "artist": "The Beach Boys",
    "year": 1966
-  },
-  {
-   "title": "Strawberry Fields Forever",
-   "artist": "The Beatles",
-   "year": 1967
   },
   {
    "title": "Mr. Tambourine Man",
@@ -334,33 +334,53 @@
    "year": 1965
   },
   {
-   "title": "Under My Thumb",
-   "artist": "The Rolling Stones",
+   "title": "The Wanderer",
+   "artist": "Dion",
+   "year": 1961
+  },
+  {
+   "title": "Turn! Turn! Turn! (To Everything There Is a Season)",
+   "artist": "The Byrds",
+   "year": 1965
+  },
+  {
+   "title": "Bang Bang (My Baby Shot Me Down)",
+   "artist": "Nancy Sinatra",
    "year": 1966
   },
   {
-   "title": "Light My Fire",
-   "artist": "The Doors",
+   "title": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
+   "artist": "Scott McKenzie",
    "year": 1967
+  },
+  {
+   "title": "Lay Lady Lay",
+   "artist": "Bob Dylan",
+   "year": 1969
+  },
+  {
+   "title": "I Only Want To Be With You",
+   "artist": "Dusty Springfield",
+   "year": 1963
+  },
+  {
+   "title": "Strawberry Fields Forever",
+   "artist": "The Beatles",
+   "year": 1967
+  },
+  {
+   "title": "Homeward Bound",
+   "artist": "Simon & Garfunkel",
+   "year": 1966
+  },
+  {
+   "title": "Time of the Season",
+   "artist": "The Zombies",
+   "year": 1968
   },
   {
    "title": "Elenore",
    "artist": "The Turtles",
-   "year": 1967
-  },
-  {
-   "title": "Gimme Shelter",
-   "artist": "The Rolling Stones",
-   "year": 1971
-  },
-  {
-   "title": "There She Goes Again",
-   "artist": "The Velvet Underground",
-   "year": 1967
-  },
-  {
-   "title": "White Rabbit",
-   "artist": "Jefferson Airplane",
    "year": 1967
   },
   {
@@ -369,14 +389,9 @@
    "year": 1964
   },
   {
-   "title": "Come A Little Bit Closer",
-   "artist": "Jay & The Americans",
-   "year": 1964
-  },
-  {
-   "title": "Lay Lady Lay",
-   "artist": "Bob Dylan",
-   "year": 1969
+   "title": "Under My Thumb",
+   "artist": "The Rolling Stones",
+   "year": 1966
   },
   {
    "title": "Sugar Sugar",
@@ -384,8 +399,68 @@
    "year": 1975
   },
   {
-   "title": "I Only Want To Be With You",
-   "artist": "Dusty Springfield",
+   "title": "Gimme Shelter",
+   "artist": "The Rolling Stones",
+   "year": 1971
+  },
+  {
+   "title": "Subterranean Homesick Blues",
+   "artist": "Bob Dylan",
+   "year": 1965
+  },
+  {
+   "title": "There She Goes Again",
+   "artist": "The Velvet Underground",
+   "year": 1967
+  },
+  {
+   "title": "Light My Fire",
+   "artist": "The Doors",
+   "year": 1967
+  },
+  {
+   "title": "Runaway",
+   "artist": "Del Shannon",
+   "year": 1970
+  },
+  {
+   "title": "Heroes and Villains",
+   "artist": "The Beach Boys",
+   "year": 1967
+  },
+  {
+   "title": "Walk On By",
+   "artist": "Dionne Warwick",
+   "year": 1968
+  },
+  {
+   "title": "The Times They Are a-Changin'",
+   "artist": "Bob Dylan",
+   "year": 1978
+  },
+  {
+   "title": "The Sound of Silence",
+   "artist": "Simon & Garfunkel",
+   "year": 1964
+  },
+  {
+   "title": "Didn't Want To Have To Do It",
+   "artist": "The Lovin' Spoonful",
+   "year": 1966
+  },
+  {
+   "title": "Girl From the North Country",
+   "artist": "Bob Dylan",
+   "year": 1963
+  },
+  {
+   "title": "Crystal Blue Persuasion",
+   "artist": "Tommy James & The Shondells",
+   "year": 1969
+  },
+  {
+   "title": "Blue Velvet",
+   "artist": "Bobby Vinton",
    "year": 1963
   },
   {
@@ -394,23 +469,53 @@
    "year": 1967
   },
   {
-   "title": "The Sound of Silence",
-   "artist": "Simon & Garfunkel",
-   "year": 1964
-  },
-  {
-   "title": "Subterranean Homesick Blues",
-   "artist": "Bob Dylan",
-   "year": 1965
-  },
-  {
-   "title": "Heroes and Villains",
-   "artist": "The Beach Boys",
+   "title": "Ruby Tuesday",
+   "artist": "The Rolling Stones",
    "year": 1967
   },
   {
-   "title": "Crystal Blue Persuasion",
-   "artist": "Tommy James & The Shondells",
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "year": 1963
+  },
+  {
+   "title": "It Ain't Me Babe",
+   "artist": "Bob Dylan",
+   "year": 1964
+  },
+  {
+   "title": "White Rabbit",
+   "artist": "Jefferson Airplane",
+   "year": 1967
+  },
+  {
+   "title": "The Letter",
+   "artist": "The Box Tops",
+   "year": 1967
+  },
+  {
+   "title": "Ring of Fire",
+   "artist": "Johnny Cash",
+   "year": 1963
+  },
+  {
+   "title": "I Want You",
+   "artist": "Bob Dylan",
+   "year": 1966
+  },
+  {
+   "title": "All Tomorrow's Parties",
+   "artist": "The Velvet Underground",
+   "year": 1966
+  },
+  {
+   "title": "Bring It on Home to Me",
+   "artist": "Sam Cooke",
+   "year": 1962
+  },
+  {
+   "title": "Venus",
+   "artist": "Shocking Blue",
    "year": 1969
   },
   {
@@ -424,14 +529,9 @@
    "year": 1967
   },
   {
-   "title": "Bring It on Home to Me",
-   "artist": "Sam Cooke",
-   "year": 1962
-  },
-  {
-   "title": "Venus",
-   "artist": "Shocking Blue",
-   "year": 1969
+   "title": "Surf's Up",
+   "artist": "The Beach Boys",
+   "year": 1971
   },
   {
    "title": "Here Comes the Sun",
@@ -439,52 +539,27 @@
    "year": 1969
   },
   {
+   "title": "Pet Sounds",
+   "artist": "The Beach Boys",
+   "year": 1966
+  },
+  {
    "title": "In My Life",
    "artist": "The Beatles",
    "year": 1965
   },
   {
-   "title": "The Letter",
-   "artist": "The Box Tops",
-   "year": 1967
+   "title": "One",
+   "artist": "Harry Nilsson",
+   "year": 2005
   },
   {
-   "title": "Runaway",
-   "artist": "Del Shannon",
-   "year": 1970
+   "title": "You Are My Destiny",
+   "artist": "Paul Anka",
+   "year": 1957
   },
   {
-   "title": "Blue Velvet",
-   "artist": "Bobby Vinton",
-   "year": 1963
-  },
-  {
-   "title": "Girl From the North Country",
-   "artist": "Bob Dylan",
-   "year": 1963
-  },
-  {
-   "title": "Surfin' Bird",
-   "artist": "The Trashmen",
-   "year": 1963
-  },
-  {
-   "title": "All Tomorrow's Parties",
-   "artist": "The Velvet Underground",
-   "year": 1966
-  },
-  {
-   "title": "Ring of Fire",
-   "artist": "Johnny Cash",
-   "year": 1963
-  },
-  {
-   "title": "Something",
-   "artist": "The Beatles",
-   "year": 1969
-  },
-  {
-   "title": "Norwegian Wood (This Bird Has Flown)",
+   "title": "Help!",
    "artist": "The Beatles",
    "year": 1965
   },
@@ -494,24 +569,9 @@
    "year": 1964
   },
   {
-   "title": "The Times They Are a-Changin'",
-   "artist": "Bob Dylan",
-   "year": 1978
-  },
-  {
-   "title": "Lil' Red Riding Hood",
-   "artist": "Sam the Sham & The Pharaohs",
-   "year": 1986
-  },
-  {
-   "title": "Then He Kissed Me",
-   "artist": "The Crystals",
-   "year": 1963
-  },
-  {
-   "title": "Spooky",
-   "artist": "Classics IV",
-   "year": 1968
+   "title": "I Remember You",
+   "artist": "Frank Ifield",
+   "year": 1962
   },
   {
    "title": "I'm a Believer",
@@ -524,27 +584,17 @@
    "year": 1971
   },
   {
-   "title": "I Am a Rock",
-   "artist": "Simon & Garfunkel",
-   "year": 1966
-  },
-  {
-   "title": "A Day in the Life",
+   "title": "Something",
    "artist": "The Beatles",
-   "year": 1967
+   "year": 1969
   },
   {
-   "title": "You Are My Destiny",
-   "artist": "Paul Anka",
-   "year": 1957
+   "title": "Come A Little Bit Closer",
+   "artist": "Jay & The Americans",
+   "year": 1964
   },
   {
-   "title": "One",
-   "artist": "Harry Nilsson",
-   "year": 2005
-  },
-  {
-   "title": "Help!",
+   "title": "Norwegian Wood (This Bird Has Flown)",
    "artist": "The Beatles",
    "year": 1965
   },
@@ -554,59 +604,14 @@
    "year": 1967
   },
   {
-   "title": "I Want You",
-   "artist": "Bob Dylan",
-   "year": 1966
+   "title": "Expecting To Fly",
+   "artist": "Buffalo Springfield",
+   "year": 1967
   },
   {
-   "title": "I Remember You",
-   "artist": "Frank Ifield",
-   "year": 1962
-  },
-  {
-   "title": "Mr. Tambourine Man",
-   "artist": "The Byrds",
-   "year": 1969
-  },
-  {
-   "title": "Michelle",
-   "artist": "The Beatles",
-   "year": 1965
-  },
-  {
-   "title": "It Ain't Me Babe",
-   "artist": "Bob Dylan",
-   "year": 1964
-  },
-  {
-   "title": "Scarborough Fair / Canticle",
-   "artist": "Simon & Garfunkel",
-   "year": 1966
-  },
-  {
-   "title": "Surf's Up",
-   "artist": "The Beach Boys",
-   "year": 1971
-  },
-  {
-   "title": "Crying",
-   "artist": "Roy Orbison",
-   "year": 1961
-  },
-  {
-   "title": "A Change Is Gonna Come",
-   "artist": "Sam Cooke",
-   "year": 1964
-  },
-  {
-   "title": "Run Run Run",
-   "artist": "The Velvet Underground",
-   "year": 1966
-  },
-  {
-   "title": "Pet Sounds",
-   "artist": "The Beach Boys",
-   "year": 1966
+   "title": "Surfin' Bird",
+   "artist": "The Trashmen",
+   "year": 1963
   },
   {
    "title": "Don't Worry Baby",
@@ -614,8 +619,18 @@
    "year": 1964
   },
   {
-   "title": "What Goes On",
-   "artist": "The Velvet Underground",
+   "title": "A Day in the Life",
+   "artist": "The Beatles",
+   "year": 1967
+  },
+  {
+   "title": "A Change Is Gonna Come",
+   "artist": "Sam Cooke",
+   "year": 1964
+  },
+  {
+   "title": "Raindrops Keep Fallin' On My Head",
+   "artist": "B.J. Thomas",
    "year": 1969
   },
   {
@@ -624,9 +639,74 @@
    "year": 1963
   },
   {
-   "title": "Drive My Car",
+   "title": "It's All Over Now, Baby Blue",
+   "artist": "Bob Dylan",
+   "year": 1965
+  },
+  {
+   "title": "Crimson & Clover",
+   "artist": "Tommy James & The Shondells",
+   "year": 1967
+  },
+  {
+   "title": "I Am a Rock",
+   "artist": "Simon & Garfunkel",
+   "year": 1966
+  },
+  {
+   "title": "Michelle",
    "artist": "The Beatles",
    "year": 1965
+  },
+  {
+   "title": "Crying",
+   "artist": "Roy Orbison",
+   "year": 1961
+  },
+  {
+   "title": "Run Run Run",
+   "artist": "The Velvet Underground",
+   "year": 1966
+  },
+  {
+   "title": "Emotions",
+   "artist": "Brenda Lee",
+   "year": 1961
+  },
+  {
+   "title": "Scarborough Fair / Canticle",
+   "artist": "Simon & Garfunkel",
+   "year": 1966
+  },
+  {
+   "title": "Then He Kissed Me",
+   "artist": "The Crystals",
+   "year": 1963
+  },
+  {
+   "title": "Rhythm of the Rain",
+   "artist": "The Cascades",
+   "year": 1962
+  },
+  {
+   "title": "Visions of Johanna",
+   "artist": "Bob Dylan",
+   "year": 1966
+  },
+  {
+   "title": "Mr. Tambourine Man",
+   "artist": "The Byrds",
+   "year": 1969
+  },
+  {
+   "title": "What Goes On",
+   "artist": "The Velvet Underground",
+   "year": 1969
+  },
+  {
+   "title": "You'll Never Walk Alone",
+   "artist": "Gerry & The Pacemakers",
+   "year": 1964
   },
   {
    "title": "Let It Be",
@@ -639,64 +719,29 @@
    "year": 1965
   },
   {
-   "title": "Will You Love Me Tomorrow",
-   "artist": "The Shirelles",
-   "year": 1963
-  },
-  {
-   "title": "Emotions",
-   "artist": "Brenda Lee",
-   "year": 1961
-  },
-  {
-   "title": "It's All Over Now, Baby Blue",
-   "artist": "Bob Dylan",
-   "year": 1965
-  },
-  {
-   "title": "Piece of My Heart",
-   "artist": "Big Brother & The Holding Company",
-   "year": 1968
-  },
-  {
    "title": "Girl",
    "artist": "The Beatles",
    "year": 1965
   },
   {
-   "title": "My Girl",
-   "artist": "The Temptations",
-   "year": 1964
-  },
-  {
-   "title": "Here, There and Everywhere",
-   "artist": "The Beatles",
+   "title": "Sunshine Superman",
+   "artist": "Donovan",
    "year": 1966
   },
   {
-   "title": "You'll Never Walk Alone",
-   "artist": "Gerry & The Pacemakers",
-   "year": 1964
-  },
-  {
-   "title": "Soul Kitchen",
-   "artist": "The Doors",
+   "title": "All You Need Is Love",
+   "artist": "The Beatles",
    "year": 1967
   },
   {
-   "title": "Rhythm of the Rain",
-   "artist": "The Cascades",
-   "year": 1962
-  },
-  {
-   "title": "Touch Me",
-   "artist": "The Doors",
-   "year": 1968
-  },
-  {
-   "title": "Visions of Johanna",
-   "artist": "Bob Dylan",
+   "title": "Let's Go Away for Awhile",
+   "artist": "The Beach Boys",
    "year": 1966
+  },
+  {
+   "title": "I'm Set Free",
+   "artist": "The Velvet Underground",
+   "year": 1969
   },
   {
    "title": "Yesterday",
@@ -704,28 +749,58 @@
    "year": 1965
   },
   {
-   "title": "Hurdy Gurdy Man",
-   "artist": "Donovan",
-   "year": 1968
+   "title": "I'm Waiting for the Man",
+   "artist": "The Velvet Underground",
+   "year": 1966
   },
   {
-   "title": "Wednesday Morning, 3 A.M.",
-   "artist": "Simon & Garfunkel",
-   "year": 1964
+   "title": "Soul Kitchen",
+   "artist": "The Doors",
+   "year": 1967
   },
   {
-   "title": "In the Ghetto",
-   "artist": "Elvis Presley",
-   "year": 1969
+   "title": "Drive My Car",
+   "artist": "The Beatles",
+   "year": 1965
   },
   {
-   "title": "Mrs. Robinson",
-   "artist": "Simon & Garfunkel",
-   "year": 1968
+   "title": "Will You Love Me Tomorrow",
+   "artist": "The Shirelles",
+   "year": 1963
+  },
+  {
+   "title": "Barbara Ann",
+   "artist": "The Beach Boys",
+   "year": 1965
+  },
+  {
+   "title": "Here, There and Everywhere",
+   "artist": "The Beatles",
+   "year": 1966
   },
   {
    "title": "A Hazy Shade of Winter",
    "artist": "Simon & Garfunkel",
+   "year": 1966
+  },
+  {
+   "title": "Riders on the Storm",
+   "artist": "The Doors",
+   "year": 1971
+  },
+  {
+   "title": "My Girl",
+   "artist": "The Temptations",
+   "year": 1964
+  },
+  {
+   "title": "Surfin' U.S.A.",
+   "artist": "The Beach Boys",
+   "year": 1963
+  },
+  {
+   "title": "Sugar Town",
+   "artist": "Nancy Sinatra",
    "year": 1966
   },
   {
@@ -734,69 +809,19 @@
    "year": 1970
   },
   {
-   "title": "Expecting To Fly",
-   "artist": "Buffalo Springfield",
-   "year": 1967
-  },
-  {
-   "title": "Surfin' U.S.A.",
-   "artist": "The Beach Boys",
-   "year": 1963
-  },
-  {
-   "title": "Sunny",
-   "artist": "Bobby Hebb",
-   "year": 1966
-  },
-  {
-   "title": "Wild Thing",
-   "artist": "The Troggs",
-   "year": 1973
-  },
-  {
-   "title": "Let's Go Away for Awhile",
-   "artist": "The Beach Boys",
-   "year": 1966
-  },
-  {
-   "title": "Barbara Ann",
-   "artist": "The Beach Boys",
-   "year": 1965
-  },
-  {
    "title": "Forever",
    "artist": "The Little Dippers",
    "year": 1959
   },
   {
-   "title": "The Witch",
-   "artist": "The Sonics",
-   "year": 1964
-  },
-  {
-   "title": "Magic Carpet Ride",
-   "artist": "Steppenwolf",
+   "title": "Touch Me",
+   "artist": "The Doors",
    "year": 1968
   },
   {
-   "title": "Riders on the Storm",
-   "artist": "The Doors",
-   "year": 1971
-  },
-  {
-   "title": "I'm Set Free",
-   "artist": "The Velvet Underground",
-   "year": 1969
-  },
-  {
-   "title": "Under the Boardwalk",
-   "artist": "The Drifters",
-   "year": 1965
-  },
-  {
-   "title": "Cigarettes and Coffee",
-   "artist": "Otis Redding",
-   "year": 1966
+   "title": "Mrs. Robinson",
+   "artist": "Simon & Garfunkel",
+   "year": 1968
   },
   {
    "title": "Suzanne",
@@ -804,9 +829,29 @@
    "year": 1967
   },
   {
-   "title": "Jesus",
+   "title": "Heroin",
    "artist": "The Velvet Underground",
-   "year": 1969
+   "year": 1966
+  },
+  {
+   "title": "Piece of My Heart",
+   "artist": "Big Brother & The Holding Company",
+   "year": 1968
+  },
+  {
+   "title": "Nowhere Man",
+   "artist": "The Beatles",
+   "year": 1965
+  },
+  {
+   "title": "A Hard Rain's a-Gonna Fall",
+   "artist": "Bob Dylan",
+   "year": 1963
+  },
+  {
+   "title": "Under the Boardwalk",
+   "artist": "The Drifters",
+   "year": 1965
   },
   {
    "title": "Bus Stop",
@@ -814,9 +859,89 @@
    "year": 1966
   },
   {
-   "title": "Taxman",
-   "artist": "The Beatles",
+   "title": "In the Ghetto",
+   "artist": "Elvis Presley",
+   "year": 1969
+  },
+  {
+   "title": "She Belongs to Me",
+   "artist": "Bob Dylan",
+   "year": 1965
+  },
+  {
+   "title": "Sunny",
+   "artist": "Bobby Hebb",
    "year": 1966
+  },
+  {
+   "title": "Jesus",
+   "artist": "The Velvet Underground",
+   "year": 1969
+  },
+  {
+   "title": "You Don't Have To Say You Love Me",
+   "artist": "Dusty Springfield",
+   "year": 1966
+  },
+  {
+   "title": "Tired of Waiting for You",
+   "artist": "The Kinks",
+   "year": 1965
+  },
+  {
+   "title": "Animal Farm",
+   "artist": "The Kinks",
+   "year": 1968
+  },
+  {
+   "title": "Wednesday Morning, 3 A.M.",
+   "artist": "Simon & Garfunkel",
+   "year": 1964
+  },
+  {
+   "title": "We've Gotta Get Out of This Place",
+   "artist": "The Animals",
+   "year": 1965
+  },
+  {
+   "title": "Wild Thing",
+   "artist": "The Troggs",
+   "year": 1973
+  },
+  {
+   "title": "The Windmills of Your Mind",
+   "artist": "Dusty Springfield",
+   "year": 1969
+  },
+  {
+   "title": "I Feel Free",
+   "artist": "Cream",
+   "year": 1966
+  },
+  {
+   "title": "Nights in White Satin",
+   "artist": "The Moody Blues",
+   "year": 1967
+  },
+  {
+   "title": "Baby, I Love You",
+   "artist": "The Ronettes",
+   "year": 1963
+  },
+  {
+   "title": "The 59th Street Bridge Song (Feelin' Groovy)",
+   "artist": "Simon & Garfunkel",
+   "year": 1966
+  },
+  {
+   "title": "Magic Carpet Ride",
+   "artist": "Steppenwolf",
+   "year": 1968
+  },
+  {
+   "title": "Desolation Row",
+   "artist": "Bob Dylan",
+   "year": 1965
   },
   {
    "title": "She's Not There",
@@ -829,8 +954,8 @@
    "year": 1967
   },
   {
-   "title": "The 59th Street Bridge Song (Feelin' Groovy)",
-   "artist": "Simon & Garfunkel",
+   "title": "Just Like a Woman",
+   "artist": "Bob Dylan",
    "year": 1966
   },
   {
@@ -839,98 +964,13 @@
    "year": 1971
   },
   {
-   "title": "Baby, I Love You",
-   "artist": "The Ronettes",
-   "year": 1963
-  },
-  {
-   "title": "A Hard Rain's a-Gonna Fall",
+   "title": "Blowin' in the Wind",
    "artist": "Bob Dylan",
    "year": 1963
   },
   {
-   "title": "She Belongs to Me",
-   "artist": "Bob Dylan",
-   "year": 1965
-  },
-  {
-   "title": "The Windmills of Your Mind",
-   "artist": "Dusty Springfield",
-   "year": 1969
-  },
-  {
-   "title": "Ticket to Ride",
-   "artist": "The Beatles",
-   "year": 1965
-  },
-  {
-   "title": "All My Loving",
-   "artist": "The Beatles",
-   "year": 1963
-  },
-  {
-   "title": "To Love Somebody",
-   "artist": "Bee Gees",
-   "year": 1967
-  },
-  {
-   "title": "I Am the Walrus",
-   "artist": "The Beatles",
-   "year": 1967
-  },
-  {
-   "title": "Eve Of Destruction",
-   "artist": "Barry McGuire",
-   "year": 1965
-  },
-  {
-   "title": "Once I Was",
-   "artist": "Tim Buckley",
-   "year": 1967
-  },
-  {
-   "title": "Twist and Shout",
-   "artist": "The Beatles",
-   "year": 1963
-  },
-  {
-   "title": "Desolation Row",
-   "artist": "Bob Dylan",
-   "year": 1965
-  },
-  {
-   "title": "I Feel Free",
-   "artist": "Cream",
-   "year": 1966
-  },
-  {
-   "title": "Hello Goodbye",
-   "artist": "The Beatles",
-   "year": 1967
-  },
-  {
-   "title": "Me and Bobby McGee",
-   "artist": "Janis Joplin",
-   "year": 1970
-  },
-  {
-   "title": "Fire",
-   "artist": "The Crazy World Of Arthur Brown",
-   "year": 1968
-  },
-  {
-   "title": "Some Kinda Love",
-   "artist": "The Velvet Underground",
-   "year": 1969
-  },
-  {
-   "title": "Different Drum",
-   "artist": "The Stone Poneys",
-   "year": 1967
-  },
-  {
-   "title": "Voodoo Child (Slight Return)",
-   "artist": "Jimi Hendrix",
+   "title": "Hurdy Gurdy Man",
+   "artist": "Donovan",
    "year": 1968
   },
   {
@@ -939,69 +979,29 @@
    "year": 1966
   },
   {
-   "title": "Just Like a Woman",
-   "artist": "Bob Dylan",
-   "year": 1966
-  },
-  {
-   "title": "While My Guitar Gently Weeps",
-   "artist": "The Beatles",
-   "year": 1968
-  },
-  {
-   "title": "California Girls",
-   "artist": "The Beach Boys",
+   "title": "Eve Of Destruction",
+   "artist": "Barry McGuire",
    "year": 1965
   },
   {
-   "title": "Mr. Soul",
-   "artist": "Buffalo Springfield",
+   "title": "To Love Somebody",
+   "artist": "Bee Gees",
    "year": 1967
   },
   {
-   "title": "You Don't Have To Say You Love Me",
-   "artist": "Dusty Springfield",
+   "title": "Taxman",
+   "artist": "The Beatles",
    "year": 1966
-  },
-  {
-   "title": "Delilah",
-   "artist": "Tom Jones",
-   "year": 1968
-  },
-  {
-   "title": "Happiness Is a Warm Gun",
-   "artist": "The Beatles",
-   "year": 1968
-  },
-  {
-   "title": "Baby Driver",
-   "artist": "Simon & Garfunkel",
-   "year": 1969
-  },
-  {
-   "title": "Blowin' in the Wind",
-   "artist": "Bob Dylan",
-   "year": 1963
-  },
-  {
-   "title": "Nights in White Satin",
-   "artist": "The Moody Blues",
-   "year": 1967
-  },
-  {
-   "title": "Dear Prudence",
-   "artist": "The Beatles",
-   "year": 1968
-  },
-  {
-   "title": "Incense And Peppermints",
-   "artist": "Strawberry Alarm Clock",
-   "year": 1967
   },
   {
    "title": "Louie Louie",
    "artist": "The Kingsmen",
    "year": 1963
+  },
+  {
+   "title": "Incense And Peppermints",
+   "artist": "Strawberry Alarm Clock",
+   "year": 1967
   }
  ]
 }

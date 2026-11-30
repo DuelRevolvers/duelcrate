@@ -1,7 +1,7 @@
 {
  "name": "90s",
  "tag": "90s",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Lovefool",
@@ -14,14 +14,14 @@
    "year": 1997
   },
   {
-   "title": "Black Hole Sun",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
    "title": "No Scrubs",
    "artist": "TLC",
    "year": 1999
+  },
+  {
+   "title": "Black Hole Sun",
+   "artist": "Soundgarden",
+   "year": 1994
   },
   {
    "title": "Don't Speak",
@@ -29,14 +29,14 @@
    "year": 1995
   },
   {
-   "title": "My Own Worst Enemy",
-   "artist": "Lit",
-   "year": 1999
-  },
-  {
    "title": "You Get What You Give",
    "artist": "New Radicals",
    "year": 1998
+  },
+  {
+   "title": "My Own Worst Enemy",
+   "artist": "Lit",
+   "year": 1999
   },
   {
    "title": "...Baby One More Time",
@@ -44,9 +44,9 @@
    "year": 1998
   },
   {
-   "title": "Two Princes",
-   "artist": "Spin Doctors",
-   "year": 1991
+   "title": "Human Nature",
+   "artist": "Madonna",
+   "year": 1994
   },
   {
    "title": "Losing My Religion",
@@ -54,19 +54,9 @@
    "year": 1991
   },
   {
-   "title": "Your Woman",
-   "artist": "White Town",
-   "year": 1996
-  },
-  {
-   "title": "Human Nature",
-   "artist": "Madonna",
-   "year": 1994
-  },
-  {
-   "title": "Black",
-   "artist": "Pearl Jam",
-   "year": 1992
+   "title": "Two Princes",
+   "artist": "Spin Doctors",
+   "year": 1991
   },
   {
    "title": "Poison",
@@ -74,9 +64,19 @@
    "year": 1989
   },
   {
-   "title": "Everybody (Backstreet's Back)",
-   "artist": "Backstreet Boys",
-   "year": 1997
+   "title": "Your Woman",
+   "artist": "White Town",
+   "year": 1996
+  },
+  {
+   "title": "Black",
+   "artist": "Pearl Jam",
+   "year": 1992
+  },
+  {
+   "title": "The Sign",
+   "artist": "Ace of Base",
+   "year": 1993
   },
   {
    "title": "Gangsta's Paradise",
@@ -87,16 +87,6 @@
    "title": "Iris",
    "artist": "Goo Goo Dolls",
    "year": 1998
-  },
-  {
-   "title": "The Sign",
-   "artist": "Ace of Base",
-   "year": 1993
-  },
-  {
-   "title": "I Want It That Way",
-   "artist": "Backstreet Boys",
-   "year": 1999
   },
   {
    "title": "Here's Where the Story Ends",
@@ -114,9 +104,9 @@
    "year": 1999
   },
   {
-   "title": "Just a Girl",
-   "artist": "No Doubt",
-   "year": 1995
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys",
+   "year": 1999
   },
   {
    "title": "What's Up?",
@@ -124,14 +114,24 @@
    "year": 1992
   },
   {
-   "title": "Return of the Mack",
-   "artist": "Mark Morrison",
+   "title": "Just a Girl",
+   "artist": "No Doubt",
    "year": 1995
   },
   {
    "title": "It Ain't Over 'til It's Over",
    "artist": "Lenny Kravitz",
    "year": 1988
+  },
+  {
+   "title": "Everybody (Backstreet's Back)",
+   "artist": "Backstreet Boys",
+   "year": 1997
+  },
+  {
+   "title": "Return of the Mack",
+   "artist": "Mark Morrison",
+   "year": 1995
   },
   {
    "title": "Pepper",
@@ -149,19 +149,14 @@
    "year": 1994
   },
   {
-   "title": "The Rhythm of the Night",
-   "artist": "Corona",
-   "year": 1993
+   "title": "Be My Lover",
+   "artist": "La Bouche",
+   "year": 1994
   },
   {
    "title": "Tubthumping",
    "artist": "Chumbawamba",
    "year": 1997
-  },
-  {
-   "title": "Be My Lover",
-   "artist": "La Bouche",
-   "year": 1994
   },
   {
    "title": "Fantasy",
@@ -174,9 +169,14 @@
    "year": 1994
   },
   {
-   "title": "Summertime",
-   "artist": "The Sundays",
-   "year": 1997
+   "title": "The Rhythm of the Night",
+   "artist": "Corona",
+   "year": 1993
+  },
+  {
+   "title": "Closing Time",
+   "artist": "Semisonic",
+   "year": 1998
   },
   {
    "title": "Flagpole Sitta",
@@ -189,19 +189,9 @@
    "year": 1997
   },
   {
-   "title": "The Boy Is Mine",
-   "artist": "Brandy",
-   "year": 1998
-  },
-  {
-   "title": "Sex and Candy",
-   "artist": "Marcy Playground",
-   "year": 1995
-  },
-  {
-   "title": "Carnival",
-   "artist": "The Cardigans",
-   "year": 1995
+   "title": "Summertime",
+   "artist": "The Sundays",
+   "year": 1997
   },
   {
    "title": "Fake Plastic Trees",
@@ -214,14 +204,24 @@
    "year": 2000
   },
   {
-   "title": "There She Goes",
-   "artist": "The La's",
-   "year": 1990
+   "title": "Carnival",
+   "artist": "The Cardigans",
+   "year": 1995
   },
   {
-   "title": "Come as You Are",
-   "artist": "Nirvana",
-   "year": 1991
+   "title": "In the Meantime",
+   "artist": "Spacehog",
+   "year": 1994
+  },
+  {
+   "title": "The Boy Is Mine",
+   "artist": "Brandy",
+   "year": 1998
+  },
+  {
+   "title": "Walkin' on the Sun",
+   "artist": "Smash Mouth",
+   "year": 1997
   },
   {
    "title": "Linger",
@@ -229,9 +229,24 @@
    "year": 1993
   },
   {
-   "title": "Walkin' on the Sun",
-   "artist": "Smash Mouth",
-   "year": 1997
+   "title": "Come as You Are",
+   "artist": "Nirvana",
+   "year": 1991
+  },
+  {
+   "title": "Sex and Candy",
+   "artist": "Marcy Playground",
+   "year": 1995
+  },
+  {
+   "title": "Waterfalls",
+   "artist": "TLC",
+   "year": 1994
+  },
+  {
+   "title": "She's So High",
+   "artist": "Tal Bachman",
+   "year": 1998
   },
   {
    "title": "Boom, Boom, Boom, Boom!!",
@@ -244,14 +259,9 @@
    "year": 1991
   },
   {
-   "title": "Waterfalls",
-   "artist": "TLC",
-   "year": 1994
-  },
-  {
-   "title": "Mr. Jones",
-   "artist": "Counting Crows",
-   "year": 1991
+   "title": "There She Goes",
+   "artist": "The La's",
+   "year": 1990
   },
   {
    "title": "Heart-Shaped Box",
@@ -259,34 +269,14 @@
    "year": 1993
   },
   {
+   "title": "Mr. Jones",
+   "artist": "Counting Crows",
+   "year": 1991
+  },
+  {
    "title": "Blue Light",
    "artist": "Mazzy Star",
    "year": 1993
-  },
-  {
-   "title": "Rhythm Is a Dancer",
-   "artist": "Snap!",
-   "year": 1992
-  },
-  {
-   "title": "Freed from Desire",
-   "artist": "Gala",
-   "year": 1996
-  },
-  {
-   "title": "No Rain",
-   "artist": "Blind Melon",
-   "year": 1992
-  },
-  {
-   "title": "She's So High",
-   "artist": "Tal Bachman",
-   "year": 1998
-  },
-  {
-   "title": "Pony",
-   "artist": "Ginuwine",
-   "year": 1996
   },
   {
    "title": "Another Night",
@@ -294,9 +284,9 @@
    "year": 1993
   },
   {
-   "title": "When You're Gone",
-   "artist": "The Cranberries",
-   "year": 1996
+   "title": "Lemon Tree",
+   "artist": "Fool's Garden",
+   "year": 1995
   },
   {
    "title": "High and Dry",
@@ -304,44 +294,29 @@
    "year": 1994
   },
   {
-   "title": "All Star",
-   "artist": "Smash Mouth",
-   "year": 1997
+   "title": "Rhythm Is a Dancer",
+   "artist": "Snap!",
+   "year": 1992
   },
   {
-   "title": "Just",
-   "artist": "Radiohead",
-   "year": 1994
-  },
-  {
-   "title": "I Wish",
-   "artist": "Skee-Lo",
+   "title": "What I Got",
+   "artist": "Sublime",
    "year": 1995
   },
   {
-   "title": "Violet",
-   "artist": "Hole",
-   "year": 1991
+   "title": "No Rain",
+   "artist": "Blind Melon",
+   "year": 1992
   },
   {
-   "title": "Teenage Dirtbag",
-   "artist": "Wheatus",
-   "year": 2000
+   "title": "Pony",
+   "artist": "Ginuwine",
+   "year": 1996
   },
   {
-   "title": "Candy Rain",
-   "artist": "Soul for Real",
-   "year": 1994
-  },
-  {
-   "title": "Mambo No. 5 (A Little Bit Of...)",
-   "artist": "Lou Bega",
-   "year": 1999
-  },
-  {
-   "title": "Groove Is in the Heart",
-   "artist": "Deee-Lite",
-   "year": 1990
+   "title": "Freed from Desire",
+   "artist": "Gala",
+   "year": 1996
   },
   {
    "title": "Fly Away",
@@ -349,19 +324,49 @@
    "year": 1998
   },
   {
+   "title": "Candy Rain",
+   "artist": "Soul for Real",
+   "year": 1994
+  },
+  {
+   "title": "Just",
+   "artist": "Radiohead",
+   "year": 1994
+  },
+  {
+   "title": "When You're Gone",
+   "artist": "The Cranberries",
+   "year": 1996
+  },
+  {
    "title": "Mr. Vain",
    "artist": "Culture Beat",
    "year": 1993
   },
   {
-   "title": "A Girl Like You",
-   "artist": "Edwyn Collins",
-   "year": 1994
+   "title": "All Star",
+   "artist": "Smash Mouth",
+   "year": 1997
   },
   {
-   "title": "Would I Lie to You?",
-   "artist": "Charles & Eddie",
-   "year": 1992
+   "title": "Groove Is in the Heart",
+   "artist": "Deee-Lite",
+   "year": 1990
+  },
+  {
+   "title": "Mambo No. 5 (A Little Bit Of...)",
+   "artist": "Lou Bega",
+   "year": 1999
+  },
+  {
+   "title": "Cannonball",
+   "artist": "The Breeders",
+   "year": 1993
+  },
+  {
+   "title": "Teenage Dirtbag",
+   "artist": "Wheatus",
+   "year": 2000
   },
   {
    "title": "Remember the Time",
@@ -374,8 +379,43 @@
    "year": 1992
   },
   {
+   "title": "Violet",
+   "artist": "Hole",
+   "year": 1991
+  },
+  {
+   "title": "Barbie Girl",
+   "artist": "Aqua",
+   "year": 1997
+  },
+  {
+   "title": "I Wish",
+   "artist": "Skee-Lo",
+   "year": 1995
+  },
+  {
    "title": "Lithium",
    "artist": "Nirvana",
+   "year": 1990
+  },
+  {
+   "title": "Nutshell",
+   "artist": "Alice in Chains",
+   "year": 1994
+  },
+  {
+   "title": "One Week",
+   "artist": "Barenaked Ladies",
+   "year": 1998
+  },
+  {
+   "title": "No Diggity",
+   "artist": "Blackstreet",
+   "year": 1996
+  },
+  {
+   "title": "Even Flow",
+   "artist": "Pearl Jam",
    "year": 1990
   },
   {
@@ -384,18 +424,13 @@
    "year": 1996
   },
   {
-   "title": "Lemon Tree",
-   "artist": "Fool's Garden",
-   "year": 1995
+   "title": "Would I Lie to You?",
+   "artist": "Charles & Eddie",
+   "year": 1992
   },
   {
-   "title": "One Week",
-   "artist": "Barenaked Ladies",
-   "year": 1998
-  },
-  {
-   "title": "Nutshell",
-   "artist": "Alice in Chains",
+   "title": "Lump",
+   "artist": "The Presidents of the United States of America",
    "year": 1994
   },
   {
@@ -404,8 +439,8 @@
    "year": 1997
   },
   {
-   "title": "Sabotage",
-   "artist": "Beastie Boys",
+   "title": "I Want You",
+   "artist": "Savage Garden",
    "year": 1994
   },
   {
@@ -414,18 +449,28 @@
    "year": 1991
   },
   {
-   "title": "Even Flow",
-   "artist": "Pearl Jam",
-   "year": 1990
+   "title": "A Girl Like You",
+   "artist": "Edwyn Collins",
+   "year": 1994
   },
   {
-   "title": "No Diggity",
-   "artist": "Blackstreet",
-   "year": 1996
+   "title": "Sabotage",
+   "artist": "Beastie Boys",
+   "year": 1994
   },
   {
    "title": "Basket Case",
    "artist": "Green Day",
+   "year": 1993
+  },
+  {
+   "title": "Save Tonight",
+   "artist": "Eagle-Eye Cherry",
+   "year": 1997
+  },
+  {
+   "title": "Shine",
+   "artist": "Collective Soul",
    "year": 1993
   },
   {
@@ -434,14 +479,14 @@
    "year": 1996
   },
   {
-   "title": "Lump",
-   "artist": "The Presidents of the United States of America",
-   "year": 1994
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "year": 1991
   },
   {
-   "title": "I Want You",
-   "artist": "Savage Garden",
-   "year": 1994
+   "title": "Inside Out",
+   "artist": "EVE 6",
+   "year": 1998
   },
   {
    "title": "Man in the Box",
@@ -454,19 +499,9 @@
    "year": 1993
   },
   {
-   "title": "Shine",
-   "artist": "Collective Soul",
-   "year": 1993
-  },
-  {
-   "title": "Crucified",
-   "artist": "Army of Lovers",
-   "year": 1991
-  },
-  {
-   "title": "Doll Parts",
-   "artist": "Hole",
-   "year": 1991
+   "title": "Bailando",
+   "artist": "Paradisio",
+   "year": 1995
   },
   {
    "title": "Santa Monica",
@@ -474,19 +509,14 @@
    "year": 1995
   },
   {
-   "title": "Far Behind",
-   "artist": "Candlebox",
-   "year": 1992
-  },
-  {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
+   "title": "In Bloom",
+   "artist": "Nirvana",
    "year": 1991
   },
   {
-   "title": "Bailando",
-   "artist": "Paradisio",
-   "year": 1995
+   "title": "In the Closet",
+   "artist": "Michael Jackson",
+   "year": 1991
   },
   {
    "title": "Wonderwall",
@@ -494,7 +524,32 @@
    "year": 1995
   },
   {
-   "title": "In Bloom",
+   "title": "Disco 2000",
+   "artist": "Pulp",
+   "year": 1995
+  },
+  {
+   "title": "Doll Parts",
+   "artist": "Hole",
+   "year": 1991
+  },
+  {
+   "title": "Anti-Hero",
+   "artist": "Taylor Swift",
+   "year": 2022
+  },
+  {
+   "title": "Only Wanna Be With You",
+   "artist": "Hootie & The Blowfish",
+   "year": 1992
+  },
+  {
+   "title": "Crucified",
+   "artist": "Army of Lovers",
+   "year": 1991
+  },
+  {
+   "title": "Drain You",
    "artist": "Nirvana",
    "year": 1991
   },
@@ -504,39 +559,14 @@
    "year": 1995
   },
   {
-   "title": "Disco 2000",
-   "artist": "Pulp",
-   "year": 1995
+   "title": "November Rain",
+   "artist": "Guns N' Roses",
+   "year": 1986
   },
   {
-   "title": "Anti-Hero",
-   "artist": "Taylor Swift",
-   "year": 2022
-  },
-  {
-   "title": "Brain Stew",
-   "artist": "Green Day",
-   "year": 1995
-  },
-  {
-   "title": "Drain You",
-   "artist": "Nirvana",
-   "year": 1991
-  },
-  {
-   "title": "End of the Road",
-   "artist": "Boyz II Men",
-   "year": 1992
-  },
-  {
-   "title": "As Long as You Love Me",
-   "artist": "Backstreet Boys",
-   "year": 1997
-  },
-  {
-   "title": "All Apologies",
-   "artist": "Nirvana",
-   "year": 1993
+   "title": "U Can't Touch This",
+   "artist": "MC Hammer",
+   "year": 1990
   },
   {
    "title": "Malibu",
@@ -544,28 +574,13 @@
    "year": 1991
   },
   {
-   "title": "Hunger Strike",
-   "artist": "Temple of the Dog",
-   "year": 1990
-  },
-  {
-   "title": "Only Wanna Be With You",
-   "artist": "Hootie & The Blowfish",
-   "year": 1992
-  },
-  {
-   "title": "Can I Kick It?",
-   "artist": "A Tribe Called Quest",
-   "year": 1990
-  },
-  {
-   "title": "Laid",
-   "artist": "James",
-   "year": 1993
-  },
-  {
    "title": "This Is How We Do It",
    "artist": "Montell Jordan",
+   "year": 1995
+  },
+  {
+   "title": "Brain Stew",
+   "artist": "Green Day",
    "year": 1995
   },
   {
@@ -574,44 +589,19 @@
    "year": 1988
   },
   {
-   "title": "If You Could Only See",
-   "artist": "Tonic",
-   "year": 1996
+   "title": "Can I Kick It?",
+   "artist": "A Tribe Called Quest",
+   "year": 1990
   },
   {
-   "title": "Let Her Cry",
-   "artist": "Hootie & The Blowfish",
-   "year": 1994
-  },
-  {
-   "title": "You Oughta Know",
-   "artist": "Alanis Morissette",
-   "year": 1994
-  },
-  {
-   "title": "Baby, I Love Your Way",
-   "artist": "Big Mountain",
-   "year": 1994
-  },
-  {
-   "title": "Hey Jealousy",
-   "artist": "Gin Blossoms",
-   "year": 1989
-  },
-  {
-   "title": "Aneurysm",
+   "title": "All Apologies",
    "artist": "Nirvana",
-   "year": 1991
+   "year": 1993
   },
   {
-   "title": "How Bizarre",
-   "artist": "OMC",
-   "year": 1995
-  },
-  {
-   "title": "Always Be My Baby",
-   "artist": "Mariah Carey",
-   "year": 1995
+   "title": "Hunger Strike",
+   "artist": "Temple of the Dog",
+   "year": 1990
   },
   {
    "title": "Check the Rhime",
@@ -619,19 +609,74 @@
    "year": 1991
   },
   {
-   "title": "Peaches",
-   "artist": "The Presidents of the United States of America",
+   "title": "As Long as You Love Me",
+   "artist": "Backstreet Boys",
+   "year": 1997
+  },
+  {
+   "title": "Baby, I Love Your Way",
+   "artist": "Big Mountain",
+   "year": 1994
+  },
+  {
+   "title": "Far Behind",
+   "artist": "Candlebox",
+   "year": 1992
+  },
+  {
+   "title": "End of the Road",
+   "artist": "Boyz II Men",
+   "year": 1992
+  },
+  {
+   "title": "Always Be My Baby",
+   "artist": "Mariah Carey",
    "year": 1995
   },
   {
-   "title": "My Favourite Game",
-   "artist": "The Cardigans",
-   "year": 1998
+   "title": "Ready or Not",
+   "artist": "Fugees",
+   "year": 1996
   },
   {
    "title": "No Excuses",
    "artist": "Alice in Chains",
    "year": 1993
+  },
+  {
+   "title": "Club Bizarre",
+   "artist": "U96",
+   "year": 1994
+  },
+  {
+   "title": "Peaches",
+   "artist": "The Presidents of the United States of America",
+   "year": 1995
+  },
+  {
+   "title": "If You Could Only See",
+   "artist": "Tonic",
+   "year": 1996
+  },
+  {
+   "title": "You Oughta Know",
+   "artist": "Alanis Morissette",
+   "year": 1994
+  },
+  {
+   "title": "Let Her Cry",
+   "artist": "Hootie & The Blowfish",
+   "year": 1994
+  },
+  {
+   "title": "Think About The Way",
+   "artist": "Ice MC",
+   "year": 1994
+  },
+  {
+   "title": "How Bizarre",
+   "artist": "OMC",
+   "year": 1995
   },
   {
    "title": "Creep",
@@ -644,59 +689,19 @@
    "year": 1994
   },
   {
-   "title": "Ready or Not",
-   "artist": "Fugees",
-   "year": 1996
-  },
-  {
-   "title": "Jennifer's Body",
-   "artist": "Hole",
-   "year": 1994
-  },
-  {
-   "title": "Possum Kingdom",
-   "artist": "Toadies",
-   "year": 1992
-  },
-  {
-   "title": "Think About The Way",
-   "artist": "Ice MC",
-   "year": 1994
-  },
-  {
    "title": "Coco Jamboo",
    "artist": "Mr. President",
    "year": 1996
   },
   {
-   "title": "Zombie",
-   "artist": "The Cranberries",
-   "year": 1994
+   "title": "Hey Jealousy",
+   "artist": "Gin Blossoms",
+   "year": 1989
   },
   {
-   "title": "Get A Way",
-   "artist": "Maxx",
-   "year": 1993
-  },
-  {
-   "title": "Torn",
-   "artist": "Natalie Imbruglia",
-   "year": 1997
-  },
-  {
-   "title": "There She Goes",
-   "artist": "Sixpence None the Richer",
-   "year": 1998
-  },
-  {
-   "title": "Set Adrift on Memory Bliss",
-   "artist": "P.M. Dawn",
+   "title": "Aneurysm",
+   "artist": "Nirvana",
    "year": 1991
-  },
-  {
-   "title": "Larger Than Life",
-   "artist": "Backstreet Boys",
-   "year": 1999
   },
   {
    "title": "Santeria",
@@ -704,9 +709,49 @@
    "year": 1996
   },
   {
-   "title": "Show Me Love",
-   "artist": "Robin S",
+   "title": "Name",
+   "artist": "Goo Goo Dolls",
+   "year": 1990
+  },
+  {
+   "title": "Possum Kingdom",
+   "artist": "Toadies",
+   "year": 1992
+  },
+  {
+   "title": "Torn",
+   "artist": "Natalie Imbruglia",
+   "year": 1997
+  },
+  {
+   "title": "Larger Than Life",
+   "artist": "Backstreet Boys",
+   "year": 1999
+  },
+  {
+   "title": "Laid",
+   "artist": "James",
    "year": 1993
+  },
+  {
+   "title": "Nothing Compares 2 U",
+   "artist": "Sinéad O'Connor",
+   "year": 1990
+  },
+  {
+   "title": "Sometimes Always",
+   "artist": "The Jesus and Mary Chain",
+   "year": 1994
+  },
+  {
+   "title": "My Favourite Game",
+   "artist": "The Cardigans",
+   "year": 1998
+  },
+  {
+   "title": "The Way",
+   "artist": "Fastball",
+   "year": 1997
   },
   {
    "title": "Can We Talk",
@@ -714,14 +759,34 @@
    "year": 1993
   },
   {
-   "title": "A Long December",
-   "artist": "Counting Crows",
-   "year": 1996
+   "title": "Deeper and Deeper",
+   "artist": "Madonna",
+   "year": 1992
   },
   {
-   "title": "Do You Remember the First Time?",
-   "artist": "Pulp",
+   "title": "Get A Way",
+   "artist": "Maxx",
+   "year": 1993
+  },
+  {
+   "title": "Stars",
+   "artist": "Hum",
+   "year": 1995
+  },
+  {
+   "title": "Jennifer's Body",
+   "artist": "Hole",
    "year": 1994
+  },
+  {
+   "title": "There She Goes",
+   "artist": "Sixpence None the Richer",
+   "year": 1998
+  },
+  {
+   "title": "Low",
+   "artist": "Cracker",
+   "year": 1993
   },
   {
    "title": "Ice Ice Baby",
@@ -729,38 +794,13 @@
    "year": 1990
   },
   {
-   "title": "Name",
-   "artist": "Goo Goo Dolls",
-   "year": 1990
-  },
-  {
-   "title": "Thief of Hearts",
-   "artist": "Madonna",
-   "year": 1992
-  },
-  {
-   "title": "It's a Fine Day",
-   "artist": "Opus III",
-   "year": 1992
-  },
-  {
-   "title": "Dead & Bloated",
-   "artist": "Stone Temple Pilots",
-   "year": 1992
-  },
-  {
    "title": "My Iron Lung",
    "artist": "Radiohead",
    "year": 1994
   },
   {
-   "title": "Feel It",
-   "artist": "The Tamperer",
-   "year": 1998
-  },
-  {
-   "title": "Truly Madly Deeply",
-   "artist": "Savage Garden",
+   "title": "What It's Like",
+   "artist": "Everlast",
    "year": 1997
   },
   {
@@ -769,24 +809,14 @@
    "year": 1995
   },
   {
-   "title": "Low",
-   "artist": "Cracker",
-   "year": 1993
-  },
-  {
-   "title": "November Rain",
-   "artist": "Guns N' Roses",
-   "year": 1986
-  },
-  {
-   "title": "What It's Like",
-   "artist": "Everlast",
+   "title": "Truly Madly Deeply",
+   "artist": "Savage Garden",
    "year": 1997
   },
   {
-   "title": "Killing Me Softly with His Song",
-   "artist": "Fugees",
-   "year": 2010
+   "title": "Zombie",
+   "artist": "The Cranberries",
+   "year": 1994
   },
   {
    "title": "Emotions",
@@ -794,14 +824,14 @@
    "year": 1991
   },
   {
-   "title": "Blow Up the Outside World",
-   "artist": "Soundgarden",
-   "year": 1996
+   "title": "No One Else",
+   "artist": "Weezer",
+   "year": 1994
   },
   {
-   "title": "Wrong Way",
-   "artist": "Sublime",
-   "year": 1995
+   "title": "Show Me Love",
+   "artist": "Robin S",
+   "year": 1993
   },
   {
    "title": "Mmm Mmm Mmm Mmm",
@@ -809,44 +839,39 @@
    "year": 1993
   },
   {
-   "title": "Something in the Way",
-   "artist": "Nirvana",
+   "title": "Killing Me Softly with His Song",
+   "artist": "Fugees",
+   "year": 2010
+  },
+  {
+   "title": "A Long December",
+   "artist": "Counting Crows",
+   "year": 1996
+  },
+  {
+   "title": "Set Adrift on Memory Bliss",
+   "artist": "P.M. Dawn",
    "year": 1991
   },
   {
-   "title": "I Swear",
-   "artist": "All-4-One",
-   "year": 1994
-  },
-  {
-   "title": "Drowned World / Substitute for Love",
-   "artist": "Madonna",
+   "title": "Feel It",
+   "artist": "The Tamperer",
    "year": 1998
   },
   {
-   "title": "No One Else",
-   "artist": "Weezer",
+   "title": "Dead & Bloated",
+   "artist": "Stone Temple Pilots",
+   "year": 1992
+  },
+  {
+   "title": "Do You Remember the First Time?",
+   "artist": "Pulp",
    "year": 1994
   },
   {
-   "title": "Spiderwebs",
-   "artist": "No Doubt",
+   "title": "Wrong Way",
+   "artist": "Sublime",
    "year": 1995
-  },
-  {
-   "title": "Steal My Sunshine",
-   "artist": "Len",
-   "year": 1999
-  },
-  {
-   "title": "I Will Buy You A New Life",
-   "artist": "Everclear",
-   "year": 1997
-  },
-  {
-   "title": "Secret",
-   "artist": "Madonna",
-   "year": 1992
   },
   {
    "title": "Rosa Parks",
@@ -854,8 +879,68 @@
    "year": 1998
   },
   {
-   "title": "Criminal",
-   "artist": "Fiona Apple",
+   "title": "Steal My Sunshine",
+   "artist": "Len",
+   "year": 1999
+  },
+  {
+   "title": "Blow Up the Outside World",
+   "artist": "Soundgarden",
+   "year": 1996
+  },
+  {
+   "title": "Bitter Sweet Symphony",
+   "artist": "The Verve",
+   "year": 1997
+  },
+  {
+   "title": "Thief of Hearts",
+   "artist": "Madonna",
+   "year": 1992
+  },
+  {
+   "title": "Honey",
+   "artist": "Mariah Carey",
+   "year": 1997
+  },
+  {
+   "title": "It's a Fine Day",
+   "artist": "Opus III",
+   "year": 1992
+  },
+  {
+   "title": "They Reminisce Over You (T.R.O.Y.)",
+   "artist": "Pete Rock & C.L. Smooth",
+   "year": 1992
+  },
+  {
+   "title": "Something in the Way",
+   "artist": "Nirvana",
+   "year": 1991
+  },
+  {
+   "title": "Miami",
+   "artist": "Will Smith",
+   "year": 1997
+  },
+  {
+   "title": "Rape Me",
+   "artist": "Nirvana",
+   "year": 1993
+  },
+  {
+   "title": "Drowned World / Substitute for Love",
+   "artist": "Madonna",
+   "year": 1998
+  },
+  {
+   "title": "Spiderwebs",
+   "artist": "No Doubt",
+   "year": 1995
+  },
+  {
+   "title": "Mmmbop",
+   "artist": "Hanson",
    "year": 1996
   },
   {
@@ -864,24 +949,29 @@
    "year": 1994
   },
   {
-   "title": "Cumbersome",
-   "artist": "Seven Mary Three",
+   "title": "I Swear",
+   "artist": "All-4-One",
    "year": 1994
   },
   {
-   "title": "Miami",
-   "artist": "Will Smith",
-   "year": 1997
+   "title": "I Love You Always Forever",
+   "artist": "Donna Lewis",
+   "year": 1996
   },
   {
-   "title": "Honey",
-   "artist": "Mariah Carey",
-   "year": 1997
+   "title": "Criminal",
+   "artist": "Fiona Apple",
+   "year": 1996
   },
   {
-   "title": "Sometimes Always",
-   "artist": "The Jesus and Mary Chain",
-   "year": 1994
+   "title": "Secret",
+   "artist": "Madonna",
+   "year": 1992
+  },
+  {
+   "title": "Are You Gonna Go My Way",
+   "artist": "Lenny Kravitz",
+   "year": 1993
   },
   {
    "title": "Missing",
@@ -889,19 +979,9 @@
    "year": 1994
   },
   {
-   "title": "Self Esteem",
-   "artist": "The Offspring",
-   "year": 1994
-  },
-  {
-   "title": "Only Love Can Break Your Heart",
-   "artist": "Saint Etienne",
-   "year": 1990
-  },
-  {
-   "title": "Mmmbop",
-   "artist": "Hanson",
-   "year": 1996
+   "title": "Where Life Begins",
+   "artist": "Madonna",
+   "year": 1992
   },
   {
    "title": "Sweet Harmony",
@@ -914,94 +994,14 @@
    "year": 1992
   },
   {
-   "title": "Celebrity Skin",
-   "artist": "Hole",
-   "year": 1991
-  },
-  {
-   "title": "Alive",
-   "artist": "Pearl Jam",
-   "year": 1992
-  },
-  {
-   "title": "Marigold",
-   "artist": "Nirvana",
-   "year": 1993
-  },
-  {
-   "title": "Say My Name",
-   "artist": "Destiny's Child",
-   "year": 1998
-  },
-  {
-   "title": "Don't Look Back in Anger",
-   "artist": "Oasis",
-   "year": 1995
-  },
-  {
-   "title": "It's Gonna Be Me",
-   "artist": "*NSYNC",
-   "year": 2000
-  },
-  {
-   "title": "Fly",
-   "artist": "Sugar Ray",
-   "year": 1997
-  },
-  {
-   "title": "Last Kiss",
-   "artist": "Pearl Jam",
-   "year": 1999
-  },
-  {
    "title": "Fell on Black Days",
    "artist": "Soundgarden",
    "year": 1994
   },
   {
-   "title": "Where Life Begins",
-   "artist": "Madonna",
-   "year": 1992
-  },
-  {
-   "title": "Found Out About You",
-   "artist": "Gin Blossoms",
-   "year": 1989
-  },
-  {
-   "title": "Touch, Peel And Stand",
-   "artist": "Days of the New",
-   "year": 1997
-  },
-  {
-   "title": "Creep",
-   "artist": "TLC",
+   "title": "Self Esteem",
+   "artist": "The Offspring",
    "year": 1994
-  },
-  {
-   "title": "100%",
-   "artist": "Sonic Youth",
-   "year": 1992
-  },
-  {
-   "title": "She Don't Use Jelly",
-   "artist": "The Flaming Lips",
-   "year": 1993
-  },
-  {
-   "title": "Ordinary World",
-   "artist": "Duran Duran",
-   "year": 1993
-  },
-  {
-   "title": "93 'til Infinity",
-   "artist": "Souls of Mischief",
-   "year": 1993
-  },
-  {
-   "title": "Are You Gonna Go My Way",
-   "artist": "Lenny Kravitz",
-   "year": 1993
   }
  ]
 }

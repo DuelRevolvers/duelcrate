@@ -1,7 +1,7 @@
 {
  "name": "House",
  "tag": "house",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Rush",
@@ -59,14 +59,19 @@
    "year": 1993
   },
   {
-   "title": "Stereo Love",
-   "artist": "Edward Maya",
+   "title": "Sexy Bitch (feat. Akon)",
+   "artist": "David Guetta",
    "year": 2009
   },
   {
    "title": "Liquorice",
    "artist": "Azealia Banks",
    "year": 2012
+  },
+  {
+   "title": "Stereo Love",
+   "artist": "Edward Maya",
+   "year": 2009
   },
   {
    "title": "Aquamarine",
@@ -119,9 +124,9 @@
    "year": 1996
   },
   {
-   "title": "Robot Rock",
-   "artist": "Daft Punk",
-   "year": 2005
+   "title": "At Night",
+   "artist": "Shakedown",
+   "year": 2001
   },
   {
    "title": "Romeo",
@@ -129,19 +134,19 @@
    "year": 2001
   },
   {
+   "title": "Robot Rock",
+   "artist": "Daft Punk",
+   "year": 2005
+  },
+  {
+   "title": "Destination Calabria",
+   "artist": "Alex Gaudino",
+   "year": 2006
+  },
+  {
    "title": "Summer",
    "artist": "Calvin Harris",
    "year": 2014
-  },
-  {
-   "title": "CRAZY",
-   "artist": "LE SSERAFIM",
-   "year": 2024
-  },
-  {
-   "title": "Sexy Bitch (feat. Akon)",
-   "artist": "David Guetta",
-   "year": 2009
   },
   {
    "title": "Superheroes",
@@ -149,8 +154,8 @@
    "year": 2001
   },
   {
-   "title": "At Night",
-   "artist": "Shakedown",
+   "title": "Too Long",
+   "artist": "Daft Punk",
    "year": 2001
   },
   {
@@ -159,14 +164,9 @@
    "year": 2013
   },
   {
-   "title": "Destination Calabria",
-   "artist": "Alex Gaudino",
-   "year": 2006
-  },
-  {
-   "title": "Too Long",
-   "artist": "Daft Punk",
-   "year": 2001
+   "title": "CRAZY",
+   "artist": "LE SSERAFIM",
+   "year": 2024
   },
   {
    "title": "Music Takes You Back",
@@ -174,29 +174,9 @@
    "year": 2001
   },
   {
-   "title": "So Many Times",
-   "artist": "Gadjo",
-   "year": 2003
-  },
-  {
-   "title": "Feel So Close",
-   "artist": "Calvin Harris",
-   "year": 2011
-  },
-  {
-   "title": "RUDE!",
-   "artist": "Hearts2Hearts",
-   "year": 2026
-  },
-  {
    "title": "Harder, Better, Faster, Stronger",
    "artist": "Daft Punk",
    "year": 2001
-  },
-  {
-   "title": "Let Me Think About It",
-   "artist": "Ida Corr",
-   "year": 2006
   },
   {
    "title": "Infinity 2008 (Klaas Vocal Edit)",
@@ -204,9 +184,39 @@
    "year": 2005
   },
   {
+   "title": "Let Me Think About It",
+   "artist": "Ida Corr",
+   "year": 2006
+  },
+  {
+   "title": "Feel So Close",
+   "artist": "Calvin Harris",
+   "year": 2011
+  },
+  {
+   "title": "Crave you",
+   "artist": "Flight Facilities",
+   "year": 2010
+  },
+  {
+   "title": "RUDE!",
+   "artist": "Hearts2Hearts",
+   "year": 2026
+  },
+  {
+   "title": "So Many Times",
+   "artist": "Gadjo",
+   "year": 2003
+  },
+  {
    "title": "Impossible",
    "artist": "RIIZE",
    "year": 2024
+  },
+  {
+   "title": "Digital Love",
+   "artist": "Daft Punk",
+   "year": 2001
   },
   {
    "title": "Within",
@@ -219,39 +229,9 @@
    "year": 1996
   },
   {
-   "title": "I Think I Like It",
-   "artist": "Fake Blood",
-   "year": 2009
-  },
-  {
    "title": "Good For The Soul",
    "artist": "Madonna",
    "year": 2026
-  },
-  {
-   "title": "Crave you",
-   "artist": "Flight Facilities",
-   "year": 2010
-  },
-  {
-   "title": "Digital Love",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "I Want Your Soul",
-   "artist": "Armand van Helden",
-   "year": 2007
-  },
-  {
-   "title": "Massive",
-   "artist": "Drake",
-   "year": 2022
-  },
-  {
-   "title": "AMERICA HAS A PROBLEM",
-   "artist": "Beyoncé",
-   "year": 2022
   },
   {
    "title": "Odd Look",
@@ -259,9 +239,24 @@
    "year": 2013
   },
   {
-   "title": "Count Contessa",
-   "artist": "Azealia Banks",
-   "year": 2013
+   "title": "I Want Your Soul",
+   "artist": "Armand van Helden",
+   "year": 2007
+  },
+  {
+   "title": "AMERICA HAS A PROBLEM",
+   "artist": "Beyoncé",
+   "year": 2022
+  },
+  {
+   "title": "Free",
+   "artist": "Ultra Naté",
+   "year": 1997
+  },
+  {
+   "title": "Massive",
+   "artist": "Drake",
+   "year": 2022
   },
   {
    "title": "Save the World",
@@ -269,9 +264,19 @@
    "year": 2011
   },
   {
+   "title": "I Think I Like It",
+   "artist": "Fake Blood",
+   "year": 2009
+  },
+  {
    "title": "Chillin'",
    "artist": "Modjo",
    "year": 2000
+  },
+  {
+   "title": "Voyager",
+   "artist": "Daft Punk",
+   "year": 2001
   },
   {
    "title": "Bizarre",
@@ -284,29 +289,14 @@
    "year": 2026
   },
   {
-   "title": "Voyager",
+   "title": "Face to Face",
    "artist": "Daft Punk",
    "year": 2001
   },
   {
-   "title": "We No Speak Americano",
-   "artist": "Yolanda Be Cool",
-   "year": 2010
-  },
-  {
-   "title": "Free",
-   "artist": "Ultra Naté",
-   "year": 1997
-  },
-  {
-   "title": "Love Sensation",
-   "artist": "Madonna",
-   "year": 2026
-  },
-  {
-   "title": "Fresh",
-   "artist": "Daft Punk",
-   "year": 1997
+   "title": "Count Contessa",
+   "artist": "Azealia Banks",
+   "year": 2013
   },
   {
    "title": "Groovejet (If This Ain't Love)",
@@ -314,14 +304,9 @@
    "year": 2000
   },
   {
-   "title": "Human After All",
-   "artist": "Daft Punk",
-   "year": 2005
-  },
-  {
-   "title": "Face to Face",
-   "artist": "Daft Punk",
-   "year": 2001
+   "title": "We No Speak Americano",
+   "artist": "Yolanda Be Cool",
+   "year": 2010
   },
   {
    "title": "I'm Good (Blue)",
@@ -329,9 +314,19 @@
    "year": 2023
   },
   {
-   "title": "Aerodynamic",
+   "title": "Love Sensation",
+   "artist": "Madonna",
+   "year": 2026
+  },
+  {
+   "title": "Human After All",
    "artist": "Daft Punk",
-   "year": 2001
+   "year": 2005
+  },
+  {
+   "title": "Fresh",
+   "artist": "Daft Punk",
+   "year": 1997
   },
   {
    "title": "Hallucinate",
@@ -339,33 +334,8 @@
    "year": 2020
   },
   {
-   "title": "Love Don't Let Me Go",
-   "artist": "David Guetta",
-   "year": 2001
-  },
-  {
-   "title": "End of Summer",
-   "artist": "Tame Impala",
-   "year": 2025
-  },
-  {
-   "title": "My Old Ways",
-   "artist": "Tame Impala",
-   "year": 2025
-  },
-  {
-   "title": "My My My",
-   "artist": "Armand van Helden",
-   "year": 2004
-  },
-  {
-   "title": "Move Your Body",
-   "artist": "Marshall Jefferson",
-   "year": 1986
-  },
-  {
-   "title": "Starlight",
-   "artist": "The Supermen Lovers",
+   "title": "Aerodynamic",
+   "artist": "Daft Punk",
    "year": 2001
   },
   {
@@ -374,14 +344,14 @@
    "year": 2008
   },
   {
-   "title": "Spectrum (Say My Name) (Calvin Harris Remix)",
-   "artist": "Florence + the Machine",
-   "year": 2011
+   "title": "My Old Ways",
+   "artist": "Tame Impala",
+   "year": 2025
   },
   {
-   "title": "Indo Silver Club",
-   "artist": "Daft Punk",
-   "year": 1997
+   "title": "End of Summer",
+   "artist": "Tame Impala",
+   "year": 2025
   },
   {
    "title": "Faded",
@@ -389,34 +359,19 @@
    "year": 2014
   },
   {
-   "title": "My Love",
-   "artist": "Route 94",
-   "year": 2014
+   "title": "Move Your Body",
+   "artist": "Marshall Jefferson",
+   "year": 1986
   },
   {
-   "title": "Greyhound",
-   "artist": "Swedish House Mafia",
-   "year": 2012
+   "title": "My My My",
+   "artist": "Armand van Helden",
+   "year": 2004
   },
   {
-   "title": "PURE/HONEY",
-   "artist": "Beyoncé",
-   "year": 2022
-  },
-  {
-   "title": "Strobe",
-   "artist": "deadmau5",
-   "year": 2009
-  },
-  {
-   "title": "Innerbloom",
-   "artist": "RÜFÜS DU SOL",
-   "year": 2015
-  },
-  {
-   "title": "Phoenix",
-   "artist": "Daft Punk",
-   "year": 1997
+   "title": "Love Don't Let Me Go",
+   "artist": "David Guetta",
+   "year": 2001
   },
   {
    "title": "This Is What It Feels Like",
@@ -424,9 +379,49 @@
    "year": 2013
   },
   {
-   "title": "Deja Vu",
-   "artist": "Inna",
+   "title": "Spectrum (Say My Name) (Calvin Harris Remix)",
+   "artist": "Florence + the Machine",
    "year": 2011
+  },
+  {
+   "title": "PURE/HONEY",
+   "artist": "Beyoncé",
+   "year": 2022
+  },
+  {
+   "title": "Starlight",
+   "artist": "The Supermen Lovers",
+   "year": 2001
+  },
+  {
+   "title": "Greyhound",
+   "artist": "Swedish House Mafia",
+   "year": 2012
+  },
+  {
+   "title": "Indo Silver Club",
+   "artist": "Daft Punk",
+   "year": 1997
+  },
+  {
+   "title": "My Love",
+   "artist": "Route 94",
+   "year": 2014
+  },
+  {
+   "title": "Strobe",
+   "artist": "deadmau5",
+   "year": 2009
+  },
+  {
+   "title": "Phoenix",
+   "artist": "Daft Punk",
+   "year": 1997
+  },
+  {
+   "title": "Barbra Streisand",
+   "artist": "Duck Sauce",
+   "year": 2009
   },
   {
    "title": "Mr. Saxobeat",
@@ -434,7 +429,7 @@
    "year": 2011
   },
   {
-   "title": "Rollin' & Scratchin'",
+   "title": "Da Funk",
    "artist": "Daft Punk",
    "year": 1995
   },
@@ -442,6 +437,26 @@
    "title": "Don't You Worry Child (feat. John Martin)",
    "artist": "Swedish House Mafia",
    "year": 2012
+  },
+  {
+   "title": "Deja Vu",
+   "artist": "Inna",
+   "year": 2011
+  },
+  {
+   "title": "Innerbloom",
+   "artist": "RÜFÜS DU SOL",
+   "year": 2015
+  },
+  {
+   "title": "One Step Away",
+   "artist": "Madonna",
+   "year": 2026
+  },
+  {
+   "title": "Good Life",
+   "artist": "Inner City",
+   "year": 1988
   },
   {
    "title": "ALIEN SUPERSTAR",
@@ -454,29 +469,14 @@
    "year": 1999
   },
   {
-   "title": "Stupidisco",
-   "artist": "Junior Jack",
-   "year": 2004
-  },
-  {
-   "title": "One Step Away",
-   "artist": "Madonna",
-   "year": 2026
-  },
-  {
-   "title": "Da Funk",
-   "artist": "Daft Punk",
-   "year": 1995
-  },
-  {
    "title": "1-800",
    "artist": "bbno$",
    "year": 2025
   },
   {
-   "title": "Television Rules the Nation / Crescendolls",
+   "title": "Rollin' & Scratchin'",
    "artist": "Daft Punk",
-   "year": 2006
+   "year": 1995
   },
   {
    "title": "This Is What You Came For",
@@ -484,14 +484,19 @@
    "year": 2016
   },
   {
+   "title": "I Remember",
+   "artist": "deadmau5",
+   "year": 2009
+  },
+  {
    "title": "Call On Me",
    "artist": "Eric Prydz",
    "year": 2004
   },
   {
-   "title": "Good Life",
-   "artist": "Inner City",
-   "year": 1988
+   "title": "Stupidisco",
+   "artist": "Junior Jack",
+   "year": 2004
   },
   {
    "title": "Aperture",
@@ -499,14 +504,19 @@
    "year": 2026
   },
   {
-   "title": "aNYway",
-   "artist": "Duck Sauce",
-   "year": 2009
+   "title": "Used to Know Me",
+   "artist": "Charli xcx",
+   "year": 2022
   },
   {
-   "title": "Alive",
+   "title": "Television Rules the Nation / Crescendolls",
    "artist": "Daft Punk",
-   "year": 1994
+   "year": 2006
+  },
+  {
+   "title": "Language",
+   "artist": "Porter Robinson",
+   "year": 2012
   },
   {
    "title": "The Weekend (Radio Edit)",
@@ -514,14 +524,24 @@
    "year": 2004
   },
   {
-   "title": "Used to Know Me",
-   "artist": "Charli xcx",
+   "title": "When a Fire Starts to Burn",
+   "artist": "Disclosure",
+   "year": 2013
+  },
+  {
+   "title": "COZY",
+   "artist": "Beyoncé",
    "year": 2022
   },
   {
-   "title": "High Fidelity",
+   "title": "Alive",
    "artist": "Daft Punk",
-   "year": 1997
+   "year": 1994
+  },
+  {
+   "title": "Drop The Pressure",
+   "artist": "Mylo",
+   "year": 2003
   },
   {
    "title": "Everybody Everybody",
@@ -534,34 +554,9 @@
    "year": 2017
   },
   {
-   "title": "I Remember",
-   "artist": "deadmau5",
-   "year": 2009
-  },
-  {
-   "title": "COZY",
-   "artist": "Beyoncé",
-   "year": 2022
-  },
-  {
-   "title": "Commander",
-   "artist": "Kelly Rowland",
-   "year": 2010
-  },
-  {
    "title": "Everything",
    "artist": "Madonna",
    "year": 2026
-  },
-  {
-   "title": "When a Fire Starts to Burn",
-   "artist": "Disclosure",
-   "year": 2013
-  },
-  {
-   "title": "Make Luv",
-   "artist": "Room 5",
-   "year": 2001
   },
   {
    "title": "Get Get Down",
@@ -569,44 +564,9 @@
    "year": 1999
   },
   {
-   "title": "Heroes (We Could Be)",
-   "artist": "Alesso",
-   "year": 2014
-  },
-  {
-   "title": "Hideaway",
-   "artist": "Kiesza",
-   "year": 2014
-  },
-  {
    "title": "How Deep Is Your Love",
    "artist": "Calvin Harris",
    "year": 2015
-  },
-  {
-   "title": "Daftendirekt",
-   "artist": "Daft Punk",
-   "year": 1997
-  },
-  {
-   "title": "Language",
-   "artist": "Porter Robinson",
-   "year": 2012
-  },
-  {
-   "title": "Strobe (Radio Edit)",
-   "artist": "deadmau5",
-   "year": 2010
-  },
-  {
-   "title": "School",
-   "artist": "Madonna",
-   "year": 2026
-  },
-  {
-   "title": "Drop The Pressure",
-   "artist": "Mylo",
-   "year": 2003
   },
   {
    "title": "Don't Call Me Baby",
@@ -614,9 +574,34 @@
    "year": 1999
   },
   {
-   "title": "Television Rules the Nation",
+   "title": "I Feel For You",
+   "artist": "Bob Sinclar",
+   "year": 2000
+  },
+  {
+   "title": "Make Luv",
+   "artist": "Room 5",
+   "year": 2001
+  },
+  {
+   "title": "Strobe (Radio Edit)",
+   "artist": "deadmau5",
+   "year": 2010
+  },
+  {
+   "title": "aNYway",
+   "artist": "Duck Sauce",
+   "year": 2009
+  },
+  {
+   "title": "Heroes (We Could Be)",
+   "artist": "Alesso",
+   "year": 2014
+  },
+  {
+   "title": "High Fidelity",
    "artist": "Daft Punk",
-   "year": 2005
+   "year": 1997
   },
   {
    "title": "If I Lose Myself - Alesso vs OneRepublic",
@@ -624,13 +609,53 @@
    "year": 2025
   },
   {
+   "title": "Rollercoaster",
+   "artist": "Modjo",
+   "year": 2001
+  },
+  {
+   "title": "Commander",
+   "artist": "Kelly Rowland",
+   "year": 2010
+  },
+  {
    "title": "On Fire",
    "artist": "Modjo",
    "year": 2001
   },
   {
-   "title": "I Feel For You",
-   "artist": "Bob Sinclar",
+   "title": "Hideaway",
+   "artist": "Kiesza",
+   "year": 2014
+  },
+  {
+   "title": "THICC",
+   "artist": "Shygirl",
+   "year": 2023
+  },
+  {
+   "title": "Daftendirekt",
+   "artist": "Daft Punk",
+   "year": 1997
+  },
+  {
+   "title": "School",
+   "artist": "Madonna",
+   "year": 2026
+  },
+  {
+   "title": "Lola's Theme",
+   "artist": "Shapeshifters",
+   "year": 2004
+  },
+  {
+   "title": "Love",
+   "artist": "Inna",
+   "year": 2009
+  },
+  {
+   "title": "Pasilda",
+   "artist": "Afro Medusa",
    "year": 2000
   },
   {
@@ -639,24 +664,14 @@
    "year": 2001
   },
   {
-   "title": "Rollercoaster",
-   "artist": "Modjo",
-   "year": 2001
+   "title": "Luxury",
+   "artist": "Azealia Banks",
+   "year": 2012
   },
   {
-   "title": "Rock'n Roll",
-   "artist": "Daft Punk",
-   "year": 1997
-  },
-  {
-   "title": "Love",
-   "artist": "Inna",
-   "year": 2009
-  },
-  {
-   "title": "Promised Land",
-   "artist": "Joe Smooth",
-   "year": 1988
+   "title": "Barbra Streisand (Radio Edit)",
+   "artist": "Duck Sauce",
+   "year": 2011
   },
   {
    "title": "Mine",
@@ -664,39 +679,29 @@
    "year": 2019
   },
   {
+   "title": "Promised Land",
+   "artist": "Joe Smooth",
+   "year": 1988
+  },
+  {
+   "title": "Rock'n Roll",
+   "artist": "Daft Punk",
+   "year": 1997
+  },
+  {
    "title": "Babylon",
    "artist": "Lady Gaga",
    "year": 2020
   },
   {
-   "title": "Pasilda",
-   "artist": "Afro Medusa",
-   "year": 2000
+   "title": "Television Rules the Nation",
+   "artist": "Daft Punk",
+   "year": 2005
   },
   {
-   "title": "Live at Dominoes",
-   "artist": "The Avalanches",
-   "year": 2000
-  },
-  {
-   "title": "Luxury",
-   "artist": "Azealia Banks",
-   "year": 2012
-  },
-  {
-   "title": "Lola's Theme",
-   "artist": "Shapeshifters",
-   "year": 2004
-  },
-  {
-   "title": "Your Love",
-   "artist": "Frankie Knuckles",
-   "year": 1987
-  },
-  {
-   "title": "Deep Inside",
-   "artist": "Hardrive",
-   "year": 1993
+   "title": "Crescendolls",
+   "artist": "Daft Punk",
+   "year": 2001
   },
   {
    "title": "Musique",
@@ -709,69 +714,19 @@
    "year": 1986
   },
   {
-   "title": "Crescendolls",
-   "artist": "Daft Punk",
-   "year": 2001
-  },
-  {
-   "title": "Barbra Streisand (Radio Edit)",
-   "artist": "Duck Sauce",
-   "year": 2011
-  },
-  {
    "title": "Sofi Needs A Ladder",
    "artist": "deadmau5",
    "year": 2010
   },
   {
-   "title": "Funk Ad",
-   "artist": "Daft Punk",
-   "year": 1997
+   "title": "Your Love",
+   "artist": "Frankie Knuckles",
+   "year": 1987
   },
   {
-   "title": "F for You",
-   "artist": "Disclosure",
-   "year": 2013
-  },
-  {
-   "title": "Chasing Time",
-   "artist": "Azealia Banks",
-   "year": 2014
-  },
-  {
-   "title": "Just The Way You Are",
-   "artist": "Milky",
-   "year": 2001
-  },
-  {
-   "title": "Rock This Party (Everybody Dance Now)",
-   "artist": "Bob Sinclar",
-   "year": 2006
-  },
-  {
-   "title": "THICC",
-   "artist": "Shygirl",
-   "year": 2023
-  },
-  {
-   "title": "Feeling for You",
-   "artist": "Cassius",
-   "year": 1999
-  },
-  {
-   "title": "Some Chords",
-   "artist": "deadmau5",
-   "year": 2010
-  },
-  {
-   "title": "Rise Up",
-   "artist": "Yves Larock",
-   "year": 2007
-  },
-  {
-   "title": "Read My Lips",
-   "artist": "Madonna",
-   "year": 2026
+   "title": "Live at Dominoes",
+   "artist": "The Avalanches",
+   "year": 2000
   },
   {
    "title": "Crushed",
@@ -779,14 +734,49 @@
    "year": 2008
   },
   {
+   "title": "F for You",
+   "artist": "Disclosure",
+   "year": 2013
+  },
+  {
+   "title": "Feeling for You",
+   "artist": "Cassius",
+   "year": 1999
+  },
+  {
+   "title": "Deep Inside",
+   "artist": "Hardrive",
+   "year": 1993
+  },
+  {
+   "title": "Read My Lips",
+   "artist": "Madonna",
+   "year": 2026
+  },
+  {
+   "title": "Just The Way You Are",
+   "artist": "Milky",
+   "year": 2001
+  },
+  {
    "title": "Don't You Worry Child",
    "artist": "Swedish House Mafia",
    "year": 2012
   },
   {
-   "title": "Not Exactly",
-   "artist": "deadmau5",
+   "title": "Rise Up",
+   "artist": "Yves Larock",
    "year": 2007
+  },
+  {
+   "title": "Chasing Time",
+   "artist": "Azealia Banks",
+   "year": 2014
+  },
+  {
+   "title": "Funk Ad",
+   "artist": "Daft Punk",
+   "year": 1997
   },
   {
    "title": "Neverender",
@@ -794,14 +784,14 @@
    "year": 2024
   },
   {
-   "title": "Plastic Dreams",
-   "artist": "Jaydee",
-   "year": 1992
+   "title": "Some Chords",
+   "artist": "deadmau5",
+   "year": 2010
   },
   {
-   "title": "Te Quiero",
-   "artist": "Stromae",
-   "year": 2010
+   "title": "Not Exactly",
+   "artist": "deadmau5",
+   "year": 2007
   },
   {
    "title": "Big Fun",
@@ -819,29 +809,9 @@
    "year": 2002
   },
   {
-   "title": "HALO",
-   "artist": "Yves",
-   "year": 2026
-  },
-  {
-   "title": "Somebody's Watching Me",
-   "artist": "Beatfreakz",
-   "year": 2004
-  },
-  {
-   "title": "Feel It",
-   "artist": "The Tamperer",
-   "year": 1998
-  },
-  {
-   "title": "Cry (Just a Little)",
-   "artist": "Bingo Players",
-   "year": 2011
-  },
-  {
-   "title": "Crab Rave",
-   "artist": "Noisestorm",
-   "year": 2018
+   "title": "Ghost Town",
+   "artist": "Adam Lambert",
+   "year": 2015
   },
   {
    "title": "The Game of Love",
@@ -849,43 +819,23 @@
    "year": 2013
   },
   {
-   "title": "Dear Boy",
-   "artist": "Avicii",
-   "year": 2010
+   "title": "Exceeder",
+   "artist": "Mason",
+   "year": 2006
   },
   {
-   "title": "Can't Get Enough",
-   "artist": "Soulsearcher",
+   "title": "Feel It",
+   "artist": "The Tamperer",
    "year": 1998
   },
   {
-   "title": "Satisfaction",
-   "artist": "Benny Benassi",
-   "year": 2003
+   "title": "Te Quiero",
+   "artist": "Stromae",
+   "year": 2010
   },
   {
-   "title": "Technologic",
-   "artist": "Daft Punk",
-   "year": 2005
-  },
-  {
-   "title": "Baby When The Light",
-   "artist": "David Guetta",
-   "year": 2007
-  },
-  {
-   "title": "Steam Machine",
-   "artist": "Daft Punk",
-   "year": 2005
-  },
-  {
-   "title": "Ghost Town",
-   "artist": "Adam Lambert",
-   "year": 2015
-  },
-  {
-   "title": "Exceeder",
-   "artist": "Mason",
+   "title": "Rock This Party (Everybody Dance Now)",
+   "artist": "Bob Sinclar",
    "year": 2006
   },
   {
@@ -894,13 +844,88 @@
    "year": 2023
   },
   {
+   "title": "Baby When The Light",
+   "artist": "David Guetta",
+   "year": 2007
+  },
+  {
+   "title": "Plastic Dreams",
+   "artist": "Jaydee",
+   "year": 1992
+  },
+  {
+   "title": "Dear Boy",
+   "artist": "Avicii",
+   "year": 2010
+  },
+  {
+   "title": "HALO",
+   "artist": "Yves",
+   "year": 2026
+  },
+  {
+   "title": "Crab Rave",
+   "artist": "Noisestorm",
+   "year": 2018
+  },
+  {
    "title": "Baianá",
    "artist": "Bakermat",
    "year": 2019
   },
   {
-   "title": "Moar Ghosts 'n' Stuff",
-   "artist": "deadmau5",
+   "title": "Steam Machine",
+   "artist": "Daft Punk",
+   "year": 2005
+  },
+  {
+   "title": "Satisfaction",
+   "artist": "Benny Benassi",
+   "year": 2003
+  },
+  {
+   "title": "Love Is Gone",
+   "artist": "David Guetta",
+   "year": 2007
+  },
+  {
+   "title": "yes baby",
+   "artist": "Madison Beer",
+   "year": 2025
+  },
+  {
+   "title": "Cry (Just a Little)",
+   "artist": "Bingo Players",
+   "year": 2011
+  },
+  {
+   "title": "Technologic",
+   "artist": "Daft Punk",
+   "year": 2005
+  },
+  {
+   "title": "Burnin' / Too Long",
+   "artist": "Daft Punk",
+   "year": 2007
+  },
+  {
+   "title": "Over",
+   "artist": "GusGus",
+   "year": 2011
+  },
+  {
+   "title": "Can't Get Enough",
+   "artist": "Soulsearcher",
+   "year": 1998
+  },
+  {
+   "title": "Love Generation",
+   "artist": "Bob Sinclar",
+   "year": 2005
+  },
+  {
+   "title": "Memories",
+   "artist": "David Guetta",
    "year": 2009
   },
   {
@@ -909,13 +934,43 @@
    "year": 2026
   },
   {
-   "title": "yes baby",
-   "artist": "Madison Beer",
+   "title": "Levels (Radio Edit)",
+   "artist": "Avicii",
+   "year": 2012
+  },
+  {
+   "title": "Moar Ghosts 'n' Stuff",
+   "artist": "deadmau5",
+   "year": 2009
+  },
+  {
+   "title": "Lift You Up",
+   "artist": "Danny Brown",
    "year": 2025
   },
   {
-   "title": "Memories",
-   "artist": "David Guetta",
+   "title": "Da Funk / Daftendirekt",
+   "artist": "Daft Punk",
+   "year": 2007
+  },
+  {
+   "title": "Shine On",
+   "artist": "R.I.O.",
+   "year": 2008
+  },
+  {
+   "title": "HYPNOTIZE",
+   "artist": "XG",
+   "year": 2026
+  },
+  {
+   "title": "Anthem",
+   "artist": "N-Joi",
+   "year": 1990
+  },
+  {
+   "title": "Stereo Love",
+   "artist": "Edward Maya & Vika Jigulina",
    "year": 2009
   },
   {
@@ -924,64 +979,19 @@
    "year": 2007
   },
   {
-   "title": "Stereo Love",
-   "artist": "Edward Maya & Vika Jigulina",
-   "year": 2009
+   "title": "La La Land",
+   "artist": "Green Velvet",
+   "year": 2001
   },
   {
-   "title": "Over",
-   "artist": "GusGus",
-   "year": 2011
+   "title": "The Weekend",
+   "artist": "Michael Gray",
+   "year": 2004
   },
   {
-   "title": "Levels (Radio Edit)",
-   "artist": "Avicii",
-   "year": 2012
-  },
-  {
-   "title": "Lift You Up",
-   "artist": "Danny Brown",
-   "year": 2025
-  },
-  {
-   "title": "Anthem",
-   "artist": "N-Joi",
-   "year": 1990
-  },
-  {
-   "title": "Stress",
-   "artist": "Justice",
+   "title": "Shine",
+   "artist": "Booty Luv",
    "year": 2007
-  },
-  {
-   "title": "HYPNOTIZE",
-   "artist": "XG",
-   "year": 2026
-  },
-  {
-   "title": "One Love (feat. Estelle)",
-   "artist": "David Guetta",
-   "year": 2009
-  },
-  {
-   "title": "Da Funk / Daftendirekt",
-   "artist": "Daft Punk",
-   "year": 2007
-  },
-  {
-   "title": "Love Is Gone",
-   "artist": "David Guetta",
-   "year": 2007
-  },
-  {
-   "title": "The Bomb! (These Sounds Fall Into My Mind)",
-   "artist": "The Bucketheads",
-   "year": 1995
-  },
-  {
-   "title": "Shine On",
-   "artist": "R.I.O.",
-   "year": 2008
   },
   {
    "title": "I'm Not Alone",
@@ -989,19 +999,9 @@
    "year": 2008
   },
   {
-   "title": "Love Generation",
-   "artist": "Bob Sinclar",
-   "year": 2005
-  },
-  {
-   "title": "Reckless (With Your Love)",
-   "artist": "Azari & III",
-   "year": 2009
-  },
-  {
-   "title": "Silhouettes",
-   "artist": "Avicii",
-   "year": 2012
+   "title": "Aerodynamite",
+   "artist": "Daft Punk",
+   "year": 2001
   }
  ]
 }

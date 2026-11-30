@@ -1,7 +1,7 @@
 {
  "name": "70s",
  "tag": "70s",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "I'm Not in Love",
@@ -29,19 +29,9 @@
    "year": 1979
   },
   {
-   "title": "Sangue Latino",
-   "artist": "Secos & Molhados",
-   "year": 1973
-  },
-  {
    "title": "Mr. Blue Sky",
    "artist": "Electric Light Orchestra",
    "year": 1977
-  },
-  {
-   "title": "Rhiannon",
-   "artist": "Fleetwood Mac",
-   "year": 1975
   },
   {
    "title": "Ventura Highway",
@@ -64,13 +54,13 @@
    "year": 1972
   },
   {
-   "title": "Alone Again (Naturally)",
-   "artist": "Gilbert O'Sullivan",
-   "year": 1972
+   "title": "Rhiannon",
+   "artist": "Fleetwood Mac",
+   "year": 1975
   },
   {
-   "title": "You're So Vain",
-   "artist": "Carly Simon",
+   "title": "Alone Again (Naturally)",
+   "artist": "Gilbert O'Sullivan",
    "year": 1972
   },
   {
@@ -79,14 +69,29 @@
    "year": 1971
   },
   {
+   "title": "I Will Survive",
+   "artist": "Gloria Gaynor",
+   "year": 1977
+  },
+  {
+   "title": "Sangue Latino",
+   "artist": "Secos & Molhados",
+   "year": 1973
+  },
+  {
    "title": "Isn't She Lovely",
    "artist": "Stevie Wonder",
    "year": 1976
   },
   {
-   "title": "I Will Survive",
-   "artist": "Gloria Gaynor",
-   "year": 1977
+   "title": "Hooked on a Feeling",
+   "artist": "Blue Swede",
+   "year": 1973
+  },
+  {
+   "title": "Do It Again",
+   "artist": "Steely Dan",
+   "year": 1972
   },
   {
    "title": "(They Long to Be) Close to You",
@@ -94,8 +99,8 @@
    "year": 1970
   },
   {
-   "title": "Do It Again",
-   "artist": "Steely Dan",
+   "title": "You're So Vain",
+   "artist": "Carly Simon",
    "year": 1972
   },
   {
@@ -124,16 +129,6 @@
    "year": 1975
   },
   {
-   "title": "Da Ya Think I'm Sexy?",
-   "artist": "Rod Stewart",
-   "year": 1978
-  },
-  {
-   "title": "Cherry Bomb",
-   "artist": "The Runaways",
-   "year": 1976
-  },
-  {
    "title": "Dancing Queen",
    "artist": "ABBA",
    "year": 1976
@@ -149,18 +144,8 @@
    "year": 1979
   },
   {
-   "title": "Right Down The Line",
-   "artist": "Gerry Rafferty",
-   "year": 1978
-  },
-  {
-   "title": "(Don't Fear) The Reaper",
-   "artist": "Blue Öyster Cult",
-   "year": 1976
-  },
-  {
-   "title": "September",
-   "artist": "Earth, Wind & Fire",
+   "title": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
    "year": 1978
   },
   {
@@ -169,14 +154,9 @@
    "year": 1978
   },
   {
-   "title": "Carry on Wayward Son",
-   "artist": "Kansas",
-   "year": 1976
-  },
-  {
-   "title": "Stuck in the Middle With You",
-   "artist": "Stealers Wheel",
-   "year": 1972
+   "title": "Southern Nights",
+   "artist": "Glen Campbell",
+   "year": 1977
   },
   {
    "title": "Fooled Around And Fell In Love",
@@ -184,14 +164,19 @@
    "year": 1975
   },
   {
-   "title": "Lovely Day",
-   "artist": "Bill Withers",
-   "year": 1977
+   "title": "Cherry Bomb",
+   "artist": "The Runaways",
+   "year": 1976
   },
   {
-   "title": "Southern Nights",
-   "artist": "Glen Campbell",
-   "year": 1977
+   "title": "September",
+   "artist": "Earth, Wind & Fire",
+   "year": 1978
+  },
+  {
+   "title": "Stuck in the Middle With You",
+   "artist": "Stealers Wheel",
+   "year": 1972
   },
   {
    "title": "Ain't No Sunshine",
@@ -199,9 +184,49 @@
    "year": 1971
   },
   {
+   "title": "Right Down The Line",
+   "artist": "Gerry Rafferty",
+   "year": 1978
+  },
+  {
+   "title": "Lovely Day",
+   "artist": "Bill Withers",
+   "year": 1977
+  },
+  {
+   "title": "Carry on Wayward Son",
+   "artist": "Kansas",
+   "year": 1976
+  },
+  {
+   "title": "Don't Go Breaking My Heart",
+   "artist": "Elton John",
+   "year": 1989
+  },
+  {
+   "title": "Dust in the Wind",
+   "artist": "Kansas",
+   "year": 1977
+  },
+  {
    "title": "Tiny Dancer",
    "artist": "Elton John",
    "year": 1971
+  },
+  {
+   "title": "(Don't Fear) The Reaper",
+   "artist": "Blue Öyster Cult",
+   "year": 1976
+  },
+  {
+   "title": "Chiquitita",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
+   "title": "Reelin' In The Years",
+   "artist": "Steely Dan",
+   "year": 1972
   },
   {
    "title": "Love Grows (Where My Rosemary Goes)",
@@ -209,8 +234,73 @@
    "year": 1970
   },
   {
-   "title": "Reelin' In The Years",
-   "artist": "Steely Dan",
+   "title": "If You Leave Me Now",
+   "artist": "Chicago",
+   "year": 1976
+  },
+  {
+   "title": "Blame It on the Boogie",
+   "artist": "The Jacksons",
+   "year": 1978
+  },
+  {
+   "title": "Don't Bring Me Down",
+   "artist": "Electric Light Orchestra",
+   "year": 1979
+  },
+  {
+   "title": "Your Song",
+   "artist": "Elton John",
+   "year": 1970
+  },
+  {
+   "title": "Brandy (You're A Fine Girl)",
+   "artist": "Looking Glass",
+   "year": 1972
+  },
+  {
+   "title": "Come and Get Your Love",
+   "artist": "Redbone",
+   "year": 1973
+  },
+  {
+   "title": "Fernando",
+   "artist": "ABBA",
+   "year": 1975
+  },
+  {
+   "title": "The Things We Do For Love",
+   "artist": "10cc",
+   "year": 1976
+  },
+  {
+   "title": "Killer Queen",
+   "artist": "Queen",
+   "year": 1974
+  },
+  {
+   "title": "Bohemian Rhapsody",
+   "artist": "Queen",
+   "year": 1976
+  },
+  {
+   "title": "Take a Chance on Me",
+   "artist": "ABBA",
+   "year": 1977
+  },
+  {
+   "title": "Waterloo",
+   "artist": "ABBA",
+   "year": 1974
+  },
+  {
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
+   "title": "Listen to the Music",
+   "artist": "The Doobie Brothers",
    "year": 1972
   },
   {
@@ -219,89 +309,9 @@
    "year": 1975
   },
   {
-   "title": "Don't Go Breaking My Heart",
-   "artist": "Elton John",
-   "year": 1989
-  },
-  {
-   "title": "Chiquitita",
-   "artist": "ABBA",
-   "year": 1979
-  },
-  {
-   "title": "Blame It on the Boogie",
-   "artist": "The Jacksons",
-   "year": 1978
-  },
-  {
-   "title": "Come and Get Your Love",
-   "artist": "Redbone",
-   "year": 1973
-  },
-  {
-   "title": "Dust in the Wind",
-   "artist": "Kansas",
-   "year": 1977
-  },
-  {
-   "title": "If You Leave Me Now",
-   "artist": "Chicago",
-   "year": 1976
-  },
-  {
-   "title": "Brandy (You're A Fine Girl)",
-   "artist": "Looking Glass",
-   "year": 1972
-  },
-  {
-   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
-   "artist": "ABBA",
-   "year": 1979
-  },
-  {
-   "title": "Take a Chance on Me",
-   "artist": "ABBA",
-   "year": 1977
-  },
-  {
-   "title": "Ballroom Blitz",
-   "artist": "Sweet",
-   "year": 1973
-  },
-  {
-   "title": "Killer Queen",
-   "artist": "Queen",
+   "title": "How Long",
+   "artist": "Ace",
    "year": 1974
-  },
-  {
-   "title": "Waterloo",
-   "artist": "ABBA",
-   "year": 1974
-  },
-  {
-   "title": "Don't Bring Me Down",
-   "artist": "Electric Light Orchestra",
-   "year": 1979
-  },
-  {
-   "title": "Bohemian Rhapsody",
-   "artist": "Queen",
-   "year": 1976
-  },
-  {
-   "title": "The Things We Do For Love",
-   "artist": "10cc",
-   "year": 1976
-  },
-  {
-   "title": "Fernando",
-   "artist": "ABBA",
-   "year": 1975
-  },
-  {
-   "title": "Perfect Day",
-   "artist": "Lou Reed",
-   "year": 1972
   },
   {
    "title": "Rich Girl",
@@ -309,13 +319,23 @@
    "year": 1977
   },
   {
+   "title": "Baker Street",
+   "artist": "Gerry Rafferty",
+   "year": 1978
+  },
+  {
    "title": "Livin' Thing",
    "artist": "Electric Light Orchestra",
    "year": 1976
   },
   {
-   "title": "Listen to the Music",
-   "artist": "The Doobie Brothers",
+   "title": "Ballroom Blitz",
+   "artist": "Sweet",
+   "year": 1973
+  },
+  {
+   "title": "Perfect Day",
+   "artist": "Lou Reed",
    "year": 1972
   },
   {
@@ -324,14 +344,9 @@
    "year": 1971
   },
   {
-   "title": "How Long",
-   "artist": "Ace",
-   "year": 1974
-  },
-  {
-   "title": "Rasputin",
-   "artist": "Boney M.",
-   "year": 1978
+   "title": "Lay All Your Love on Me",
+   "artist": "ABBA",
+   "year": 1980
   },
   {
    "title": "Dreams",
@@ -344,13 +359,13 @@
    "year": 1972
   },
   {
-   "title": "Walk on the Wild Side",
-   "artist": "Lou Reed",
-   "year": 1972
-  },
-  {
    "title": "How Much I Feel",
    "artist": "Ambrosia",
+   "year": 1978
+  },
+  {
+   "title": "Rasputin",
+   "artist": "Boney M.",
    "year": 1978
   },
   {
@@ -359,34 +374,9 @@
    "year": 1977
   },
   {
-   "title": "Lay All Your Love on Me",
-   "artist": "ABBA",
-   "year": 1980
-  },
-  {
-   "title": "Our House",
-   "artist": "Crosby, Stills, Nash & Young",
-   "year": 1970
-  },
-  {
-   "title": "I Want You Back",
-   "artist": "The Jackson 5",
-   "year": 1969
-  },
-  {
-   "title": "It's Too Late",
-   "artist": "Carole King",
-   "year": 1971
-  },
-  {
-   "title": "Baker Street",
-   "artist": "Gerry Rafferty",
-   "year": 1978
-  },
-  {
-   "title": "Operator (That's Not the Way It Feels)",
-   "artist": "Jim Croce",
-   "year": 1972
+   "title": "Tin Man",
+   "artist": "America",
+   "year": 1974
   },
   {
    "title": "Easy",
@@ -394,14 +384,39 @@
    "year": 1977
   },
   {
+   "title": "Walk on the Wild Side",
+   "artist": "Lou Reed",
+   "year": 1972
+  },
+  {
+   "title": "I Want You Back",
+   "artist": "The Jackson 5",
+   "year": 1969
+  },
+  {
+   "title": "Our House",
+   "artist": "Crosby, Stills, Nash & Young",
+   "year": 1970
+  },
+  {
+   "title": "It's Too Late",
+   "artist": "Carole King",
+   "year": 1971
+  },
+  {
+   "title": "Hopelessly Devoted To You",
+   "artist": "Olivia Newton-John",
+   "year": 1978
+  },
+  {
+   "title": "50 Ways to Leave Your Lover",
+   "artist": "Paul Simon",
+   "year": 1975
+  },
+  {
    "title": "Ring My Bell",
    "artist": "Anita Ward",
    "year": 1979
-  },
-  {
-   "title": "The Joker",
-   "artist": "Steve Miller Band",
-   "year": 1973
   },
   {
    "title": "Let's Stay Together",
@@ -409,19 +424,14 @@
    "year": 1971
   },
   {
-   "title": "Tin Man",
-   "artist": "America",
-   "year": 1974
+   "title": "Operator (That's Not the Way It Feels)",
+   "artist": "Jim Croce",
+   "year": 1972
   },
   {
    "title": "In The Navy",
    "artist": "Village People",
    "year": 1979
-  },
-  {
-   "title": "Stayin' Alive",
-   "artist": "Bee Gees",
-   "year": 1977
   },
   {
    "title": "Angeleyes",
@@ -434,24 +444,14 @@
    "year": 1976
   },
   {
-   "title": "Kung Fu Fighting",
-   "artist": "Carl Douglas",
-   "year": 1974
+   "title": "Stayin' Alive",
+   "artist": "Bee Gees",
+   "year": 1977
   },
   {
-   "title": "Hopelessly Devoted To You",
-   "artist": "Olivia Newton-John",
-   "year": 1978
-  },
-  {
-   "title": "Primavera nos Dentes",
-   "artist": "Secos & Molhados",
+   "title": "The Joker",
+   "artist": "Steve Miller Band",
    "year": 1973
-  },
-  {
-   "title": "Without You",
-   "artist": "Harry Nilsson",
-   "year": 1991
   },
   {
    "title": "Don't Stop Me Now",
@@ -459,19 +459,9 @@
    "year": 1978
   },
   {
-   "title": "Hot Stuff",
-   "artist": "Donna Summer",
-   "year": 1979
-  },
-  {
-   "title": "SOS",
-   "artist": "ABBA",
-   "year": 1975
-  },
-  {
-   "title": "Hello It's Me",
-   "artist": "Todd Rundgren",
-   "year": 1972
+   "title": "You're a Big Girl Now",
+   "artist": "The Stylistics",
+   "year": 1971
   },
   {
    "title": "Daddy Cool",
@@ -479,9 +469,14 @@
    "year": 1976
   },
   {
-   "title": "You're a Big Girl Now",
-   "artist": "The Stylistics",
-   "year": 1971
+   "title": "Marquee Moon",
+   "artist": "Television",
+   "year": 1977
+  },
+  {
+   "title": "Kung Fu Fighting",
+   "artist": "Carl Douglas",
+   "year": 1974
   },
   {
    "title": "Telephone Line",
@@ -489,13 +484,83 @@
    "year": 1976
   },
   {
+   "title": "Top of the World",
+   "artist": "Carpenters",
+   "year": 1972
+  },
+  {
    "title": "Les Fleurs",
    "artist": "Minnie Riperton",
    "year": 2002
   },
   {
+   "title": "SOS",
+   "artist": "ABBA",
+   "year": 1975
+  },
+  {
+   "title": "Hot Stuff",
+   "artist": "Donna Summer",
+   "year": 1979
+  },
+  {
+   "title": "Hello It's Me",
+   "artist": "Todd Rundgren",
+   "year": 1972
+  },
+  {
+   "title": "Give a Little Bit",
+   "artist": "Supertramp",
+   "year": 1977
+  },
+  {
+   "title": "Tragedy",
+   "artist": "Bee Gees",
+   "year": 1979
+  },
+  {
+   "title": "Without You",
+   "artist": "Harry Nilsson",
+   "year": 1991
+  },
+  {
+   "title": "Long Train Runnin'",
+   "artist": "The Doobie Brothers",
+   "year": 1973
+  },
+  {
+   "title": "Sundown",
+   "artist": "Gordon Lightfoot",
+   "year": 1974
+  },
+  {
+   "title": "Rikki Don't Lose That Number",
+   "artist": "Steely Dan",
+   "year": 1974
+  },
+  {
    "title": "Thirteen",
    "artist": "Big Star",
+   "year": 1972
+  },
+  {
+   "title": "Magic",
+   "artist": "Pilot",
+   "year": 1974
+  },
+  {
+   "title": "The Chain",
+   "artist": "Fleetwood Mac",
+   "year": 1977
+  },
+  {
+   "title": "Free Bird",
+   "artist": "Lynyrd Skynyrd",
+   "year": 1973
+  },
+  {
+   "title": "Lean on Me",
+   "artist": "Bill Withers",
    "year": 1972
   },
   {
@@ -504,59 +569,14 @@
    "year": 1978
   },
   {
-   "title": "Tragedy",
-   "artist": "Bee Gees",
-   "year": 1979
-  },
-  {
-   "title": "The Chain",
-   "artist": "Fleetwood Mac",
-   "year": 1977
-  },
-  {
-   "title": "Give a Little Bit",
-   "artist": "Supertramp",
-   "year": 1977
-  },
-  {
-   "title": "Werewolves of London",
-   "artist": "Warren Zevon",
-   "year": 1978
-  },
-  {
-   "title": "Rikki Don't Lose That Number",
-   "artist": "Steely Dan",
-   "year": 1974
-  },
-  {
-   "title": "Sundown",
-   "artist": "Gordon Lightfoot",
-   "year": 1974
-  },
-  {
-   "title": "Free Bird",
-   "artist": "Lynyrd Skynyrd",
-   "year": 1973
-  },
-  {
    "title": "You Should Be Dancing",
    "artist": "Bee Gees",
    "year": 1976
   },
   {
-   "title": "Lean on Me",
-   "artist": "Bill Withers",
-   "year": 1972
-  },
-  {
-   "title": "Dream On",
-   "artist": "Aerosmith",
-   "year": 1973
-  },
-  {
-   "title": "Long Train Runnin'",
-   "artist": "The Doobie Brothers",
-   "year": 1973
+   "title": "Turn to Stone",
+   "artist": "Electric Light Orchestra",
+   "year": 1977
   },
   {
    "title": "Black Betty",
@@ -564,14 +584,19 @@
    "year": 1977
   },
   {
-   "title": "Play That Funky Music",
-   "artist": "Wild Cherry",
-   "year": 1976
+   "title": "Dream On",
+   "artist": "Aerosmith",
+   "year": 1973
   },
   {
    "title": "Knowing Me, Knowing You",
    "artist": "ABBA",
    "year": 1976
+  },
+  {
+   "title": "Venus",
+   "artist": "Television",
+   "year": 1977
   },
   {
    "title": "Low Rider",
@@ -589,14 +614,39 @@
    "year": 1975
   },
   {
-   "title": "Turn to Stone",
-   "artist": "Electric Light Orchestra",
-   "year": 1977
+   "title": "Play That Funky Music",
+   "artist": "Wild Cherry",
+   "year": 1976
   },
   {
    "title": "Crocodile Rock",
    "artist": "Elton John",
    "year": 1972
+  },
+  {
+   "title": "Get It On",
+   "artist": "T. Rex",
+   "year": 1971
+  },
+  {
+   "title": "See No Evil",
+   "artist": "Television",
+   "year": 1977
+  },
+  {
+   "title": "Yes Sir, I Can Boogie",
+   "artist": "Baccara",
+   "year": 1977
+  },
+  {
+   "title": "My Love",
+   "artist": "Paul McCartney",
+   "year": 1976
+  },
+  {
+   "title": "Go Your Own Way",
+   "artist": "Fleetwood Mac",
+   "year": 1976
   },
   {
    "title": "California",
@@ -609,13 +659,8 @@
    "year": 1977
   },
   {
-   "title": "Yes Sir, I Can Boogie",
-   "artist": "Baccara",
-   "year": 1977
-  },
-  {
-   "title": "Go Your Own Way",
-   "artist": "Fleetwood Mac",
+   "title": "Sunny",
+   "artist": "Boney M.",
    "year": 1976
   },
   {
@@ -624,19 +669,9 @@
    "year": 1977
   },
   {
-   "title": "Devil Woman",
-   "artist": "Cliff Richard",
-   "year": 1976
-  },
-  {
-   "title": "Fala",
-   "artist": "Secos & Molhados",
-   "year": 1973
-  },
-  {
-   "title": "Sunny",
-   "artist": "Boney M.",
-   "year": 1976
+   "title": "You Don't Mess Around With Jim",
+   "artist": "Jim Croce",
+   "year": 1972
   },
   {
    "title": "Sir Duke",
@@ -644,19 +679,24 @@
    "year": 1976
   },
   {
+   "title": "Let Your Love Flow",
+   "artist": "The Bellamy Brothers",
+   "year": 1975
+  },
+  {
+   "title": "Sweet Talkin' Woman",
+   "artist": "Electric Light Orchestra",
+   "year": 1977
+  },
+  {
    "title": "Superstar",
    "artist": "Carpenters",
    "year": 1971
   },
   {
-   "title": "My Love",
-   "artist": "Paul McCartney",
-   "year": 1976
-  },
-  {
-   "title": "Strange Magic",
-   "artist": "Electric Light Orchestra",
-   "year": 1975
+   "title": "Fala",
+   "artist": "Secos & Molhados",
+   "year": 1973
   },
   {
    "title": "In the Summertime",
@@ -669,89 +709,9 @@
    "year": 1974
   },
   {
-   "title": "I Feel Love",
-   "artist": "Donna Summer",
-   "year": 1977
-  },
-  {
-   "title": "Magic",
-   "artist": "Pilot",
-   "year": 1974
-  },
-  {
-   "title": "Venus",
-   "artist": "Television",
-   "year": 1977
-  },
-  {
-   "title": "Cecilia",
-   "artist": "Simon & Garfunkel",
-   "year": 1970
-  },
-  {
-   "title": "Make It With You",
-   "artist": "Bread",
-   "year": 1970
-  },
-  {
-   "title": "See No Evil",
-   "artist": "Television",
-   "year": 1977
-  },
-  {
-   "title": "Hotel California",
-   "artist": "Eagles",
-   "year": 1976
-  },
-  {
-   "title": "Sweet Talkin' Woman",
-   "artist": "Electric Light Orchestra",
-   "year": 1977
-  },
-  {
    "title": "L'Amour Looks Something Like You",
    "artist": "Kate Bush",
    "year": 1978
-  },
-  {
-   "title": "Baby I'm-A Want You",
-   "artist": "Bread",
-   "year": 1971
-  },
-  {
-   "title": "Let Your Love Flow",
-   "artist": "The Bellamy Brothers",
-   "year": 1975
-  },
-  {
-   "title": "Killing Me Softly With His Song",
-   "artist": "Roberta Flack",
-   "year": 1973
-  },
-  {
-   "title": "Voulez-Vous",
-   "artist": "ABBA",
-   "year": 1979
-  },
-  {
-   "title": "Dark Lady",
-   "artist": "Cher",
-   "year": 1973
-  },
-  {
-   "title": "Money, Money, Money",
-   "artist": "ABBA",
-   "year": 1976
-  },
-  {
-   "title": "I Saw The Light",
-   "artist": "Todd Rundgren",
-   "year": 1972
-  },
-  {
-   "title": "Kodachrome",
-   "artist": "Paul Simon",
-   "year": 1973
   },
   {
    "title": "Everything I Own",
@@ -759,19 +719,29 @@
    "year": 1972
   },
   {
-   "title": "Summer Soft",
-   "artist": "Stevie Wonder",
-   "year": 1976
+   "title": "Baby I'm-A Want You",
+   "artist": "Bread",
+   "year": 1971
   },
   {
-   "title": "How Can You Mend a Broken Heart",
-   "artist": "Al Green",
+   "title": "Friction",
+   "artist": "Television",
+   "year": 1977
+  },
+  {
+   "title": "I Saw The Light",
+   "artist": "Todd Rundgren",
    "year": 1972
   },
   {
-   "title": "Does Your Mother Know",
-   "artist": "ABBA",
-   "year": 1979
+   "title": "Cecilia",
+   "artist": "Simon & Garfunkel",
+   "year": 1970
+  },
+  {
+   "title": "I Feel Love",
+   "artist": "Donna Summer",
+   "year": 1977
   },
   {
    "title": "She's Gone",
@@ -779,28 +749,68 @@
    "year": 1977
   },
   {
+   "title": "Killing Me Softly With His Song",
+   "artist": "Roberta Flack",
+   "year": 1973
+  },
+  {
+   "title": "Go All The Way",
+   "artist": "The Raspberries",
+   "year": 2000
+  },
+  {
+   "title": "Hotel California",
+   "artist": "Eagles",
+   "year": 1976
+  },
+  {
+   "title": "Make It With You",
+   "artist": "Bread",
+   "year": 1970
+  },
+  {
+   "title": "Strange Magic",
+   "artist": "Electric Light Orchestra",
+   "year": 1975
+  },
+  {
+   "title": "Kodachrome",
+   "artist": "Paul Simon",
+   "year": 1973
+  },
+  {
+   "title": "Does Your Mother Know",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
+   "title": "Voulez-Vous",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
+   "title": "Devil Woman",
+   "artist": "Cliff Richard",
+   "year": 1976
+  },
+  {
+   "title": "Primavera nos Dentes",
+   "artist": "Secos & Molhados",
+   "year": 1973
+  },
+  {
+   "title": "Almost Cut My Hair",
+   "artist": "Crosby, Stills, Nash & Young",
+   "year": 1970
+  },
+  {
    "title": "Nightclubbing",
    "artist": "Iggy Pop",
    "year": 1977
   },
   {
-   "title": "Too Much Heaven",
-   "artist": "Bee Gees",
-   "year": 1978
-  },
-  {
-   "title": "Satellite of Love",
-   "artist": "Lou Reed",
-   "year": 1972
-  },
-  {
-   "title": "Bad Girls",
-   "artist": "Donna Summer",
-   "year": 1979
-  },
-  {
-   "title": "Fly Like an Eagle",
-   "artist": "Steve Miller Band",
+   "title": "Money, Money, Money",
+   "artist": "ABBA",
    "year": 1976
   },
   {
@@ -809,44 +819,29 @@
    "year": 1970
   },
   {
-   "title": "Margaritaville",
-   "artist": "Jimmy Buffett",
-   "year": 1977
-  },
-  {
-   "title": "Almost Cut My Hair",
-   "artist": "Crosby, Stills, Nash & Young",
-   "year": 1970
-  },
-  {
-   "title": "Cat's in the Cradle",
-   "artist": "Harry Chapin",
+   "title": "Lonely People",
+   "artist": "America",
    "year": 1974
   },
   {
-   "title": "Friction",
-   "artist": "Television",
-   "year": 1977
-  },
-  {
-   "title": "Didn't I",
-   "artist": "Darondo",
+   "title": "How Can You Mend a Broken Heart",
+   "artist": "Al Green",
    "year": 1972
   },
   {
-   "title": "The Passenger",
-   "artist": "Iggy Pop",
+   "title": "All the Young Dudes",
+   "artist": "Mott the Hoople",
+   "year": 1972
+  },
+  {
+   "title": "Too Much Heaven",
+   "artist": "Bee Gees",
+   "year": 1978
+  },
+  {
+   "title": "Thank You for the Music",
+   "artist": "ABBA",
    "year": 1977
-  },
-  {
-   "title": "Layla",
-   "artist": "Derek and the Dominos",
-   "year": 1970
-  },
-  {
-   "title": "Maggie May",
-   "artist": "Rod Stewart",
-   "year": 1971
   },
   {
    "title": "She's Always a Woman",
@@ -854,13 +849,33 @@
    "year": 1977
   },
   {
-   "title": "Superstition",
+   "title": "Summer Soft",
    "artist": "Stevie Wonder",
-   "year": 1972
+   "year": 1976
   },
   {
-   "title": "Stayin Alive",
-   "artist": "Bee Gees",
+   "title": "Fly Like an Eagle",
+   "artist": "Steve Miller Band",
+   "year": 1976
+  },
+  {
+   "title": "Bad Girls",
+   "artist": "Donna Summer",
+   "year": 1979
+  },
+  {
+   "title": "I Feel the Earth Move",
+   "artist": "Carole King",
+   "year": 1971
+  },
+  {
+   "title": "Margaritaville",
+   "artist": "Jimmy Buffett",
+   "year": 1977
+  },
+  {
+   "title": "Fantasy",
+   "artist": "Earth, Wind & Fire",
    "year": 1977
   },
   {
@@ -869,9 +884,39 @@
    "year": 1971
   },
   {
-   "title": "Life on Mars?",
-   "artist": "David Bowie",
-   "year": 1971
+   "title": "The Passenger",
+   "artist": "Iggy Pop",
+   "year": 1977
+  },
+  {
+   "title": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "year": 1970
+  },
+  {
+   "title": "Cat's in the Cradle",
+   "artist": "Harry Chapin",
+   "year": 1974
+  },
+  {
+   "title": "Year of the Cat",
+   "artist": "Al Stewart",
+   "year": 1976
+  },
+  {
+   "title": "Stayin Alive",
+   "artist": "Bee Gees",
+   "year": 1977
+  },
+  {
+   "title": "The Rubberband Man",
+   "artist": "The Spinners",
+   "year": 1976
+  },
+  {
+   "title": "Layla",
+   "artist": "Derek and the Dominos",
+   "year": 1970
   },
   {
    "title": "Seasons in the Sun",
@@ -884,14 +929,19 @@
    "year": 1976
   },
   {
-   "title": "Year of the Cat",
-   "artist": "Al Stewart",
-   "year": 1976
+   "title": "Maggie May",
+   "artist": "Rod Stewart",
+   "year": 1971
   },
   {
-   "title": "What's Happening Brother",
-   "artist": "Marvin Gaye",
-   "year": 1971
+   "title": "Didn't I",
+   "artist": "Darondo",
+   "year": 1972
+  },
+  {
+   "title": "Sara",
+   "artist": "Fleetwood Mac",
+   "year": 1979
   },
   {
    "title": "Somebody to Love",
@@ -899,59 +949,9 @@
    "year": 1976
   },
   {
-   "title": "Simple Man",
-   "artist": "Lynyrd Skynyrd",
-   "year": 1973
-  },
-  {
-   "title": "Fox on the Run",
-   "artist": "Sweet",
-   "year": 1974
-  },
-  {
-   "title": "I Feel the Earth Move",
-   "artist": "Carole King",
-   "year": 1971
-  },
-  {
-   "title": "Fantasy",
-   "artist": "Earth, Wind & Fire",
-   "year": 1977
-  },
-  {
-   "title": "Barracuda",
-   "artist": "Heart",
-   "year": 1977
-  },
-  {
-   "title": "Sandman",
-   "artist": "America",
-   "year": 1971
-  },
-  {
-   "title": "I Need You",
-   "artist": "America",
-   "year": 1971
-  },
-  {
-   "title": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "year": 1970
-  },
-  {
-   "title": "Love Train",
-   "artist": "The O'Jays",
+   "title": "Satellite of Love",
+   "artist": "Lou Reed",
    "year": 1972
-  },
-  {
-   "title": "Goodbye Yellow Brick Road",
-   "artist": "Elton John",
-   "year": 1973
-  },
-  {
-   "title": "Sweet Home Alabama",
-   "artist": "Lynyrd Skynyrd",
-   "year": 1975
   },
   {
    "title": "I Just Want to Be Your Everything",
@@ -959,19 +959,39 @@
    "year": 1977
   },
   {
-   "title": "Magic Man",
+   "title": "Love Train",
+   "artist": "The O'Jays",
+   "year": 1972
+  },
+  {
+   "title": "I Won't Last a Day Without You",
+   "artist": "Carpenters",
+   "year": 1972
+  },
+  {
+   "title": "What's Happening Brother",
+   "artist": "Marvin Gaye",
+   "year": 1971
+  },
+  {
+   "title": "Fox on the Run",
+   "artist": "Sweet",
+   "year": 1974
+  },
+  {
+   "title": "Simple Man",
+   "artist": "Lynyrd Skynyrd",
+   "year": 1973
+  },
+  {
+   "title": "Barracuda",
    "artist": "Heart",
-   "year": 1975
+   "year": 1977
   },
   {
-   "title": "I Have a Dream",
-   "artist": "ABBA",
-   "year": 1979
-  },
-  {
-   "title": "All by Myself",
-   "artist": "Eric Carmen",
-   "year": 1975
+   "title": "Life on Mars?",
+   "artist": "David Bowie",
+   "year": 1971
   },
   {
    "title": "Crazy on You",
@@ -979,28 +999,8 @@
    "year": 1975
   },
   {
-   "title": "Baba O'Riley",
-   "artist": "The Who",
-   "year": 1971
-  },
-  {
    "title": "New York's Not My Home",
    "artist": "Jim Croce",
-   "year": 1972
-  },
-  {
-   "title": "Teenage Kicks",
-   "artist": "The Undertones",
-   "year": 1978
-  },
-  {
-   "title": "Dance with Me",
-   "artist": "Orleans",
-   "year": 1973
-  },
-  {
-   "title": "Brooklyn (Owes The Charmer Under Me)",
-   "artist": "Steely Dan",
    "year": 1972
   }
  ]

@@ -1,7 +1,7 @@
 {
  "name": "Disco",
  "tag": "disco",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Dancing Queen",
@@ -19,23 +19,18 @@
    "year": 2023
   },
   {
-   "title": "September",
-   "artist": "Earth, Wind & Fire",
-   "year": 1978
-  },
-  {
    "title": "I Will Survive",
    "artist": "Gloria Gaynor",
    "year": 1977
   },
   {
-   "title": "Don't Stop 'Til You Get Enough",
-   "artist": "Michael Jackson",
-   "year": 1979
+   "title": "September",
+   "artist": "Earth, Wind & Fire",
+   "year": 1978
   },
   {
-   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
-   "artist": "ABBA",
+   "title": "Don't Stop 'Til You Get Enough",
+   "artist": "Michael Jackson",
    "year": 1979
   },
   {
@@ -44,14 +39,19 @@
    "year": 1981
   },
   {
-   "title": "Rasputin",
-   "artist": "Boney M.",
-   "year": 1978
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA",
+   "year": 1979
   },
   {
    "title": "Lay All Your Love on Me",
    "artist": "ABBA",
    "year": 1980
+  },
+  {
+   "title": "Rasputin",
+   "artist": "Boney M.",
+   "year": 1978
   },
   {
    "title": "Break My Heart",
@@ -79,6 +79,11 @@
    "year": 1978
   },
   {
+   "title": "Young Hearts Run Free",
+   "artist": "Candi Staton",
+   "year": 1976
+  },
+  {
    "title": "Off the Wall",
    "artist": "Michael Jackson",
    "year": 1979
@@ -87,6 +92,11 @@
    "title": "Give Life Back to Music",
    "artist": "Daft Punk",
    "year": 2014
+  },
+  {
+   "title": "Cheri Cheri Lady",
+   "artist": "Modern Talking",
+   "year": 1985
   },
   {
    "title": "Upside Down",
@@ -99,19 +109,9 @@
    "year": 1976
   },
   {
-   "title": "Young Hearts Run Free",
-   "artist": "Candi Staton",
-   "year": 1976
-  },
-  {
    "title": "Funkytown",
    "artist": "Lipps, Inc.",
    "year": 1979
-  },
-  {
-   "title": "Cheri Cheri Lady",
-   "artist": "Modern Talking",
-   "year": 1985
   },
   {
    "title": "Daddy Cool",
@@ -129,9 +129,19 @@
    "year": 1979
   },
   {
+   "title": "In The Navy",
+   "artist": "Village People",
+   "year": 1979
+  },
+  {
    "title": "How Deep Is Your Love",
    "artist": "Bee Gees",
    "year": 1977
+  },
+  {
+   "title": "The Winner Takes It All",
+   "artist": "ABBA",
+   "year": 1980
   },
   {
    "title": "Hot Stuff",
@@ -144,19 +154,14 @@
    "year": 2016
   },
   {
+   "title": "Get Down On It",
+   "artist": "Kool & the Gang",
+   "year": 1985
+  },
+  {
    "title": "Stayin' Alive",
    "artist": "Bee Gees",
    "year": 1977
-  },
-  {
-   "title": "The Winner Takes It All",
-   "artist": "ABBA",
-   "year": 1980
-  },
-  {
-   "title": "Voulez-Vous",
-   "artist": "ABBA",
-   "year": 1979
   },
   {
    "title": "Tragedy",
@@ -164,14 +169,14 @@
    "year": 1979
   },
   {
+   "title": "Voulez-Vous",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
    "title": "I'm Every Woman",
    "artist": "Chaka Khan",
    "year": 1978
-  },
-  {
-   "title": "Tears",
-   "artist": "Sabrina Carpenter",
-   "year": 2025
   },
   {
    "title": "Stayin Alive",
@@ -184,13 +189,8 @@
    "year": 1974
   },
   {
-   "title": "Get Down On It",
-   "artist": "Kool & the Gang",
-   "year": 1985
-  },
-  {
-   "title": "Vanish Into You",
-   "artist": "Lady Gaga",
+   "title": "Tears",
+   "artist": "Sabrina Carpenter",
    "year": 2025
   },
   {
@@ -204,18 +204,18 @@
    "year": 2022
   },
   {
-   "title": "Got To Be Real",
-   "artist": "Cheryl Lynn",
-   "year": 1978
+   "title": "Last Train to London",
+   "artist": "Electric Light Orchestra",
+   "year": 1979
+  },
+  {
+   "title": "Vanish Into You",
+   "artist": "Lady Gaga",
+   "year": 2025
   },
   {
    "title": "Get on the Floor",
    "artist": "Michael Jackson",
-   "year": 1979
-  },
-  {
-   "title": "Last Train to London",
-   "artist": "Electric Light Orchestra",
    "year": 1979
   },
   {
@@ -224,9 +224,9 @@
    "year": 2022
   },
   {
-   "title": "It's Raining Men",
-   "artist": "The Weather Girls",
-   "year": 1982
+   "title": "Got To Be Real",
+   "artist": "Cheryl Lynn",
+   "year": 1978
   },
   {
    "title": "Yes Sir, I Can Boogie",
@@ -234,49 +234,9 @@
    "year": 1977
   },
   {
-   "title": "Dynamite",
-   "artist": "BTS",
-   "year": 2020
-  },
-  {
    "title": "disco tits",
    "artist": "Tove Lo",
    "year": 2017
-  },
-  {
-   "title": "Super Freak",
-   "artist": "Rick James",
-   "year": 1981
-  },
-  {
-   "title": "Bad Girls",
-   "artist": "Donna Summer",
-   "year": 1979
-  },
-  {
-   "title": "You Make Me Feel (Mighty Real)",
-   "artist": "Sylvester",
-   "year": 1978
-  },
-  {
-   "title": "Zombieboy",
-   "artist": "Lady Gaga",
-   "year": 2025
-  },
-  {
-   "title": "Hung Up",
-   "artist": "Madonna",
-   "year": 2005
-  },
-  {
-   "title": "Brother Louie",
-   "artist": "Modern Talking",
-   "year": 1986
-  },
-  {
-   "title": "Boogie Oogie Oogie",
-   "artist": "A Taste of Honey",
-   "year": 1978
   },
   {
    "title": "Give It Up",
@@ -284,9 +244,29 @@
    "year": 1982
   },
   {
-   "title": "Supernature",
-   "artist": "Cerrone",
-   "year": 1977
+   "title": "Brother Louie",
+   "artist": "Modern Talking",
+   "year": 1986
+  },
+  {
+   "title": "Good Times",
+   "artist": "Chic",
+   "year": 1979
+  },
+  {
+   "title": "It's Raining Men",
+   "artist": "The Weather Girls",
+   "year": 1982
+  },
+  {
+   "title": "You Make Me Feel (Mighty Real)",
+   "artist": "Sylvester",
+   "year": 1978
+  },
+  {
+   "title": "Hung Up",
+   "artist": "Madonna",
+   "year": 2005
   },
   {
    "title": "Ladies Night",
@@ -294,8 +274,13 @@
    "year": 1979
   },
   {
-   "title": "Good Times",
-   "artist": "Chic",
+   "title": "Dynamite",
+   "artist": "BTS",
+   "year": 2020
+  },
+  {
+   "title": "Bad Girls",
+   "artist": "Donna Summer",
    "year": 1979
   },
   {
@@ -304,14 +289,24 @@
    "year": 1980
   },
   {
+   "title": "Celebration",
+   "artist": "Kool & the Gang",
+   "year": 1980
+  },
+  {
+   "title": "Zombieboy",
+   "artist": "Lady Gaga",
+   "year": 2025
+  },
+  {
+   "title": "Boogie Oogie Oogie",
+   "artist": "A Taste of Honey",
+   "year": 1978
+  },
+  {
    "title": "Ma Baker",
    "artist": "Boney M.",
    "year": 1977
-  },
-  {
-   "title": "Disco Inferno",
-   "artist": "The Trammps",
-   "year": 1976
   },
   {
    "title": "I'm So Excited",
@@ -319,24 +314,14 @@
    "year": 1982
   },
   {
-   "title": "You Sexy Thing",
-   "artist": "Hot Chocolate",
-   "year": 1975
+   "title": "Disco Inferno",
+   "artist": "The Trammps",
+   "year": 1976
   },
   {
-   "title": "Celebration",
-   "artist": "Kool & the Gang",
-   "year": 1980
-  },
-  {
-   "title": "Give It To Me Baby",
-   "artist": "Rick James",
-   "year": 1981
-  },
-  {
-   "title": "CUFF IT",
-   "artist": "Beyoncé",
-   "year": 2022
+   "title": "Supernature",
+   "artist": "Cerrone",
+   "year": 1977
   },
   {
    "title": "Y.M.C.A.",
@@ -344,14 +329,49 @@
    "year": 1978
   },
   {
-   "title": "Da Ya Think I'm Sexy?",
-   "artist": "Rod Stewart",
-   "year": 1978
+   "title": "You Sexy Thing",
+   "artist": "Hot Chocolate",
+   "year": 1975
+  },
+  {
+   "title": "That's The Way (I Like It)",
+   "artist": "KC and The Sunshine Band",
+   "year": 1975
+  },
+  {
+   "title": "Give It To Me Baby",
+   "artist": "Rick James",
+   "year": 1981
   },
   {
    "title": "Last Dance",
    "artist": "Donna Summer",
    "year": 1978
+  },
+  {
+   "title": "CUFF IT",
+   "artist": "Beyoncé",
+   "year": 2022
+  },
+  {
+   "title": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
+   "year": 1978
+  },
+  {
+   "title": "Heart of Glass",
+   "artist": "Blondie",
+   "year": 1978
+  },
+  {
+   "title": "YMCA",
+   "artist": "Village People",
+   "year": 1978
+  },
+  {
+   "title": "Super Freak",
+   "artist": "Rick James",
+   "year": 1981
   },
   {
    "title": "Burn This Disco Out",
@@ -364,29 +384,14 @@
    "year": 2001
   },
   {
-   "title": "Get Down Saturday Night",
-   "artist": "Oliver Cheatham",
-   "year": 1983
-  },
-  {
    "title": "Canned Heat",
    "artist": "Jamiroquai",
    "year": 1984
   },
   {
-   "title": "YMCA",
-   "artist": "Village People",
-   "year": 1978
-  },
-  {
-   "title": "Heart of Glass",
-   "artist": "Blondie",
-   "year": 1978
-  },
-  {
-   "title": "I'm Your Boogie Man",
-   "artist": "KC and The Sunshine Band",
-   "year": 1976
+   "title": "Get Down Saturday Night",
+   "artist": "Oliver Cheatham",
+   "year": 1983
   },
   {
    "title": "Levitating",
@@ -394,9 +399,9 @@
    "year": 2020
   },
   {
-   "title": "That's The Way (I Like It)",
-   "artist": "KC and The Sunshine Band",
-   "year": 1975
+   "title": "Soup for One",
+   "artist": "Chic",
+   "year": 1982
   },
   {
    "title": "On the Radio",
@@ -404,19 +409,9 @@
    "year": 1979
   },
   {
-   "title": "Shake Your Groove Thing",
-   "artist": "Peaches & Herb",
-   "year": 1978
-  },
-  {
    "title": "I Feel It Coming",
    "artist": "The Weeknd",
    "year": 2021
-  },
-  {
-   "title": "Moskau",
-   "artist": "Dschinghis Khan",
-   "year": 1979
   },
   {
    "title": "Super Trouper",
@@ -424,24 +419,9 @@
    "year": 1980
   },
   {
-   "title": "If I Can't Have You",
-   "artist": "Yvonne Elliman",
-   "year": 1977
-  },
-  {
    "title": "VIRGO'S GROOVE",
    "artist": "Beyoncé",
    "year": 2022
-  },
-  {
-   "title": "Mamma Mia",
-   "artist": "ABBA",
-   "year": 1975
-  },
-  {
-   "title": "Take a Chance on Me",
-   "artist": "ABBA",
-   "year": 1977
   },
   {
    "title": "Can You Feel It",
@@ -449,19 +429,29 @@
    "year": 1980
   },
   {
-   "title": "Everything Now",
-   "artist": "Arcade Fire",
-   "year": 2017
+   "title": "Shake Your Groove Thing",
+   "artist": "Peaches & Herb",
+   "year": 1978
   },
   {
-   "title": "More, More, More",
-   "artist": "Andrea True Connection",
+   "title": "If I Can't Have You",
+   "artist": "Yvonne Elliman",
+   "year": 1977
+  },
+  {
+   "title": "Mamma Mia",
+   "artist": "ABBA",
    "year": 1975
   },
   {
-   "title": "Fresh",
-   "artist": "Kool & the Gang",
-   "year": 1984
+   "title": "Moskau",
+   "artist": "Dschinghis Khan",
+   "year": 1979
+  },
+  {
+   "title": "I'm Your Boogie Man",
+   "artist": "KC and The Sunshine Band",
+   "year": 1976
   },
   {
    "title": "Don't Leave Me This Way",
@@ -469,34 +459,29 @@
    "year": 1978
   },
   {
+   "title": "Fresh",
+   "artist": "Kool & the Gang",
+   "year": 1984
+  },
+  {
+   "title": "Take a Chance on Me",
+   "artist": "ABBA",
+   "year": 1977
+  },
+  {
+   "title": "Everything Now",
+   "artist": "Arcade Fire",
+   "year": 2017
+  },
+  {
    "title": "Angeleyes",
    "artist": "ABBA",
    "year": 1979
   },
   {
-   "title": "Workin' Day and Night",
-   "artist": "Michael Jackson",
-   "year": 1979
-  },
-  {
-   "title": "Rivers of Babylon",
-   "artist": "Boney M.",
-   "year": 1978
-  },
-  {
-   "title": "Rock with You",
-   "artist": "Michael Jackson",
-   "year": 1979
-  },
-  {
-   "title": "Soup for One",
-   "artist": "Chic",
-   "year": 1982
-  },
-  {
-   "title": "Flowers",
-   "artist": "Miley Cyrus",
-   "year": 2023
+   "title": "More, More, More",
+   "artist": "Andrea True Connection",
+   "year": 1975
   },
   {
    "title": "You're My Heart, You're My Soul",
@@ -504,19 +489,14 @@
    "year": 1984
   },
   {
-   "title": "And the Beat Goes On",
-   "artist": "The Whispers",
+   "title": "Rivers of Babylon",
+   "artist": "Boney M.",
+   "year": 1978
+  },
+  {
+   "title": "Workin' Day and Night",
+   "artist": "Michael Jackson",
    "year": 1979
-  },
-  {
-   "title": "Just an Illusion",
-   "artist": "Imagination",
-   "year": 1982
-  },
-  {
-   "title": "Keep It Comin' Love",
-   "artist": "KC and The Sunshine Band",
-   "year": 1976
   },
   {
    "title": "I Just Want to Be Your Everything",
@@ -524,19 +504,14 @@
    "year": 1977
   },
   {
-   "title": "Money, Money, Money",
-   "artist": "ABBA",
-   "year": 1976
+   "title": "Rock with You",
+   "artist": "Michael Jackson",
+   "year": 1979
   },
   {
-   "title": "The Dead Dance",
-   "artist": "Lady Gaga",
-   "year": 2025
-  },
-  {
-   "title": "One Way Ticket",
-   "artist": "Eruption",
-   "year": 1978
+   "title": "Flowers",
+   "artist": "Miley Cyrus",
+   "year": 2023
   },
   {
    "title": "Free Yourself",
@@ -544,14 +519,14 @@
    "year": 2022
   },
   {
-   "title": "Macho Man",
-   "artist": "Village People",
-   "year": 1978
+   "title": "Keep It Comin' Love",
+   "artist": "KC and The Sunshine Band",
+   "year": 1976
   },
   {
-   "title": "Shadow Dancing",
-   "artist": "Andy Gibb",
-   "year": 1978
+   "title": "Just an Illusion",
+   "artist": "Imagination",
+   "year": 1982
   },
   {
    "title": "Gotta Go Home",
@@ -559,9 +534,29 @@
    "year": 1979
   },
   {
-   "title": "The Hustle",
-   "artist": "Van McCoy",
-   "year": 1984
+   "title": "Love You Inside Out",
+   "artist": "Bee Gees",
+   "year": 1979
+  },
+  {
+   "title": "One Way Ticket",
+   "artist": "Eruption",
+   "year": 1978
+  },
+  {
+   "title": "Boogie Nights",
+   "artist": "Heatwave",
+   "year": 1978
+  },
+  {
+   "title": "Macho Man",
+   "artist": "Village People",
+   "year": 1978
+  },
+  {
+   "title": "Money, Money, Money",
+   "artist": "ABBA",
+   "year": 1976
   },
   {
    "title": "Love to Love You Baby",
@@ -569,8 +564,13 @@
    "year": 1975
   },
   {
-   "title": "Love You Inside Out",
-   "artist": "Bee Gees",
+   "title": "Shadow Dancing",
+   "artist": "Andy Gibb",
+   "year": 1978
+  },
+  {
+   "title": "And the Beat Goes On",
+   "artist": "The Whispers",
    "year": 1979
   },
   {
@@ -579,39 +579,14 @@
    "year": 2023
   },
   {
-   "title": "Last Night a D.J. Saved My Life",
-   "artist": "Indeep",
-   "year": 1982
-  },
-  {
-   "title": "The Feels",
-   "artist": "TWICE",
-   "year": 2021
-  },
-  {
-   "title": "Doctor's Orders",
-   "artist": "Carol Douglas",
-   "year": 1975
-  },
-  {
-   "title": "Before You Break My Heart",
-   "artist": "Jade",
-   "year": 2025
-  },
-  {
-   "title": "Boogie Nights",
-   "artist": "Heatwave",
-   "year": 1978
-  },
-  {
-   "title": "4:00 A.M.",
-   "artist": "大貫妙子",
-   "year": 1978
-  },
-  {
    "title": "12 to 12",
    "artist": "sombr",
    "year": 2025
+  },
+  {
+   "title": "The Hustle",
+   "artist": "Van McCoy",
+   "year": 1984
   },
   {
    "title": "Jive Talkin'",
@@ -619,24 +594,34 @@
    "year": 1975
   },
   {
-   "title": "Boogie Wonderland",
-   "artist": "Earth, Wind & Fire",
-   "year": 1979
-  },
-  {
    "title": "Love Sensation",
    "artist": "Loleatta Holloway",
    "year": 1980
   },
   {
-   "title": "Love Come Down",
-   "artist": "Evelyn \"Champagne\" King",
-   "year": 1982
+   "title": "Rock Your Baby",
+   "artist": "George McCrae",
+   "year": 1974
   },
   {
-   "title": "Play That Funky Music",
-   "artist": "Wild Cherry",
-   "year": 1976
+   "title": "The Feels",
+   "artist": "TWICE",
+   "year": 2021
+  },
+  {
+   "title": "Dim All the Lights",
+   "artist": "Donna Summer",
+   "year": 1979
+  },
+  {
+   "title": "4:00 A.M.",
+   "artist": "大貫妙子",
+   "year": 1978
+  },
+  {
+   "title": "Before You Break My Heart",
+   "artist": "Jade",
+   "year": 2025
   },
   {
    "title": "Get Down Tonight",
@@ -649,9 +634,29 @@
    "year": 1983
   },
   {
-   "title": "Blind",
-   "artist": "Hercules and Love Affair",
-   "year": 2007
+   "title": "Native New Yorker",
+   "artist": "Odyssey",
+   "year": 1977
+  },
+  {
+   "title": "A Fifth of Beethoven",
+   "artist": "Walter Murphy",
+   "year": 1976
+  },
+  {
+   "title": "Boogie Wonderland",
+   "artist": "Earth, Wind & Fire",
+   "year": 1979
+  },
+  {
+   "title": "Boogie Shoes",
+   "artist": "KC and The Sunshine Band",
+   "year": 1975
+  },
+  {
+   "title": "Last Night a D.J. Saved My Life",
+   "artist": "Indeep",
+   "year": 1982
   },
   {
    "title": "I <3 YOU",
@@ -659,8 +664,8 @@
    "year": 2025
   },
   {
-   "title": "Dim All the Lights",
-   "artist": "Donna Summer",
+   "title": "Please Don't Go",
+   "artist": "KC and The Sunshine Band",
    "year": 1979
   },
   {
@@ -669,19 +674,29 @@
    "year": 1974
   },
   {
-   "title": "Sorry",
-   "artist": "Madonna",
-   "year": 2005
-  },
-  {
-   "title": "A Fifth of Beethoven",
-   "artist": "Walter Murphy",
+   "title": "Ain't No Stoppin' Us Now",
+   "artist": "McFadden & Whitehead",
    "year": 1976
   },
   {
-   "title": "More Than a Woman",
-   "artist": "Bee Gees",
-   "year": 1977
+   "title": "The Dead Dance",
+   "artist": "Lady Gaga",
+   "year": 2025
+  },
+  {
+   "title": "Play That Funky Music",
+   "artist": "Wild Cherry",
+   "year": 1976
+  },
+  {
+   "title": "Love Come Down",
+   "artist": "Evelyn \"Champagne\" King",
+   "year": 1982
+  },
+  {
+   "title": "Doctor's Orders",
+   "artist": "Carol Douglas",
+   "year": 1975
   },
   {
    "title": "In Your Eyes",
@@ -689,34 +704,9 @@
    "year": 2001
   },
   {
-   "title": "Native New Yorker",
-   "artist": "Odyssey",
+   "title": "More Than a Woman",
+   "artist": "Bee Gees",
    "year": 1977
-  },
-  {
-   "title": "I Love to Love",
-   "artist": "Tina Charles",
-   "year": 1976
-  },
-  {
-   "title": "Ain't No Stoppin' Us Now",
-   "artist": "McFadden & Whitehead",
-   "year": 1976
-  },
-  {
-   "title": "Please Don't Go",
-   "artist": "KC and The Sunshine Band",
-   "year": 1979
-  },
-  {
-   "title": "Geronimo's Cadillac",
-   "artist": "Modern Talking",
-   "year": 1986
-  },
-  {
-   "title": "Boogie Shoes",
-   "artist": "KC and The Sunshine Band",
-   "year": 1975
   },
   {
    "title": "The Less I Know the Better",
@@ -724,14 +714,19 @@
    "year": 2015
   },
   {
-   "title": "(Shake, Shake, Shake) Shake Your Booty",
-   "artist": "KC and The Sunshine Band",
-   "year": 1976
+   "title": "Sorry",
+   "artist": "Madonna",
+   "year": 2005
   },
   {
-   "title": "Midnight Sky",
-   "artist": "Miley Cyrus",
-   "year": 2020
+   "title": "Geronimo's Cadillac",
+   "artist": "Modern Talking",
+   "year": 1986
+  },
+  {
+   "title": "Ai No Corrida",
+   "artist": "Quincy Jones",
+   "year": 1981
   },
   {
    "title": "Disco Heaven",
@@ -744,14 +739,14 @@
    "year": 2000
   },
   {
-   "title": "Can You Handle It",
-   "artist": "Sharon Redd",
-   "year": 1980
+   "title": "Blind",
+   "artist": "Hercules and Love Affair",
+   "year": 2007
   },
   {
-   "title": "Shame",
-   "artist": "Evelyn \"Champagne\" King",
-   "year": 1977
+   "title": "I Love to Love",
+   "artist": "Tina Charles",
+   "year": 1976
   },
   {
    "title": "Chiquitita",
@@ -759,9 +754,74 @@
    "year": 1979
   },
   {
-   "title": "Heaven Knows",
-   "artist": "Donna Summer",
+   "title": "Midnight Sky",
+   "artist": "Miley Cyrus",
+   "year": 2020
+  },
+  {
+   "title": "I Don't Feel Like Dancin'",
+   "artist": "Scissor Sisters",
+   "year": 2006
+  },
+  {
+   "title": "Rock The Boat",
+   "artist": "Hues Corporation",
+   "year": 1973
+  },
+  {
+   "title": "I Love The Nightlife (Disco 'Round)",
+   "artist": "Alicia Bridges",
    "year": 1978
+  },
+  {
+   "title": "Fernando",
+   "artist": "ABBA",
+   "year": 1975
+  },
+  {
+   "title": "Can You Handle It",
+   "artist": "Sharon Redd",
+   "year": 1980
+  },
+  {
+   "title": "(Shake, Shake, Shake) Shake Your Booty",
+   "artist": "KC and The Sunshine Band",
+   "year": 1976
+  },
+  {
+   "title": "You and I",
+   "artist": "Delegation",
+   "year": 1979
+  },
+  {
+   "title": "Shame",
+   "artist": "Evelyn \"Champagne\" King",
+   "year": 1977
+  },
+  {
+   "title": "Take Your Time (Do It Right)",
+   "artist": "S.O.S. Band",
+   "year": 1980
+  },
+  {
+   "title": "Summer Night City",
+   "artist": "ABBA",
+   "year": 1978
+  },
+  {
+   "title": "She Can't Love You",
+   "artist": "Chemise",
+   "year": 1982
+  },
+  {
+   "title": "Born to Be Alive",
+   "artist": "Patrick Hernandez",
+   "year": 1978
+  },
+  {
+   "title": "SOS",
+   "artist": "ABBA",
+   "year": 1975
   },
   {
    "title": "A Night To Remember",
@@ -779,39 +839,9 @@
    "year": 1978
   },
   {
-   "title": "We Are Family",
-   "artist": "Sister Sledge",
+   "title": "My Forbidden Lover",
+   "artist": "Chic",
    "year": 1979
-  },
-  {
-   "title": "I Don't Feel Like Dancin'",
-   "artist": "Scissor Sisters",
-   "year": 2006
-  },
-  {
-   "title": "Take Your Time (Do It Right)",
-   "artist": "S.O.S. Band",
-   "year": 1980
-  },
-  {
-   "title": "Ai No Corrida",
-   "artist": "Quincy Jones",
-   "year": 1981
-  },
-  {
-   "title": "She Can't Love You",
-   "artist": "Chemise",
-   "year": 1982
-  },
-  {
-   "title": "SOS",
-   "artist": "ABBA",
-   "year": 1975
-  },
-  {
-   "title": "I Love The Nightlife (Disco 'Round)",
-   "artist": "Alicia Bridges",
-   "year": 1978
   },
   {
    "title": "Shadow of a Man",
@@ -819,14 +849,14 @@
    "year": 2025
   },
   {
-   "title": "Summer Night City",
-   "artist": "ABBA",
-   "year": 1978
+   "title": "We Are Family",
+   "artist": "Sister Sledge",
+   "year": 1979
   },
   {
-   "title": "Rock The Boat",
-   "artist": "Hues Corporation",
-   "year": 1973
+   "title": "Haven't You Heard",
+   "artist": "Patrice Rushen",
+   "year": 1979
   },
   {
    "title": "Night Fever",
@@ -834,24 +864,19 @@
    "year": 1977
   },
   {
-   "title": "Go West",
-   "artist": "Village People",
-   "year": 1979
+   "title": "No More Tears (Enough Is Enough)",
+   "artist": "Donna Summer",
+   "year": 1983
   },
   {
-   "title": "Fernando",
-   "artist": "ABBA",
-   "year": 1975
-  },
-  {
-   "title": "Born to Be Alive",
-   "artist": "Patrick Hernandez",
+   "title": "Best of My Love",
+   "artist": "The Emotions",
    "year": 1978
   },
   {
-   "title": "Billie Jean",
-   "artist": "Michael Jackson",
-   "year": 1982
+   "title": "Heaven Knows",
+   "artist": "Donna Summer",
+   "year": 1978
   },
   {
    "title": "Chained to the Rhythm",
@@ -859,9 +884,19 @@
    "year": 2017
   },
   {
-   "title": "I Want Your Love",
-   "artist": "Chic",
-   "year": 1978
+   "title": "Lady Marmalade",
+   "artist": "Labelle",
+   "year": 1974
+  },
+  {
+   "title": "Billie Jean",
+   "artist": "Michael Jackson",
+   "year": 1982
+  },
+  {
+   "title": "This Time I Know It's for Real",
+   "artist": "Donna Summer",
+   "year": 1989
   },
   {
    "title": "Spotlight",
@@ -869,13 +904,8 @@
    "year": 2020
   },
   {
-   "title": "You and I",
-   "artist": "Delegation",
-   "year": 1979
-  },
-  {
-   "title": "Love Hangover",
-   "artist": "Diana Ross",
+   "title": "Could It Be Magic",
+   "artist": "Donna Summer",
    "year": 1976
   },
   {
@@ -884,9 +914,9 @@
    "year": 1973
   },
   {
-   "title": "No More Tears (Enough Is Enough)",
-   "artist": "Donna Summer",
-   "year": 1983
+   "title": "I Want Your Love",
+   "artist": "Chic",
+   "year": 1978
   },
   {
    "title": "Love Is in the Air",
@@ -894,24 +924,9 @@
    "year": 1977
   },
   {
-   "title": "Best of My Love",
-   "artist": "The Emotions",
-   "year": 1978
-  },
-  {
-   "title": "Little L",
-   "artist": "Jamiroquai",
-   "year": 2001
-  },
-  {
-   "title": "I'm In Love",
-   "artist": "Evelyn \"Champagne\" King",
-   "year": 1981
-  },
-  {
-   "title": "You're a Woman",
-   "artist": "Bad Boys Blue",
-   "year": 1985
+   "title": "Hallucinate",
+   "artist": "Dua Lipa",
+   "year": 2020
   },
   {
    "title": "Dracula",
@@ -919,33 +934,23 @@
    "year": 2025
   },
   {
-   "title": "Turn the Beat Around",
-   "artist": "Vicki Sue Robinson",
-   "year": 1976
-  },
-  {
-   "title": "Haven't You Heard",
-   "artist": "Patrice Rushen",
-   "year": 1979
-  },
-  {
-   "title": "Chase",
-   "artist": "Giorgio Moroder",
-   "year": 1978
-  },
-  {
-   "title": "Hallucinate",
-   "artist": "Dua Lipa",
+   "title": "Tucked",
+   "artist": "Katy Perry",
    "year": 2020
   },
   {
-   "title": "This Time I Know It's for Real",
-   "artist": "Donna Summer",
-   "year": 1989
+   "title": "Little L",
+   "artist": "Jamiroquai",
+   "year": 2001
   },
   {
-   "title": "She's A Bad Mama Jama (She's Built, She's Stacked)",
-   "artist": "Carl Carlton",
+   "title": "Go West",
+   "artist": "Village People",
+   "year": 1979
+  },
+  {
+   "title": "I'm In Love",
+   "artist": "Evelyn \"Champagne\" King",
    "year": 1981
   },
   {
@@ -959,29 +964,9 @@
    "year": 1978
   },
   {
-   "title": "Sunset People",
-   "artist": "Donna Summer",
-   "year": 1979
-  },
-  {
-   "title": "Could It Be Magic",
-   "artist": "Donna Summer",
-   "year": 1976
-  },
-  {
-   "title": "Does Your Mother Know",
-   "artist": "ABBA",
-   "year": 1979
-  },
-  {
-   "title": "My Forbidden Lover",
-   "artist": "Chic",
-   "year": 1979
-  },
-  {
-   "title": "Lady Marmalade",
-   "artist": "Labelle",
-   "year": 1974
+   "title": "You're a Woman",
+   "artist": "Bad Boys Blue",
+   "year": 1985
   },
   {
    "title": "Love at First Sight",
@@ -989,9 +974,24 @@
    "year": 1988
   },
   {
-   "title": "MacArthur Park",
-   "artist": "Donna Summer",
+   "title": "Knock on Wood",
+   "artist": "Amii Stewart",
    "year": 1978
+  },
+  {
+   "title": "Does Your Mother Know",
+   "artist": "ABBA",
+   "year": 1979
+  },
+  {
+   "title": "Chase",
+   "artist": "Giorgio Moroder",
+   "year": 1978
+  },
+  {
+   "title": "Turn the Beat Around",
+   "artist": "Vicki Sue Robinson",
+   "year": 1976
   },
   {
    "title": "Forget Me Nots",
@@ -999,8 +999,8 @@
    "year": 1982
   },
   {
-   "title": "Wishing on a Star",
-   "artist": "Rose Royce",
+   "title": "Everybody Dance",
+   "artist": "Chic",
    "year": 1977
   }
  ]

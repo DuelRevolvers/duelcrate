@@ -1,7 +1,7 @@
 {
  "name": "Punk",
  "tag": "punk",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Basket Case",
@@ -19,9 +19,9 @@
    "year": 1979
   },
   {
-   "title": "Hybrid Moments",
-   "artist": "Misfits",
-   "year": 1985
+   "title": "I'm Not Okay (I Promise)",
+   "artist": "My Chemical Romance",
+   "year": 2004
   },
   {
    "title": "Shut Me Up",
@@ -29,24 +29,19 @@
    "year": 2005
   },
   {
-   "title": "I'm Not Okay (I Promise)",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "American Idiot",
-   "artist": "Green Day",
-   "year": 2004
-  },
-  {
-   "title": "Pet Sematary",
-   "artist": "Ramones",
-   "year": 1989
+   "title": "Hybrid Moments",
+   "artist": "Misfits",
+   "year": 1985
   },
   {
    "title": "I Wanna Be Sedated",
    "artist": "Ramones",
    "year": 1978
+  },
+  {
+   "title": "American Idiot",
+   "artist": "Green Day",
+   "year": 2004
   },
   {
    "title": "All the Small Things",
@@ -59,6 +54,11 @@
    "year": 1994
   },
   {
+   "title": "Welcome to Paradise",
+   "artist": "Green Day",
+   "year": 1991
+  },
+  {
    "title": "I Fought the Law",
    "artist": "The Clash",
    "year": 1979
@@ -69,59 +69,9 @@
    "year": 1980
   },
   {
-   "title": "Welcome to Paradise",
-   "artist": "Green Day",
-   "year": 1991
-  },
-  {
    "title": "Fat Lip",
    "artist": "Sum 41",
    "year": 2001
-  },
-  {
-   "title": "Miss Murder",
-   "artist": "AFI",
-   "year": 2006
-  },
-  {
-   "title": "Last Caress",
-   "artist": "Misfits",
-   "year": 1980
-  },
-  {
-   "title": "Where Eagles Dare",
-   "artist": "Misfits",
-   "year": 1979
-  },
-  {
-   "title": "Anarchy in the U.K.",
-   "artist": "Sex Pistols",
-   "year": 1976
-  },
-  {
-   "title": "Good Good Things",
-   "artist": "Descendents",
-   "year": 1985
-  },
-  {
-   "title": "Hope",
-   "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "Waiting Room",
-   "artist": "Fugazi",
-   "year": 1988
-  },
-  {
-   "title": "Holiday in Cambodia",
-   "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "Thank You for the Venom",
-   "artist": "My Chemical Romance",
-   "year": 2004
   },
   {
    "title": "Lexicon Devil",
@@ -129,12 +79,27 @@
    "year": 1978
   },
   {
+   "title": "Good Good Things",
+   "artist": "Descendents",
+   "year": 1985
+  },
+  {
+   "title": "Anarchy in the U.K.",
+   "artist": "Sex Pistols",
+   "year": 1976
+  },
+  {
+   "title": "Hope",
+   "artist": "Descendents",
+   "year": 1982
+  },
+  {
    "title": "Still Waiting",
    "artist": "Sum 41",
    "year": 2002
   },
   {
-   "title": "Cemetery Drive",
+   "title": "Thank You for the Venom",
    "artist": "My Chemical Romance",
    "year": 2004
   },
@@ -144,14 +109,49 @@
    "year": 2005
   },
   {
+   "title": "Holiday in Cambodia",
+   "artist": "Dead Kennedys",
+   "year": 1980
+  },
+  {
+   "title": "Miss Murder",
+   "artist": "AFI",
+   "year": 2006
+  },
+  {
+   "title": "Longview",
+   "artist": "Green Day",
+   "year": 1993
+  },
+  {
+   "title": "Cemetery Drive",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "Waiting Room",
+   "artist": "Fugazi",
+   "year": 1988
+  },
+  {
+   "title": "Last Caress",
+   "artist": "Misfits",
+   "year": 1980
+  },
+  {
    "title": "Suburban Home",
    "artist": "Descendents",
    "year": 1982
   },
   {
-   "title": "God Save the Queen",
-   "artist": "Sex Pistols",
-   "year": 1977
+   "title": "Where Eagles Dare",
+   "artist": "Misfits",
+   "year": 1979
+  },
+  {
+   "title": "Pet Sematary",
+   "artist": "Ramones",
+   "year": 1989
   },
   {
    "title": "You Know What They Do to Guys Like Us in Prison",
@@ -159,9 +159,14 @@
    "year": 2004
   },
   {
-   "title": "London Calling",
-   "artist": "The Clash",
-   "year": 1979
+   "title": "This Is the Best Day Ever",
+   "artist": "My Chemical Romance",
+   "year": 2002
+  },
+  {
+   "title": "God Save the Queen",
+   "artist": "Sex Pistols",
+   "year": 1977
   },
   {
    "title": "Rise Above",
@@ -169,19 +174,29 @@
    "year": 1981
   },
   {
-   "title": "Come Out and Play",
-   "artist": "The Offspring",
-   "year": 1994
-  },
-  {
    "title": "What's My Age Again?",
    "artist": "blink-182",
    "year": 1998
   },
   {
+   "title": "London Calling",
+   "artist": "The Clash",
+   "year": 1979
+  },
+  {
+   "title": "Come Out and Play",
+   "artist": "The Offspring",
+   "year": 1994
+  },
+  {
    "title": "You're Gonna Go Far, Kid",
    "artist": "The Offspring",
    "year": 2008
+  },
+  {
+   "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
+   "artist": "My Chemical Romance",
+   "year": 2010
   },
   {
    "title": "The Kids Aren't Alright",
@@ -199,24 +214,14 @@
    "year": 2003
   },
   {
-   "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
-   "artist": "My Chemical Romance",
-   "year": 2010
-  },
-  {
    "title": "Dancing With Myself",
    "artist": "Generation X",
    "year": 1995
   },
   {
-   "title": "Neat Neat Neat",
-   "artist": "The Damned",
-   "year": 1977
-  },
-  {
-   "title": "Rebel Girl",
-   "artist": "Bikini Kill",
-   "year": 1992
+   "title": "Too Drunk to Fuck",
+   "artist": "Dead Kennedys",
+   "year": 1981
   },
   {
    "title": "Why Don't You Get a Job",
@@ -229,14 +234,24 @@
    "year": 1994
   },
   {
+   "title": "Dirty Little Secret",
+   "artist": "The All-American Rejects",
+   "year": 2005
+  },
+  {
    "title": "Pretty Fly (For a White Guy)",
    "artist": "The Offspring",
    "year": 1998
   },
   {
-   "title": "Dirty Little Secret",
-   "artist": "The All-American Rejects",
-   "year": 2005
+   "title": "Rebel Girl",
+   "artist": "Bikini Kill",
+   "year": 1992
+  },
+  {
+   "title": "The Jetset Life Is Gonna Kill You",
+   "artist": "My Chemical Romance",
+   "year": 2004
   },
   {
    "title": "Want You Bad",
@@ -244,19 +259,24 @@
    "year": 2000
   },
   {
-   "title": "Too Drunk to Fuck",
+   "title": "Neat Neat Neat",
+   "artist": "The Damned",
+   "year": 1977
+  },
+  {
+   "title": "Kill the Poor",
    "artist": "Dead Kennedys",
+   "year": 1980
+  },
+  {
+   "title": "Minor Threat",
+   "artist": "Minor Threat",
    "year": 1981
   },
   {
-   "title": "This Is the Best Day Ever",
-   "artist": "My Chemical Romance",
-   "year": 2002
-  },
-  {
-   "title": "The Jetset Life Is Gonna Kill You",
-   "artist": "My Chemical Romance",
-   "year": 2004
+   "title": "Lust For Life",
+   "artist": "Iggy Pop",
+   "year": 1977
   },
   {
    "title": "I'm Not a Loser",
@@ -269,44 +289,14 @@
    "year": 1995
   },
   {
-   "title": "Kill the Poor",
-   "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "Lust For Life",
-   "artist": "Iggy Pop",
-   "year": 1977
-  },
-  {
-   "title": "Die, Die My Darling",
-   "artist": "Misfits",
-   "year": 1983
-  },
-  {
-   "title": "Bikeage",
-   "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "Minor Threat",
-   "artist": "Minor Threat",
-   "year": 1981
-  },
-  {
-   "title": "Institutionalized",
-   "artist": "Suicidal Tendencies",
-   "year": 1983
+   "title": "To the End",
+   "artist": "My Chemical Romance",
+   "year": 2004
   },
   {
    "title": "Teenage Kicks",
    "artist": "The Undertones",
    "year": 1978
-  },
-  {
-   "title": "bad idea!",
-   "artist": "girl in red",
-   "year": 2019
   },
   {
    "title": "Give 'Em Hell, Kid",
@@ -319,14 +309,9 @@
    "year": 2004
   },
   {
-   "title": "Skulls",
-   "artist": "Misfits",
-   "year": 1982
-  },
-  {
-   "title": "To the End",
-   "artist": "My Chemical Romance",
-   "year": 2004
+   "title": "Institutionalized",
+   "artist": "Suicidal Tendencies",
+   "year": 1983
   },
   {
    "title": "American Jesus",
@@ -334,19 +319,9 @@
    "year": 1993
   },
   {
-   "title": "Bullet",
-   "artist": "Misfits",
-   "year": 1978
-  },
-  {
-   "title": "Punk Rock Girl",
-   "artist": "The Dead Milkmen",
-   "year": 1988
-  },
-  {
-   "title": "Holiday",
-   "artist": "Green Day",
-   "year": 2000
+   "title": "7 Minutes in Heaven (Atavan Halen)",
+   "artist": "Fall Out Boy",
+   "year": 2005
   },
   {
    "title": "Soup Is Good Food",
@@ -354,13 +329,48 @@
    "year": 1985
   },
   {
+   "title": "Bikeage",
+   "artist": "Descendents",
+   "year": 1982
+  },
+  {
+   "title": "Punk Rock Girl",
+   "artist": "The Dead Milkmen",
+   "year": 1988
+  },
+  {
+   "title": "bad idea!",
+   "artist": "girl in red",
+   "year": 2019
+  },
+  {
+   "title": "Blitzkrieg Bop",
+   "artist": "Ramones",
+   "year": 1976
+  },
+  {
+   "title": "I Fought the Law",
+   "artist": "Dead Kennedys",
+   "year": 1986
+  },
+  {
+   "title": "Holiday",
+   "artist": "Green Day",
+   "year": 2000
+  },
+  {
    "title": "Burnout",
    "artist": "Green Day",
    "year": 1993
   },
   {
-   "title": "Code Blue",
-   "artist": "T.S.O.L.",
+   "title": "First Date",
+   "artist": "blink-182",
+   "year": 1999
+  },
+  {
+   "title": "Nazi Punks Fuck Off",
+   "artist": "Dead Kennedys",
    "year": 1981
   },
   {
@@ -369,24 +379,39 @@
    "year": 1999
   },
   {
-   "title": "I Am a Poseur",
-   "artist": "X-Ray Spex",
-   "year": 1978
+   "title": "Savior",
+   "artist": "Rise Against",
+   "year": 2008
   },
   {
-   "title": "Blitzkrieg Bop",
-   "artist": "Ramones",
-   "year": 1976
-  },
-  {
-   "title": "Nazi Punks Fuck Off",
-   "artist": "Dead Kennedys",
+   "title": "Should I Stay or Should I Go",
+   "artist": "The Clash",
    "year": 1981
   },
   {
-   "title": "Attitude",
+   "title": "'Merican",
+   "artist": "Descendents",
+   "year": 2004
+  },
+  {
+   "title": "Die, Die My Darling",
    "artist": "Misfits",
-   "year": 1978
+   "year": 1983
+  },
+  {
+   "title": "In Too Deep",
+   "artist": "Sum 41",
+   "year": 2001
+  },
+  {
+   "title": "Cyco Vision",
+   "artist": "Suicidal Tendencies",
+   "year": 1998
+  },
+  {
+   "title": "All I Want",
+   "artist": "The Offspring",
+   "year": 1996
   },
   {
    "title": "Pretty Vacant",
@@ -399,93 +424,8 @@
    "year": 1979
   },
   {
-   "title": "7 Minutes in Heaven (Atavan Halen)",
-   "artist": "Fall Out Boy",
-   "year": 2005
-  },
-  {
-   "title": "Cyco Vision",
-   "artist": "Suicidal Tendencies",
-   "year": 1998
-  },
-  {
-   "title": "First Date",
-   "artist": "blink-182",
-   "year": 1999
-  },
-  {
-   "title": "Teenagers From Mars",
-   "artist": "Misfits",
-   "year": 1979
-  },
-  {
-   "title": "Goo Goo Muck",
-   "artist": "The Cramps",
-   "year": 1980
-  },
-  {
-   "title": "Astro Zombies",
-   "artist": "Misfits",
-   "year": 1982
-  },
-  {
-   "title": "Should I Stay or Should I Go",
-   "artist": "The Clash",
-   "year": 1981
-  },
-  {
-   "title": "Savior",
-   "artist": "Rise Against",
-   "year": 2008
-  },
-  {
-   "title": "I Wanna Be Your Dog",
-   "artist": "The Stooges",
-   "year": 1969
-  },
-  {
    "title": "Good Riddance (Time of Your Life)",
    "artist": "Green Day",
-   "year": 1997
-  },
-  {
-   "title": "Hitchin' a Ride",
-   "artist": "Green Day",
-   "year": 1997
-  },
-  {
-   "title": "Halloween",
-   "artist": "Dead Kennedys",
-   "year": 1982
-  },
-  {
-   "title": "Amoeba",
-   "artist": "Adolescents",
-   "year": 1980
-  },
-  {
-   "title": "Nervous Breakdown",
-   "artist": "Black Flag",
-   "year": 1978
-  },
-  {
-   "title": "In Too Deep",
-   "artist": "Sum 41",
-   "year": 2001
-  },
-  {
-   "title": "Ruby Soho",
-   "artist": "Rancid",
-   "year": 1995
-  },
-  {
-   "title": "Helena",
-   "artist": "Misfits",
-   "year": 1999
-  },
-  {
-   "title": "Dig Up Her Bones",
-   "artist": "Misfits",
    "year": 1997
   },
   {
@@ -494,14 +434,29 @@
    "year": 2002
   },
   {
-   "title": "All I Want",
-   "artist": "The Offspring",
-   "year": 1996
+   "title": "Hitchin' a Ride",
+   "artist": "Green Day",
+   "year": 1997
   },
   {
-   "title": "'Merican",
-   "artist": "Descendents",
-   "year": 2004
+   "title": "Ruby Soho",
+   "artist": "Rancid",
+   "year": 1995
+  },
+  {
+   "title": "I Wanna Be Your Dog",
+   "artist": "The Stooges",
+   "year": 1969
+  },
+  {
+   "title": "I Am a Poseur",
+   "artist": "X-Ray Spex",
+   "year": 1978
+  },
+  {
+   "title": "Amoeba",
+   "artist": "Adolescents",
+   "year": 1980
   },
   {
    "title": "It's Not a Fashion Statement, It's a Deathwish",
@@ -509,39 +464,29 @@
    "year": 2004
   },
   {
+   "title": "Sailin' On",
+   "artist": "Bad Brains",
+   "year": 1982
+  },
+  {
+   "title": "Bullet",
+   "artist": "Misfits",
+   "year": 1978
+  },
+  {
+   "title": "Skulls",
+   "artist": "Misfits",
+   "year": 1982
+  },
+  {
    "title": "Holidays in the Sun",
    "artist": "Sex Pistols",
    "year": 1977
   },
   {
-   "title": "London Dungeon",
-   "artist": "Misfits",
-   "year": 1981
-  },
-  {
-   "title": "Fall Children",
-   "artist": "AFI",
-   "year": 1999
-  },
-  {
-   "title": "Girl's Not Grey",
-   "artist": "AFI",
-   "year": 2003
-  },
-  {
-   "title": "Hollywood Babylon",
-   "artist": "Misfits",
+   "title": "Nervous Breakdown",
+   "artist": "Black Flag",
    "year": 1978
-  },
-  {
-   "title": "Sonic Reducer",
-   "artist": "Dead Boys",
-   "year": 1977
-  },
-  {
-   "title": "Sailin' On",
-   "artist": "Bad Brains",
-   "year": 1982
   },
   {
    "title": "Linoleum",
@@ -549,19 +494,19 @@
    "year": 1994
   },
   {
-   "title": "Alternative Ulster",
-   "artist": "Stiff Little Fingers",
+   "title": "I'm Shipping Up to Boston",
+   "artist": "Dropkick Murphys",
+   "year": 2004
+  },
+  {
+   "title": "Helena",
+   "artist": "Misfits",
+   "year": 1999
+  },
+  {
+   "title": "Attitude",
+   "artist": "Misfits",
    "year": 1978
-  },
-  {
-   "title": "I'm Not a Punk",
-   "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "Fashionably Late",
-   "artist": "Falling in Reverse",
-   "year": 2013
   },
   {
    "title": "Having a Blast",
@@ -569,24 +514,14 @@
    "year": 1993
   },
   {
-   "title": "My Way Home Is Through You",
-   "artist": "My Chemical Romance",
-   "year": 2006
+   "title": "Code Blue",
+   "artist": "T.S.O.L.",
+   "year": 1981
   },
   {
-   "title": "Face Down",
-   "artist": "The Red Jumpsuit Apparatus",
-   "year": 2004
-  },
-  {
-   "title": "Let's Lynch the Landlord",
-   "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "The Boy Who Destroyed the World",
-   "artist": "AFI",
-   "year": 1999
+   "title": "Alternative Ulster",
+   "artist": "Stiff Little Fingers",
+   "year": 1978
   },
   {
    "title": "Jesus of Suburbia",
@@ -594,34 +529,9 @@
    "year": 2004
   },
   {
-   "title": "21st Century (Digital Boy)",
-   "artist": "Bad Religion",
-   "year": 1990
-  },
-  {
-   "title": "Lights Out",
-   "artist": "Mindless Self Indulgence",
-   "year": 2008
-  },
-  {
-   "title": "I Don't Wanna Hear It",
-   "artist": "Minor Threat",
-   "year": 1981
-  },
-  {
-   "title": "I'm Shipping Up to Boston",
-   "artist": "Dropkick Murphys",
-   "year": 2004
-  },
-  {
-   "title": "New Rose",
-   "artist": "The Damned",
-   "year": 1976
-  },
-  {
-   "title": "Six Pack",
-   "artist": "Black Flag",
-   "year": 1981
+   "title": "Fashionably Late",
+   "artist": "Falling in Reverse",
+   "year": 2013
   },
   {
    "title": "Rock the Casbah",
@@ -629,14 +539,24 @@
    "year": 1982
   },
   {
-   "title": "21 Guns",
-   "artist": "Green Day",
-   "year": 2009
+   "title": "Let's Lynch the Landlord",
+   "artist": "Dead Kennedys",
+   "year": 1980
   },
   {
-   "title": "Terminal Preppie",
-   "artist": "Dead Kennedys",
+   "title": "I'm Not a Punk",
+   "artist": "Descendents",
    "year": 1982
+  },
+  {
+   "title": "Girl's Not Grey",
+   "artist": "AFI",
+   "year": 2003
+  },
+  {
+   "title": "Face Down",
+   "artist": "The Red Jumpsuit Apparatus",
+   "year": 2004
   },
   {
    "title": "Suspect Device",
@@ -644,8 +564,33 @@
    "year": 1978
   },
   {
+   "title": "I Don't Wanna Hear It",
+   "artist": "Minor Threat",
+   "year": 1981
+  },
+  {
+   "title": "21 Guns",
+   "artist": "Green Day",
+   "year": 2009
+  },
+  {
+   "title": "I Want to Conquer the World",
+   "artist": "Bad Religion",
+   "year": 1989
+  },
+  {
+   "title": "Fall Back Down",
+   "artist": "Rancid",
+   "year": 2003
+  },
+  {
    "title": "Banned in D.C.",
    "artist": "Bad Brains",
+   "year": 1982
+  },
+  {
+   "title": "Terminal Preppie",
+   "artist": "Dead Kennedys",
    "year": 1982
   },
   {
@@ -654,69 +599,29 @@
    "year": 1980
   },
   {
-   "title": "The Days of the Phoenix",
-   "artist": "AFI",
-   "year": 2000
-  },
-  {
-   "title": "Dammit",
-   "artist": "blink-182",
-   "year": 1997
-  },
-  {
-   "title": "Bodies",
-   "artist": "Sex Pistols",
+   "title": "Sonic Reducer",
+   "artist": "Dead Boys",
    "year": 1977
   },
   {
-   "title": "The Passenger",
-   "artist": "Iggy Pop",
-   "year": 1977
-  },
-  {
-   "title": "Helena",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "Scotty Doesn't Know",
-   "artist": "Lustra",
-   "year": 2004
-  },
-  {
-   "title": "Halloween",
-   "artist": "AFI",
-   "year": 1999
-  },
-  {
-   "title": "Moon Over Marin",
-   "artist": "Dead Kennedys",
-   "year": 1982
-  },
-  {
-   "title": "Bitches",
-   "artist": "Mindless Self Indulgence",
-   "year": 1997
-  },
-  {
-   "title": "Myage",
-   "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "We Are 138",
+   "title": "Dig Up Her Bones",
    "artist": "Misfits",
-   "year": 1978
+   "year": 1997
   },
   {
-   "title": "Salad Days",
-   "artist": "Minor Threat",
-   "year": 1985
+   "title": "Six Pack",
+   "artist": "Black Flag",
+   "year": 1981
   },
   {
-   "title": "I Want to Conquer the World",
-   "artist": "Bad Religion",
-   "year": 1989
+   "title": "Lights Out",
+   "artist": "Mindless Self Indulgence",
+   "year": 2008
+  },
+  {
+   "title": "Teenagers From Mars",
+   "artist": "Misfits",
+   "year": 1979
   },
   {
    "title": "Minority",
@@ -724,29 +629,44 @@
    "year": 2000
   },
   {
-   "title": "Politicians in My Eyes",
-   "artist": "Death",
-   "year": 1976
+   "title": "Scotty Doesn't Know",
+   "artist": "Lustra",
+   "year": 2004
   },
   {
-   "title": "The Rock Show",
+   "title": "Dammit",
    "artist": "blink-182",
-   "year": 1999
+   "year": 1997
   },
   {
-   "title": "My War",
-   "artist": "Black Flag",
-   "year": 1984
+   "title": "Astro Zombies",
+   "artist": "Misfits",
+   "year": 1982
   },
   {
-   "title": "Chemical Warfare",
+   "title": "Helena",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "The Passenger",
+   "artist": "Iggy Pop",
+   "year": 1977
+  },
+  {
+   "title": "Bodies",
+   "artist": "Sex Pistols",
+   "year": 1977
+  },
+  {
+   "title": "Bitches",
+   "artist": "Mindless Self Indulgence",
+   "year": 1997
+  },
+  {
+   "title": "Moon Over Marin",
    "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "I'm So Tired",
-   "artist": "Fugazi",
-   "year": 1999
+   "year": 1982
   },
   {
    "title": "Re-Education (Through Labor)",
@@ -754,9 +674,9 @@
    "year": 2008
   },
   {
-   "title": "What Do They Know?",
-   "artist": "Mindless Self Indulgence",
-   "year": 2005
+   "title": "New Rose",
+   "artist": "The Damned",
+   "year": 1976
   },
   {
    "title": "Original Prankster",
@@ -764,69 +684,14 @@
    "year": 2005
   },
   {
-   "title": "Fall Back Down",
-   "artist": "Rancid",
-   "year": 2003
+   "title": "Myage",
+   "artist": "Descendents",
+   "year": 1982
   },
   {
-   "title": "Devilock",
-   "artist": "Misfits",
-   "year": 1983
-  },
-  {
-   "title": "Shut Up!",
-   "artist": "Simple Plan",
-   "year": 2004
-  },
-  {
-   "title": "Angelfuck",
-   "artist": "Misfits",
-   "year": 1985
-  },
-  {
-   "title": "Totalimmortal",
-   "artist": "AFI",
-   "year": 1999
-  },
-  {
-   "title": "The Guns of Brixton",
-   "artist": "The Clash",
-   "year": 1979
-  },
-  {
-   "title": "Feeling This",
-   "artist": "blink-182",
-   "year": 2003
-  },
-  {
-   "title": "Drug Me",
-   "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "Silver and Cold",
-   "artist": "AFI",
-   "year": 2003
-  },
-  {
-   "title": "She",
-   "artist": "Misfits",
-   "year": 1977
-  },
-  {
-   "title": "Radio",
-   "artist": "Alkaline Trio",
-   "year": 2000
-  },
-  {
-   "title": "Whatsername",
-   "artist": "Green Day",
-   "year": 2004
-  },
-  {
-   "title": "TV Party",
-   "artist": "Black Flag",
-   "year": 1981
+   "title": "Politicians in My Eyes",
+   "artist": "Death",
+   "year": 1976
   },
   {
    "title": "Give It All",
@@ -834,14 +699,34 @@
    "year": 2004
   },
   {
-   "title": "Never Wanted to Dance",
-   "artist": "Mindless Self Indulgence",
-   "year": 2008
+   "title": "My War",
+   "artist": "Black Flag",
+   "year": 1984
   },
   {
-   "title": "Identity",
-   "artist": "X-Ray Spex",
-   "year": 1978
+   "title": "The Rock Show",
+   "artist": "blink-182",
+   "year": 1999
+  },
+  {
+   "title": "Salad Days",
+   "artist": "Minor Threat",
+   "year": 1985
+  },
+  {
+   "title": "Whatsername",
+   "artist": "Green Day",
+   "year": 2004
+  },
+  {
+   "title": "Corona",
+   "artist": "Minutemen",
+   "year": 1983
+  },
+  {
+   "title": "21st Century (Digital Boy)",
+   "artist": "Bad Religion",
+   "year": 1990
   },
   {
    "title": "Bonzo Goes to Bitburg",
@@ -854,19 +739,84 @@
    "year": 2004
   },
   {
+   "title": "What Do They Know?",
+   "artist": "Mindless Self Indulgence",
+   "year": 2005
+  },
+  {
+   "title": "My Way Home Is Through You",
+   "artist": "My Chemical Romance",
+   "year": 2006
+  },
+  {
+   "title": "Headfirst for Halos",
+   "artist": "My Chemical Romance",
+   "year": 2002
+  },
+  {
+   "title": "London Dungeon",
+   "artist": "Misfits",
+   "year": 1981
+  },
+  {
+   "title": "I'm So Tired",
+   "artist": "Fugazi",
+   "year": 1999
+  },
+  {
+   "title": "Over My Head (Better Off Dead)",
+   "artist": "Sum 41",
+   "year": 2002
+  },
+  {
+   "title": "Never Wanted to Dance",
+   "artist": "Mindless Self Indulgence",
+   "year": 2008
+  },
+  {
+   "title": "\"The Take Over, the Breaks Over\"",
+   "artist": "Fall Out Boy",
+   "year": 2007
+  },
+  {
+   "title": "The Boy Who Destroyed the World",
+   "artist": "AFI",
+   "year": 1999
+  },
+  {
+   "title": "Feeling This",
+   "artist": "blink-182",
+   "year": 2003
+  },
+  {
+   "title": "2000 Light Years Away",
+   "artist": "Green Day",
+   "year": 1991
+  },
+  {
+   "title": "Chemical Warfare",
+   "artist": "Dead Kennedys",
+   "year": 1980
+  },
+  {
    "title": "The Anthem",
    "artist": "Good Charlotte",
    "year": 2002
   },
   {
-   "title": "When Ya Get Drafted",
-   "artist": "Dead Kennedys",
-   "year": 1980
+   "title": "Beat Your Heart Out",
+   "artist": "The Distillers",
+   "year": 2003
   },
   {
-   "title": "Cherry Bomb",
-   "artist": "The Runaways",
-   "year": 1976
+   "title": "Chump",
+   "artist": "Green Day",
+   "year": 1994
+  },
+  {
+   "title": "Hollywood Babylon",
+   "artist": "Misfits",
+   "year": 1978
   },
   {
    "title": "Girls & Boys",
@@ -879,58 +829,28 @@
    "year": 1990
   },
   {
-   "title": "Chump",
-   "artist": "Green Day",
-   "year": 1994
+   "title": "Halloween",
+   "artist": "Dead Kennedys",
+   "year": 1982
+  },
+  {
+   "title": "99 Red Balloons",
+   "artist": "Goldfinger",
+   "year": 2000
+  },
+  {
+   "title": "Radio",
+   "artist": "Alkaline Trio",
+   "year": 2000
+  },
+  {
+   "title": "TV Party",
+   "artist": "Black Flag",
+   "year": 1981
   },
   {
    "title": "Parents",
    "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "Seeing Red",
-   "artist": "Minor Threat",
-   "year": 1981
-  },
-  {
-   "title": "Forest Fire",
-   "artist": "Dead Kennedys",
-   "year": 1982
-  },
-  {
-   "title": "Maxwell Murder",
-   "artist": "Rancid",
-   "year": 1995
-  },
-  {
-   "title": "Some Kinda Hate",
-   "artist": "Misfits",
-   "year": 1985
-  },
-  {
-   "title": "2000 Light Years Away",
-   "artist": "Green Day",
-   "year": 1991
-  },
-  {
-   "title": "Forward to Death",
-   "artist": "Dead Kennedys",
-   "year": 1980
-  },
-  {
-   "title": "In the End",
-   "artist": "Green Day",
-   "year": 1994
-  },
-  {
-   "title": "Kabuki Girl",
-   "artist": "Descendents",
-   "year": 1982
-  },
-  {
-   "title": "Buzzbomb",
-   "artist": "Dead Kennedys",
    "year": 1982
   },
   {
@@ -939,24 +859,39 @@
    "year": 2008
   },
   {
-   "title": "Government Flu",
-   "artist": "Dead Kennedys",
-   "year": 1982
+   "title": "Seeing Red",
+   "artist": "Minor Threat",
+   "year": 1981
   },
   {
-   "title": "Coming Clean",
+   "title": "In the End",
    "artist": "Green Day",
    "year": 1994
   },
   {
-   "title": "No Feelings",
-   "artist": "Sex Pistols",
-   "year": 1977
+   "title": "The Days of the Phoenix",
+   "artist": "AFI",
+   "year": 2000
   },
   {
-   "title": "Nice Guys Finish Last",
-   "artist": "Green Day",
-   "year": 1997
+   "title": "Buzzbomb",
+   "artist": "Dead Kennedys",
+   "year": 1982
+  },
+  {
+   "title": "Drug Me",
+   "artist": "Dead Kennedys",
+   "year": 1980
+  },
+  {
+   "title": "Maxwell Murder",
+   "artist": "Rancid",
+   "year": 1995
+  },
+  {
+   "title": "We Are 138",
+   "artist": "Misfits",
+   "year": 1978
   },
   {
    "title": "Warning",
@@ -964,19 +899,34 @@
    "year": 2000
   },
   {
-   "title": "Over My Head (Better Off Dead)",
-   "artist": "Sum 41",
-   "year": 2002
+   "title": "Goo Goo Muck",
+   "artist": "The Cramps",
+   "year": 1980
   },
   {
-   "title": "Give Me the Cure",
-   "artist": "Fugazi",
-   "year": 1988
+   "title": "The Guns of Brixton",
+   "artist": "The Clash",
+   "year": 1979
   },
   {
-   "title": "Burning",
-   "artist": "Fugazi",
-   "year": 1988
+   "title": "Nice Guys Finish Last",
+   "artist": "Green Day",
+   "year": 1997
+  },
+  {
+   "title": "Love Song",
+   "artist": "The Damned",
+   "year": 1979
+  },
+  {
+   "title": "When Ya Get Drafted",
+   "artist": "Dead Kennedys",
+   "year": 1980
+  },
+  {
+   "title": "Cherry Bomb",
+   "artist": "The Runaways",
+   "year": 1976
   },
   {
    "title": "Problems",
@@ -984,14 +934,44 @@
    "year": 1977
   },
   {
-   "title": "\"The Take Over, the Breaks Over\"",
-   "artist": "Fall Out Boy",
-   "year": 2007
+   "title": "Shut Up!",
+   "artist": "Simple Plan",
+   "year": 2004
   },
   {
-   "title": "Drain the Blood",
-   "artist": "The Distillers",
-   "year": 2003
+   "title": "No Feelings",
+   "artist": "Sex Pistols",
+   "year": 1977
+  },
+  {
+   "title": "Coming Clean",
+   "artist": "Green Day",
+   "year": 1994
+  },
+  {
+   "title": "Identity",
+   "artist": "X-Ray Spex",
+   "year": 1978
+  },
+  {
+   "title": "The Future Is Now",
+   "artist": "The Offspring",
+   "year": 2012
+  },
+  {
+   "title": "Give Me the Cure",
+   "artist": "Fugazi",
+   "year": 1988
+  },
+  {
+   "title": "Interlude",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "No Control",
+   "artist": "Bad Religion",
+   "year": 1989
   },
   {
    "title": "Why Bother?",
@@ -999,9 +979,29 @@
    "year": 1996
   },
   {
-   "title": "Fuck Authority",
-   "artist": "Pennywise",
-   "year": 2001
+   "title": "Silver and Cold",
+   "artist": "AFI",
+   "year": 2003
+  },
+  {
+   "title": "Emenius Sleepus",
+   "artist": "Green Day",
+   "year": 1994
+  },
+  {
+   "title": "Drain the Blood",
+   "artist": "The Distillers",
+   "year": 2003
+  },
+  {
+   "title": "The Grouch",
+   "artist": "Green Day",
+   "year": 1997
+  },
+  {
+   "title": "Jaded",
+   "artist": "Green Day",
+   "year": 1995
   }
  ]
 }

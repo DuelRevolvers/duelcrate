@@ -1,7 +1,7 @@
 {
  "name": "2010s",
  "tag": "2010s",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "i love you",
@@ -29,14 +29,14 @@
    "year": 2019
   },
   {
-   "title": "That's What I Like",
-   "artist": "Bruno Mars",
-   "year": 2016
-  },
-  {
    "title": "HIGHEST IN THE ROOM",
    "artist": "Travis Scott",
    "year": 2019
+  },
+  {
+   "title": "That's What I Like",
+   "artist": "Bruno Mars",
+   "year": 2016
   },
   {
    "title": "Blue Hair",
@@ -59,6 +59,11 @@
    "year": 2013
   },
   {
+   "title": "Abbey",
+   "artist": "Mitski",
+   "year": 2012
+  },
+  {
    "title": "Memories",
    "artist": "Maroon 5",
    "year": 2019
@@ -67,21 +72,6 @@
    "title": "Blinding Lights",
    "artist": "The Weeknd",
    "year": 2019
-  },
-  {
-   "title": "Ex's & Oh's",
-   "artist": "Elle King",
-   "year": 2014
-  },
-  {
-   "title": "Abbey",
-   "artist": "Mitski",
-   "year": 2012
-  },
-  {
-   "title": "thank u, next",
-   "artist": "Ariana Grande",
-   "year": 2018
   },
   {
    "title": "Bruises",
@@ -94,6 +84,16 @@
    "year": 2019
   },
   {
+   "title": "Ex's & Oh's",
+   "artist": "Elle King",
+   "year": 2014
+  },
+  {
+   "title": "thank u, next",
+   "artist": "Ariana Grande",
+   "year": 2018
+  },
+  {
    "title": "Eric",
    "artist": "Mitski",
    "year": 2012
@@ -104,23 +104,28 @@
    "year": 2018
   },
   {
-   "title": "God Damn",
-   "artist": "Avenged Sevenfold",
-   "year": 2016
-  },
-  {
-   "title": "hot girl bummer",
-   "artist": "blackbear",
-   "year": 2019
-  },
-  {
    "title": "Last Words of a Shooting Star",
    "artist": "Mitski",
    "year": 2014
   },
   {
+   "title": "Wake Up in the Sky",
+   "artist": "Gucci Mane",
+   "year": 2018
+  },
+  {
+   "title": "White Iverson",
+   "artist": "Post Malone",
+   "year": 2015
+  },
+  {
    "title": "Fear Inoculum",
    "artist": "Tool",
+   "year": 2019
+  },
+  {
+   "title": "hot girl bummer",
+   "artist": "blackbear",
    "year": 2019
   },
   {
@@ -129,14 +134,9 @@
    "year": 2012
   },
   {
-   "title": "Wake Up in the Sky",
-   "artist": "Gucci Mane",
-   "year": 2018
-  },
-  {
-   "title": "Sweet but Psycho",
-   "artist": "Ava Max",
-   "year": 2018
+   "title": "God Damn",
+   "artist": "Avenged Sevenfold",
+   "year": 2016
   },
   {
    "title": "Are We Ready? (Wreck)",
@@ -144,9 +144,9 @@
    "year": 2016
   },
   {
-   "title": "Hotline Bling",
-   "artist": "Drake",
-   "year": 2015
+   "title": "Armed and Dangerous",
+   "artist": "Juice WRLD",
+   "year": 2018
   },
   {
    "title": "Circles",
@@ -154,9 +154,19 @@
    "year": 2019
   },
   {
+   "title": "Sweet but Psycho",
+   "artist": "Ava Max",
+   "year": 2018
+  },
+  {
    "title": "Starboy",
    "artist": "The Weeknd",
    "year": 2023
+  },
+  {
+   "title": "Hotline Bling",
+   "artist": "Drake",
+   "year": 2015
   },
   {
    "title": "7 rings",
@@ -179,19 +189,14 @@
    "year": 2018
   },
   {
-   "title": "151 Rum",
-   "artist": "JID",
-   "year": 2018
-  },
-  {
    "title": "Flaws",
    "artist": "Bastille",
    "year": 2011
   },
   {
-   "title": "Never Be the Same",
-   "artist": "Camila Cabello",
-   "year": 2017
+   "title": "151 Rum",
+   "artist": "JID",
+   "year": 2018
   },
   {
    "title": "Rude",
@@ -204,14 +209,24 @@
    "year": 2015
   },
   {
+   "title": "Never Be the Same",
+   "artist": "Camila Cabello",
+   "year": 2017
+  },
+  {
+   "title": "I Feel Like I'm Drowning",
+   "artist": "Two Feet",
+   "year": 2017
+  },
+  {
    "title": "Sit Still, Look Pretty",
    "artist": "Daya",
    "year": 2015
   },
   {
-   "title": "The Motto",
-   "artist": "Drake",
-   "year": 2011
+   "title": "Humpty",
+   "artist": "Mitski",
+   "year": 2013
   },
   {
    "title": "Bad Liar",
@@ -219,24 +234,14 @@
    "year": 2018
   },
   {
-   "title": "This Means War",
-   "artist": "Avenged Sevenfold",
-   "year": 2013
+   "title": "The Motto",
+   "artist": "Drake",
+   "year": 2011
   },
   {
-   "title": "Panini",
-   "artist": "Lil Nas X",
+   "title": "Dance Monkey",
+   "artist": "Tones and I",
    "year": 2019
-  },
-  {
-   "title": "My Silver Lining",
-   "artist": "First Aid Kit",
-   "year": 2014
-  },
-  {
-   "title": "Traveller",
-   "artist": "Chris Stapleton",
-   "year": 2015
   },
   {
    "title": "A Burning Hill",
@@ -244,19 +249,24 @@
    "year": 2016
   },
   {
-   "title": "Jobless Monday",
-   "artist": "Mitski",
-   "year": 2014
-  },
-  {
    "title": "My House",
    "artist": "Flo Rida",
    "year": 2015
   },
   {
-   "title": "Movement",
-   "artist": "Hozier",
-   "year": 2018
+   "title": "My Silver Lining",
+   "artist": "First Aid Kit",
+   "year": 2014
+  },
+  {
+   "title": "This Means War",
+   "artist": "Avenged Sevenfold",
+   "year": 2013
+  },
+  {
+   "title": "Traveller",
+   "artist": "Chris Stapleton",
+   "year": 2015
   },
   {
    "title": "Better Now",
@@ -264,24 +274,24 @@
    "year": 2018
   },
   {
-   "title": "Thumbs",
-   "artist": "Sabrina Carpenter",
-   "year": 2016
+   "title": "Panini",
+   "artist": "Lil Nas X",
+   "year": 2019
+  },
+  {
+   "title": "Jobless Monday",
+   "artist": "Mitski",
+   "year": 2014
+  },
+  {
+   "title": "Movement",
+   "artist": "Hozier",
+   "year": 2018
   },
   {
    "title": "Tunnel Vision",
    "artist": "Kodak Black",
    "year": 2017
-  },
-  {
-   "title": "2002",
-   "artist": "Anne-Marie",
-   "year": 2018
-  },
-  {
-   "title": "ROXANNE",
-   "artist": "Arizona Zervas",
-   "year": 2019
   },
   {
    "title": "Consequences",
@@ -294,6 +304,36 @@
    "year": 2015
   },
   {
+   "title": "2002",
+   "artist": "Anne-Marie",
+   "year": 2018
+  },
+  {
+   "title": "Thumbs",
+   "artist": "Sabrina Carpenter",
+   "year": 2016
+  },
+  {
+   "title": "bad guy",
+   "artist": "Billie Eilish",
+   "year": 2019
+  },
+  {
+   "title": "Freedom",
+   "artist": "Pharrell Williams",
+   "year": 2015
+  },
+  {
+   "title": "Listerine",
+   "artist": "Dayglow",
+   "year": 2019
+  },
+  {
+   "title": "Bag of Bones",
+   "artist": "Mitski",
+   "year": 2012
+  },
+  {
    "title": "Black and Yellow",
    "artist": "Wiz Khalifa",
    "year": 2010
@@ -304,14 +344,9 @@
    "year": 2019
   },
   {
-   "title": "Bag of Bones",
-   "artist": "Mitski",
-   "year": 2012
-  },
-  {
-   "title": "Dead and Gone",
-   "artist": "The Black Keys",
-   "year": 2011
+   "title": "broken",
+   "artist": "lovelytheband",
+   "year": 2017
   },
   {
    "title": "Black Beatles",
@@ -319,34 +354,19 @@
    "year": 2017
   },
   {
-   "title": "New Rules",
-   "artist": "Dua Lipa",
-   "year": 2017
-  },
-  {
-   "title": "broken",
-   "artist": "lovelytheband",
-   "year": 2017
-  },
-  {
-   "title": "Hey Look Ma, I Made It",
-   "artist": "Panic! at the Disco",
-   "year": 2018
-  },
-  {
-   "title": "Pearl Diver",
-   "artist": "Mitski",
-   "year": 2012
-  },
-  {
-   "title": "Critical Darling",
-   "artist": "Slipknot",
+   "title": "ROXANNE",
+   "artist": "Arizona Zervas",
    "year": 2019
   },
   {
-   "title": "Freedom",
-   "artist": "Pharrell Williams",
-   "year": 2015
+   "title": "Dead and Gone",
+   "artist": "The Black Keys",
+   "year": 2011
+  },
+  {
+   "title": "New Rules",
+   "artist": "Dua Lipa",
+   "year": 2017
   },
   {
    "title": "Señorita",
@@ -359,8 +379,23 @@
    "year": 2012
   },
   {
-   "title": "Mind Is a Prison",
-   "artist": "Alec Benjamin",
+   "title": "Hey Look Ma, I Made It",
+   "artist": "Panic! at the Disco",
+   "year": 2018
+  },
+  {
+   "title": "Unsteady",
+   "artist": "X Ambassadors",
+   "year": 2014
+  },
+  {
+   "title": "Pearl Diver",
+   "artist": "Mitski",
+   "year": 2012
+  },
+  {
+   "title": "Critical Darling",
+   "artist": "Slipknot",
    "year": 2019
   },
   {
@@ -369,14 +404,9 @@
    "year": 2012
   },
   {
-   "title": "Stir Fry",
-   "artist": "Migos",
+   "title": "Beautiful Trauma",
+   "artist": "P!nk",
    "year": 2017
-  },
-  {
-   "title": "Bounce Back",
-   "artist": "Big Sean",
-   "year": 2016
   },
   {
    "title": "Run the World!!!",
@@ -384,19 +414,9 @@
    "year": 2018
   },
   {
-   "title": "Mama's Broken Heart",
-   "artist": "Miranda Lambert",
-   "year": 2011
-  },
-  {
-   "title": "Stitches",
-   "artist": "Shawn Mendes",
-   "year": 2015
-  },
-  {
-   "title": "Little Dark Age",
-   "artist": "MGMT",
-   "year": 2017
+   "title": "Mind Is a Prison",
+   "artist": "Alec Benjamin",
+   "year": 2019
   },
   {
    "title": "Living Proof",
@@ -404,19 +424,19 @@
    "year": 2019
   },
   {
-   "title": "I Want You",
-   "artist": "Mitski",
-   "year": 2013
+   "title": "Tequila",
+   "artist": "Dan + Shay",
+   "year": 2018
   },
   {
-   "title": "Beautiful Trauma",
-   "artist": "P!nk",
+   "title": "Stir Fry",
+   "artist": "Migos",
    "year": 2017
   },
   {
-   "title": "Problem",
-   "artist": "Ariana Grande",
-   "year": 2014
+   "title": "Little Dark Age",
+   "artist": "MGMT",
+   "year": 2017
   },
   {
    "title": "Mountain at My Gates",
@@ -424,39 +444,49 @@
    "year": 2015
   },
   {
-   "title": "wish you were gay",
-   "artist": "Billie Eilish",
-   "year": 2019
-  },
-  {
-   "title": "Work",
-   "artist": "Rihanna",
+   "title": "Bounce Back",
+   "artist": "Big Sean",
    "year": 2016
   },
   {
-   "title": "Jackie and Wilson",
-   "artist": "Hozier",
+   "title": "Mama's Broken Heart",
+   "artist": "Miranda Lambert",
+   "year": 2011
+  },
+  {
+   "title": "Ride It",
+   "artist": "Regard",
+   "year": 2019
+  },
+  {
+   "title": "Break My Heart Again",
+   "artist": "FINNEAS",
+   "year": 2018
+  },
+  {
+   "title": "Stitches",
+   "artist": "Shawn Mendes",
+   "year": 2015
+  },
+  {
+   "title": "I Want You",
+   "artist": "Mitski",
+   "year": 2013
+  },
+  {
+   "title": "Cry for Me",
+   "artist": "Camila Cabello",
+   "year": 2019
+  },
+  {
+   "title": "Watermelon Sugar",
+   "artist": "Harry Styles",
+   "year": 2019
+  },
+  {
+   "title": "Problem",
+   "artist": "Ariana Grande",
    "year": 2014
-  },
-  {
-   "title": "8",
-   "artist": "Billie Eilish",
-   "year": 2019
-  },
-  {
-   "title": "Oh No!",
-   "artist": "Marina",
-   "year": 2010
-  },
-  {
-   "title": "Cold",
-   "artist": "Korn",
-   "year": 2019
-  },
-  {
-   "title": "Congratulations",
-   "artist": "Post Malone",
-   "year": 2016
   },
   {
    "title": "Hot Rod",
@@ -464,8 +494,13 @@
    "year": 2018
   },
   {
-   "title": "Cry for Me",
-   "artist": "Camila Cabello",
+   "title": "Congratulations",
+   "artist": "Post Malone",
+   "year": 2016
+  },
+  {
+   "title": "8",
+   "artist": "Billie Eilish",
    "year": 2019
   },
   {
@@ -474,39 +509,19 @@
    "year": 2018
   },
   {
-   "title": "The Sky Is A Neighborhood",
-   "artist": "Foo Fighters",
-   "year": 2017
+   "title": "Oh No!",
+   "artist": "Marina",
+   "year": 2010
   },
   {
-   "title": "Tennessee Whiskey",
-   "artist": "Chris Stapleton",
-   "year": 2012
-  },
-  {
-   "title": "Ain't It Fun",
-   "artist": "Paramore",
-   "year": 2013
-  },
-  {
-   "title": "I Forgot That You Existed",
-   "artist": "Taylor Swift",
+   "title": "wish you were gay",
+   "artist": "Billie Eilish",
    "year": 2019
   },
   {
-   "title": "Human",
-   "artist": "Rag'n'Bone Man",
-   "year": 2016
-  },
-  {
-   "title": "CPR",
-   "artist": "cupcakKe",
-   "year": 2017
-  },
-  {
-   "title": "I'm Single",
-   "artist": "Lil' Wayne",
-   "year": 2008
+   "title": "Jackie and Wilson",
+   "artist": "Hozier",
+   "year": 2014
   },
   {
    "title": "Shape of You",
@@ -514,9 +529,49 @@
    "year": 2017
   },
   {
-   "title": "Timber",
-   "artist": "Pitbull",
+   "title": "The Sky Is A Neighborhood",
+   "artist": "Foo Fighters",
+   "year": 2017
+  },
+  {
+   "title": "Work",
+   "artist": "Rihanna",
+   "year": 2016
+  },
+  {
+   "title": "Ain't It Fun",
+   "artist": "Paramore",
    "year": 2013
+  },
+  {
+   "title": "Cold",
+   "artist": "Korn",
+   "year": 2019
+  },
+  {
+   "title": "Too Much to Ask",
+   "artist": "Niall Horan",
+   "year": 2017
+  },
+  {
+   "title": "Human",
+   "artist": "Rag'n'Bone Man",
+   "year": 2016
+  },
+  {
+   "title": "Tennessee Whiskey",
+   "artist": "Chris Stapleton",
+   "year": 2012
+  },
+  {
+   "title": "CPR",
+   "artist": "cupcakKe",
+   "year": 2017
+  },
+  {
+   "title": "I Forgot That You Existed",
+   "artist": "Taylor Swift",
+   "year": 2019
   },
   {
    "title": "(L)MIRL",
@@ -529,9 +584,14 @@
    "year": 2019
   },
   {
-   "title": "Leaf Off / The Cave",
-   "artist": "José González",
-   "year": 2015
+   "title": "We Own It (Fast & Furious)",
+   "artist": "2 Chainz",
+   "year": 2013
+  },
+  {
+   "title": "Slide Away",
+   "artist": "Miley Cyrus",
+   "year": 2018
   },
   {
    "title": "Despacito",
@@ -539,9 +599,14 @@
    "year": 2017
   },
   {
-   "title": "Graveyard",
-   "artist": "Halsey",
-   "year": 2019
+   "title": "Speechless",
+   "artist": "Dan + Shay",
+   "year": 2018
+  },
+  {
+   "title": "Timber",
+   "artist": "Pitbull",
+   "year": 2013
   },
   {
    "title": "I Don't Smoke",
@@ -549,13 +614,33 @@
    "year": 2014
   },
   {
-   "title": "Speechless",
-   "artist": "Dan + Shay",
-   "year": 2018
+   "title": "Time",
+   "artist": "Jungle",
+   "year": 2014
+  },
+  {
+   "title": "I'm Single",
+   "artist": "Lil' Wayne",
+   "year": 2008
   },
   {
    "title": "T-Shirt",
    "artist": "Migos",
+   "year": 2017
+  },
+  {
+   "title": "First Man",
+   "artist": "Camila Cabello",
+   "year": 2019
+  },
+  {
+   "title": "Leaf Off / The Cave",
+   "artist": "José González",
+   "year": 2015
+  },
+  {
+   "title": "Slow Hands",
+   "artist": "Niall Horan",
    "year": 2017
   },
   {
@@ -564,19 +649,14 @@
    "year": 2019
   },
   {
-   "title": "First Man",
-   "artist": "Camila Cabello",
+   "title": "Falling Like the Stars",
+   "artist": "James Arthur",
    "year": 2019
   },
   {
-   "title": "Slow Hands",
-   "artist": "Niall Horan",
-   "year": 2017
-  },
-  {
-   "title": "Too Much to Ask",
-   "artist": "Niall Horan",
-   "year": 2017
+   "title": "I Want the World to Stop",
+   "artist": "Belle and Sebastian",
+   "year": 2010
   },
   {
    "title": "Hate Me",
@@ -589,23 +669,8 @@
    "year": 2014
   },
   {
-   "title": "Rover (feat. DTG)",
-   "artist": "S1mba",
-   "year": 2020
-  },
-  {
    "title": "imagine",
    "artist": "Ariana Grande",
-   "year": 2018
-  },
-  {
-   "title": "Falling Like the Stars",
-   "artist": "James Arthur",
-   "year": 2019
-  },
-  {
-   "title": "Wow.",
-   "artist": "Post Malone",
    "year": 2018
   },
   {
@@ -614,34 +679,24 @@
    "year": 2015
   },
   {
-   "title": "Play That Song",
-   "artist": "Train",
-   "year": 2016
+   "title": "Rover (feat. DTG)",
+   "artist": "S1mba",
+   "year": 2020
+  },
+  {
+   "title": "Wow.",
+   "artist": "Post Malone",
+   "year": 2018
+  },
+  {
+   "title": "Graveyard",
+   "artist": "Halsey",
+   "year": 2019
   },
   {
    "title": "breathin",
    "artist": "Ariana Grande",
    "year": 2018
-  },
-  {
-   "title": "Gold on the Ceiling",
-   "artist": "The Black Keys",
-   "year": 2011
-  },
-  {
-   "title": "Black Magic",
-   "artist": "Little Mix",
-   "year": 2015
-  },
-  {
-   "title": "Time",
-   "artist": "Jungle",
-   "year": 2014
-  },
-  {
-   "title": "I Want the World to Stop",
-   "artist": "Belle and Sebastian",
-   "year": 2010
   },
   {
    "title": "This Town",
@@ -654,44 +709,24 @@
    "year": 2019
   },
   {
-   "title": "WALLS",
-   "artist": "Kings of Leon",
-   "year": 2016
+   "title": "Marvin Gaye (feat. Meghan Trainor)",
+   "artist": "Charlie Puth",
+   "year": 2015
   },
   {
-   "title": "Brand New City",
-   "artist": "Mitski",
-   "year": 2012
+   "title": "Gold on the Ceiling",
+   "artist": "The Black Keys",
+   "year": 2011
   },
   {
-   "title": "Desert Raven",
-   "artist": "Jonathan Wilson",
+   "title": "Black Magic",
+   "artist": "Little Mix",
+   "year": 2015
+  },
+  {
+   "title": "Atlas Hands",
+   "artist": "Benjamin Francis Leftwich",
    "year": 2010
-  },
-  {
-   "title": "Should've Said It",
-   "artist": "Camila Cabello",
-   "year": 2019
-  },
-  {
-   "title": "Take Care",
-   "artist": "Drake",
-   "year": 2012
-  },
-  {
-   "title": "Used to This",
-   "artist": "Camila Cabello",
-   "year": 2019
-  },
-  {
-   "title": "Harleys in Hawaii",
-   "artist": "Katy Perry",
-   "year": 2019
-  },
-  {
-   "title": "Coming Home",
-   "artist": "Diddy - Dirty Money",
-   "year": 2012
   },
   {
    "title": "Felices los 4",
@@ -699,9 +734,39 @@
    "year": 2017
   },
   {
-   "title": "Marvin Gaye (feat. Meghan Trainor)",
-   "artist": "Charlie Puth",
-   "year": 2015
+   "title": "Should've Said It",
+   "artist": "Camila Cabello",
+   "year": 2019
+  },
+  {
+   "title": "Hold My Girl",
+   "artist": "George Ezra",
+   "year": 2018
+  },
+  {
+   "title": "Used to This",
+   "artist": "Camila Cabello",
+   "year": 2019
+  },
+  {
+   "title": "Brand New City",
+   "artist": "Mitski",
+   "year": 2012
+  },
+  {
+   "title": "Play That Song",
+   "artist": "Train",
+   "year": 2016
+  },
+  {
+   "title": "Coming Home",
+   "artist": "Diddy - Dirty Money",
+   "year": 2012
+  },
+  {
+   "title": "WALLS",
+   "artist": "Kings of Leon",
+   "year": 2016
   },
   {
    "title": "Воланд",
@@ -709,58 +774,18 @@
    "year": 2010
   },
   {
-   "title": "Company",
-   "artist": "Justin Bieber",
-   "year": 2015
+   "title": "Desert Raven",
+   "artist": "Jonathan Wilson",
+   "year": 2010
   },
   {
-   "title": "Smoke Signals",
-   "artist": "Phoebe Bridgers",
-   "year": 2017
+   "title": "Take Care",
+   "artist": "Drake",
+   "year": 2012
   },
   {
-   "title": "You Need to Calm Down",
-   "artist": "Taylor Swift",
-   "year": 2019
-  },
-  {
-   "title": "Fire Fly",
-   "artist": "Childish Gambino",
-   "year": 2011
-  },
-  {
-   "title": "Pray For Me",
-   "artist": "The Weeknd",
-   "year": 2018
-  },
-  {
-   "title": "Reggaetón lento (Bailemos)",
-   "artist": "CNCO",
-   "year": 2016
-  },
-  {
-   "title": "Nevermind",
-   "artist": "Dennis Lloyd",
-   "year": 2016
-  },
-  {
-   "title": "Paper Rings",
-   "artist": "Taylor Swift",
-   "year": 2019
-  },
-  {
-   "title": "Hold Me While You Wait",
-   "artist": "Lewis Capaldi",
-   "year": 2019
-  },
-  {
-   "title": "When I Grow Up",
-   "artist": "NF",
-   "year": 2019
-  },
-  {
-   "title": "Shine A Little Light",
-   "artist": "The Black Keys",
+   "title": "Harleys in Hawaii",
+   "artist": "Katy Perry",
    "year": 2019
   },
   {
@@ -769,14 +794,19 @@
    "year": 2018
   },
   {
-   "title": "Nice for What",
-   "artist": "Drake",
-   "year": 2018
+   "title": "Smoke Signals",
+   "artist": "Phoebe Bridgers",
+   "year": 2017
   },
   {
-   "title": "Siapkah Kau 'Tuk Jatuh Cinta Lagi",
-   "artist": "Hivi!",
-   "year": 2015
+   "title": "Fire Fly",
+   "artist": "Childish Gambino",
+   "year": 2011
+  },
+  {
+   "title": "Shine A Little Light",
+   "artist": "The Black Keys",
+   "year": 2019
   },
   {
    "title": "Thunder",
@@ -784,14 +814,24 @@
    "year": 2017
   },
   {
-   "title": "Orphans",
-   "artist": "Coldplay",
+   "title": "Hold Me While You Wait",
+   "artist": "Lewis Capaldi",
    "year": 2019
   },
   {
-   "title": "Mama",
-   "artist": "Jonas Blue",
-   "year": 2017
+   "title": "Company",
+   "artist": "Justin Bieber",
+   "year": 2015
+  },
+  {
+   "title": "Nevermind",
+   "artist": "Dennis Lloyd",
+   "year": 2016
+  },
+  {
+   "title": "You Need to Calm Down",
+   "artist": "Taylor Swift",
+   "year": 2019
   },
   {
    "title": "Give You Up",
@@ -799,18 +839,18 @@
    "year": 2019
   },
   {
-   "title": "Treat You Better",
-   "artist": "Shawn Mendes",
+   "title": "Siapkah Kau 'Tuk Jatuh Cinta Lagi",
+   "artist": "Hivi!",
+   "year": 2015
+  },
+  {
+   "title": "Reggaetón lento (Bailemos)",
+   "artist": "CNCO",
    "year": 2016
   },
   {
-   "title": "Dead City Radio and the New Gods of Supertown",
-   "artist": "Rob Zombie",
-   "year": 2013
-  },
-  {
-   "title": "xanny",
-   "artist": "Billie Eilish",
+   "title": "Orphans",
+   "artist": "Coldplay",
    "year": 2019
   },
   {
@@ -819,29 +859,39 @@
    "year": 2019
   },
   {
-   "title": "a lot",
-   "artist": "21 Savage",
+   "title": "Nice for What",
+   "artist": "Drake",
    "year": 2018
   },
   {
-   "title": "Weak",
-   "artist": "AJR",
-   "year": 2016
+   "title": "Pray For Me",
+   "artist": "The Weeknd",
+   "year": 2018
   },
   {
-   "title": "Betray and Degrade",
-   "artist": "Seether",
+   "title": "Paper Rings",
+   "artist": "Taylor Swift",
+   "year": 2019
+  },
+  {
+   "title": "On the Loose",
+   "artist": "Niall Horan",
    "year": 2017
   },
   {
-   "title": "The Ghosts of Beverly Drive",
-   "artist": "Death Cab for Cutie",
-   "year": 2015
+   "title": "Small Talk",
+   "artist": "Katy Perry",
+   "year": 2019
   },
   {
-   "title": "Happy",
-   "artist": "Mitski",
-   "year": 2015
+   "title": "Mama",
+   "artist": "Jonas Blue",
+   "year": 2017
+  },
+  {
+   "title": "Don't Go Breaking My Heart",
+   "artist": "Backstreet Boys",
+   "year": 2018
   },
   {
    "title": "True Affection",
@@ -849,8 +899,63 @@
    "year": 2015
   },
   {
-   "title": "Small Talk",
-   "artist": "Katy Perry",
+   "title": "The Ghosts of Beverly Drive",
+   "artist": "Death Cab for Cutie",
+   "year": 2015
+  },
+  {
+   "title": "Betray and Degrade",
+   "artist": "Seether",
+   "year": 2017
+  },
+  {
+   "title": "Below My Feet",
+   "artist": "Mumford & Sons",
+   "year": 2012
+  },
+  {
+   "title": "When I Grow Up",
+   "artist": "NF",
+   "year": 2019
+  },
+  {
+   "title": "Die Young",
+   "artist": "Roddy Ricch",
+   "year": 2018
+  },
+  {
+   "title": "xanny",
+   "artist": "Billie Eilish",
+   "year": 2019
+  },
+  {
+   "title": "a lot",
+   "artist": "21 Savage",
+   "year": 2018
+  },
+  {
+   "title": "Treat You Better",
+   "artist": "Shawn Mendes",
+   "year": 2016
+  },
+  {
+   "title": "Happy",
+   "artist": "Mitski",
+   "year": 2015
+  },
+  {
+   "title": "Feel It Still",
+   "artist": "Portugal. The Man",
+   "year": 2017
+  },
+  {
+   "title": "Weak",
+   "artist": "AJR",
+   "year": 2016
+  },
+  {
+   "title": "This Love",
+   "artist": "Camila Cabello",
    "year": 2019
   },
   {
@@ -859,8 +964,18 @@
    "year": 2018
   },
   {
-   "title": "Detroit",
-   "artist": "Disasterpeace",
+   "title": "A Loving Feeling",
+   "artist": "Mitski",
+   "year": 2016
+  },
+  {
+   "title": "Champions Of Red Wine",
+   "artist": "The New Pornographers",
+   "year": 2014
+  },
+  {
+   "title": "You Want a Battle? (Here's a War)",
+   "artist": "Bullet for My Valentine",
    "year": 2015
   },
   {
@@ -869,39 +984,14 @@
    "year": 2017
   },
   {
-   "title": "You Want a Battle? (Here's a War)",
-   "artist": "Bullet for My Valentine",
-   "year": 2015
-  },
-  {
-   "title": "The Middle",
-   "artist": "Zedd",
-   "year": 2018
-  },
-  {
-   "title": "Thief",
-   "artist": "Imagine Dragons",
-   "year": 2015
-  },
-  {
-   "title": "Hot-n-Fun",
-   "artist": "N*E*R*D",
-   "year": 2010
-  },
-  {
-   "title": "Headlights",
-   "artist": "Eminem",
-   "year": 2013
-  },
-  {
-   "title": "Get Up",
-   "artist": "Shinedown",
-   "year": 2018
-  },
-  {
    "title": "Song #3",
    "artist": "Stone Sour",
    "year": 2017
+  },
+  {
+   "title": "Taking Chances",
+   "artist": "Sharon Van Etten",
+   "year": 2013
   },
   {
    "title": "Parachute",
@@ -912,96 +1002,6 @@
    "title": "Sucker",
    "artist": "Jonas Brothers",
    "year": 2019
-  },
-  {
-   "title": "Why Won't You Make Up Your Mind?",
-   "artist": "Tame Impala",
-   "year": 2010
-  },
-  {
-   "title": "Champions Of Red Wine",
-   "artist": "The New Pornographers",
-   "year": 2014
-  },
-  {
-   "title": "Taking Chances",
-   "artist": "Sharon Van Etten",
-   "year": 2013
-  },
-  {
-   "title": "We Don't Talk Anymore (feat. Selena Gomez)",
-   "artist": "Charlie Puth",
-   "year": 2015
-  },
-  {
-   "title": "Nobody Can Save Me",
-   "artist": "Linkin Park",
-   "year": 2017
-  },
-  {
-   "title": "Higher Love",
-   "artist": "Kygo",
-   "year": 2019
-  },
-  {
-   "title": "The Box",
-   "artist": "Roddy Ricch",
-   "year": 2019
-  },
-  {
-   "title": "Everyday Life",
-   "artist": "Coldplay",
-   "year": 2019
-  },
-  {
-   "title": "Old Wounds",
-   "artist": "PVRIS",
-   "year": 2019
-  },
-  {
-   "title": "Dark Ballet",
-   "artist": "Madonna",
-   "year": 2019
-  },
-  {
-   "title": "Locked Out of Heaven",
-   "artist": "Bruno Mars",
-   "year": 2012
-  },
-  {
-   "title": "All of the Lights",
-   "artist": "Kanye West",
-   "year": 2010
-  },
-  {
-   "title": "Bottom",
-   "artist": "MCCAFFERTY",
-   "year": 2014
-  },
-  {
-   "title": "These Walls",
-   "artist": "Tedeschi Trucks Band",
-   "year": 2011
-  },
-  {
-   "title": "Champion of the World",
-   "artist": "Coldplay",
-   "year": 2019
-  },
-  {
-   "title": "Homage",
-   "artist": "Mild High Club",
-   "year": 2016
-  },
-  {
-   "title": "Because Dreaming Costs Money, My Dear",
-   "artist": "Mitski",
-   "year": 2013
-  },
-  {
-   "title": "Class of 2013",
-   "artist": "Mitski",
-   "year": 2013
   }
  ]
 }

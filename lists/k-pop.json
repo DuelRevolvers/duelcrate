@@ -1,7 +1,7 @@
 {
  "name": "K-Pop",
  "tag": "k-pop",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Ditto",
@@ -19,11 +19,6 @@
    "year": 2019
   },
   {
-   "title": "ANTIFRAGILE",
-   "artist": "LE SSERAFIM",
-   "year": 2022
-  },
-  {
    "title": "GENIE",
    "artist": "소녀시대",
    "year": 2009
@@ -32,6 +27,11 @@
    "title": "Tell Me",
    "artist": "Wonder Girls",
    "year": 2007
+  },
+  {
+   "title": "ANTIFRAGILE",
+   "artist": "LE SSERAFIM",
+   "year": 2022
   },
   {
    "title": "The Boys",
@@ -69,16 +69,6 @@
    "year": 2017
   },
   {
-   "title": "FAKE LOVE",
-   "artist": "BTS",
-   "year": 2018
-  },
-  {
-   "title": "Supernova",
-   "artist": "aespa",
-   "year": 2024
-  },
-  {
    "title": "Bad Boy",
    "artist": "Red Velvet",
    "year": 2018
@@ -89,19 +79,9 @@
    "year": 2017
   },
   {
-   "title": "Lemonade",
-   "artist": "aespa",
-   "year": 2026
-  },
-  {
-   "title": "러시안 룰렛 Russian Roulette",
-   "artist": "Red Velvet",
-   "year": 2016
-  },
-  {
-   "title": "Next Level",
-   "artist": "aespa",
-   "year": 2021
+   "title": "FAKE LOVE",
+   "artist": "BTS",
+   "year": 2018
   },
   {
    "title": "LUCIFER",
@@ -109,9 +89,29 @@
    "year": 2010
   },
   {
+   "title": "Supernova",
+   "artist": "aespa",
+   "year": 2024
+  },
+  {
+   "title": "러시안 룰렛 Russian Roulette",
+   "artist": "Red Velvet",
+   "year": 2016
+  },
+  {
    "title": "Kingdom Come",
    "artist": "Red Velvet",
    "year": 2017
+  },
+  {
+   "title": "Lemonade",
+   "artist": "aespa",
+   "year": 2026
+  },
+  {
+   "title": "Next Level",
+   "artist": "aespa",
+   "year": 2021
   },
   {
    "title": "Oh!",
@@ -124,13 +124,23 @@
    "year": 2013
   },
   {
-   "title": "Electric Shock",
-   "artist": "f(x)",
-   "year": 2012
-  },
-  {
    "title": "LIKEY",
    "artist": "TWICE",
+   "year": 2017
+  },
+  {
+   "title": "Abracadabra",
+   "artist": "Brown Eyed Girls",
+   "year": 2009
+  },
+  {
+   "title": "BOOMBAYAH",
+   "artist": "BLACKPINK",
+   "year": 2017
+  },
+  {
+   "title": "PLAYING WITH FIRE",
+   "artist": "BLACKPINK",
    "year": 2017
   },
   {
@@ -139,33 +149,13 @@
    "year": 2010
   },
   {
-   "title": "BOOMBAYAH",
-   "artist": "BLACKPINK",
-   "year": 2017
-  },
-  {
    "title": "Replay",
    "artist": "SHINee",
    "year": 2018
   },
   {
-   "title": "Run Devil Run",
-   "artist": "소녀시대",
-   "year": 2010
-  },
-  {
-   "title": "PLAYING WITH FIRE",
-   "artist": "BLACKPINK",
-   "year": 2017
-  },
-  {
-   "title": "DDU-DU DDU-DU",
-   "artist": "BLACKPINK",
-   "year": 2018
-  },
-  {
-   "title": "강남스타일",
-   "artist": "Psy",
+   "title": "Electric Shock",
+   "artist": "f(x)",
    "year": 2012
   },
   {
@@ -174,8 +164,23 @@
    "year": 2014
   },
   {
-   "title": "Abracadabra",
-   "artist": "Brown Eyed Girls",
+   "title": "DDU-DU DDU-DU",
+   "artist": "BLACKPINK",
+   "year": 2018
+  },
+  {
+   "title": "Run Devil Run",
+   "artist": "소녀시대",
+   "year": 2010
+  },
+  {
+   "title": "강남스타일",
+   "artist": "Psy",
+   "year": 2012
+  },
+  {
+   "title": "Bo Peep Bo Peep",
+   "artist": "T-ARA",
    "year": 2009
   },
   {
@@ -184,29 +189,9 @@
    "year": 2010
   },
   {
-   "title": "Super Shy",
-   "artist": "NewJeans",
-   "year": 2023
-  },
-  {
-   "title": "Bo Peep Bo Peep",
-   "artist": "T-ARA",
-   "year": 2009
-  },
-  {
-   "title": "Gentleman",
-   "artist": "Psy",
-   "year": 2013
-  },
-  {
-   "title": "Hype Boy",
-   "artist": "NewJeans",
-   "year": 2022
-  },
-  {
-   "title": "LALISA",
-   "artist": "Lisa",
-   "year": 2021
+   "title": "FANTASTIC BABY",
+   "artist": "Bigbang",
+   "year": 2012
   },
   {
    "title": "SOLO",
@@ -214,14 +199,24 @@
    "year": 2018
   },
   {
-   "title": "FANTASTIC BABY",
-   "artist": "Bigbang",
-   "year": 2012
+   "title": "Hype Boy",
+   "artist": "NewJeans",
+   "year": 2022
   },
   {
    "title": "CHEER UP",
    "artist": "TWICE",
    "year": 2016
+  },
+  {
+   "title": "Super Shy",
+   "artist": "NewJeans",
+   "year": 2023
+  },
+  {
+   "title": "Roly-Poly",
+   "artist": "T-ARA",
+   "year": 2011
   },
   {
    "title": "After LIKE",
@@ -234,23 +229,28 @@
    "year": 2026
   },
   {
+   "title": "Gentleman",
+   "artist": "Psy",
+   "year": 2013
+  },
+  {
+   "title": "LALISA",
+   "artist": "Lisa",
+   "year": 2021
+  },
+  {
+   "title": "Hush",
+   "artist": "miss A",
+   "year": 2013
+  },
+  {
    "title": "CALL ME BABY",
    "artist": "Exo",
    "year": 2015
   },
   {
-   "title": "Roly-Poly",
-   "artist": "T-ARA",
-   "year": 2011
-  },
-  {
    "title": "첫 사랑니 (Rum Pum Pum Pum)",
    "artist": "f(x)",
-   "year": 2013
-  },
-  {
-   "title": "Hush",
-   "artist": "miss A",
    "year": 2013
   },
   {
@@ -259,19 +259,9 @@
    "year": 2018
   },
   {
-   "title": "RUN",
-   "artist": "BTS",
-   "year": 2015
-  },
-  {
    "title": "Trouble Maker",
    "artist": "Trouble Maker",
    "year": 2011
-  },
-  {
-   "title": "IDOL",
-   "artist": "BTS",
-   "year": 2018
   },
   {
    "title": "Hot Summer",
@@ -279,14 +269,9 @@
    "year": 2011
   },
   {
-   "title": "LOVE DIVE",
-   "artist": "IVE",
-   "year": 2022
-  },
-  {
-   "title": "Psycho",
-   "artist": "Red Velvet",
-   "year": 2019
+   "title": "RUN",
+   "artist": "BTS",
+   "year": 2015
   },
   {
    "title": "TT",
@@ -294,18 +279,8 @@
    "year": 2016
   },
   {
-   "title": "I Am the Best",
-   "artist": "2NE1",
-   "year": 2011
-  },
-  {
-   "title": "Ring Ding Dong",
-   "artist": "SHINee",
-   "year": 2009
-  },
-  {
-   "title": "Kill This Love",
-   "artist": "BLACKPINK",
+   "title": "Psycho",
+   "artist": "Red Velvet",
    "year": 2019
   },
   {
@@ -314,19 +289,34 @@
    "year": 2022
   },
   {
-   "title": "Red Light",
-   "artist": "f(x)",
-   "year": 2014
-  },
-  {
-   "title": "OMG",
-   "artist": "NewJeans",
-   "year": 2023
+   "title": "LOVE DIVE",
+   "artist": "IVE",
+   "year": 2022
   },
   {
    "title": "So Hot",
    "artist": "Wonder Girls",
    "year": 2008
+  },
+  {
+   "title": "I Am the Best",
+   "artist": "2NE1",
+   "year": 2011
+  },
+  {
+   "title": "IDOL",
+   "artist": "BTS",
+   "year": 2018
+  },
+  {
+   "title": "Kill This Love",
+   "artist": "BLACKPINK",
+   "year": 2019
+  },
+  {
+   "title": "Ring Ding Dong",
+   "artist": "SHINee",
+   "year": 2009
   },
   {
    "title": "Nobody",
@@ -339,19 +329,14 @@
    "year": 2021
   },
   {
-   "title": "Dumb Dumb",
-   "artist": "Red Velvet",
+   "title": "Cupid",
+   "artist": "Fifty Fifty",
+   "year": 2023
+  },
+  {
+   "title": "4 Walls",
+   "artist": "f(x)",
    "year": 2015
-  },
-  {
-   "title": "I CAN'T STOP ME",
-   "artist": "TWICE",
-   "year": 2020
-  },
-  {
-   "title": "Good-bye Baby",
-   "artist": "miss A",
-   "year": 2011
   },
   {
    "title": "Hoot",
@@ -359,19 +344,29 @@
    "year": 2010
   },
   {
-   "title": "Save ME",
-   "artist": "BTS",
-   "year": 2016
+   "title": "I CAN'T STOP ME",
+   "artist": "TWICE",
+   "year": 2020
   },
   {
-   "title": "NEON",
-   "artist": "A2O LITE",
-   "year": 2026
-  },
-  {
-   "title": "4 Walls",
+   "title": "Red Light",
    "artist": "f(x)",
-   "year": 2015
+   "year": 2014
+  },
+  {
+   "title": "OMG",
+   "artist": "NewJeans",
+   "year": 2023
+  },
+  {
+   "title": "Good-bye Baby",
+   "artist": "miss A",
+   "year": 2011
+  },
+  {
+   "title": "Blue Flame",
+   "artist": "LE SSERAFIM",
+   "year": 2022
   },
   {
    "title": "중독 (Overdose)",
@@ -384,9 +379,29 @@
    "year": 2022
   },
   {
+   "title": "WHISTLE",
+   "artist": "BLACKPINK",
+   "year": 2017
+  },
+  {
+   "title": "Dumb Dumb",
+   "artist": "Red Velvet",
+   "year": 2015
+  },
+  {
    "title": "Rookie",
    "artist": "Red Velvet",
    "year": 2017
+  },
+  {
+   "title": "샹하이 로맨스 (上海之戀)",
+   "artist": "Orange Caramel",
+   "year": 2011
+  },
+  {
+   "title": "Save ME",
+   "artist": "BTS",
+   "year": 2016
   },
   {
    "title": "CROWN",
@@ -399,34 +414,14 @@
    "year": 2012
   },
   {
-   "title": "WHISTLE",
-   "artist": "BLACKPINK",
-   "year": 2017
-  },
-  {
-   "title": "LA DI DA",
-   "artist": "Everglow",
-   "year": 2020
-  },
-  {
-   "title": "샹하이 로맨스 (上海之戀)",
-   "artist": "Orange Caramel",
-   "year": 2011
-  },
-  {
-   "title": "NOT CUTE ANYMORE",
-   "artist": "ILLIT",
-   "year": 2025
-  },
-  {
    "title": "Miniskirt",
    "artist": "AOA",
    "year": 2014
   },
   {
-   "title": "NU ABO",
-   "artist": "f(x)",
-   "year": 2016
+   "title": "NEON",
+   "artist": "A2O LITE",
+   "year": 2026
   },
   {
    "title": "Something",
@@ -434,14 +429,14 @@
    "year": 2014
   },
   {
-   "title": "No More Dream",
-   "artist": "BTS",
-   "year": 2013
+   "title": "LA DI DA",
+   "artist": "Everglow",
+   "year": 2020
   },
   {
-   "title": "Like OOH-AHH",
-   "artist": "TWICE",
-   "year": 2015
+   "title": "NU ABO",
+   "artist": "f(x)",
+   "year": 2016
   },
   {
    "title": "Don't Know What to Do",
@@ -449,9 +444,14 @@
    "year": 2019
   },
   {
-   "title": "행복 (Happiness)",
-   "artist": "Red Velvet",
-   "year": 2014
+   "title": "Like OOH-AHH",
+   "artist": "TWICE",
+   "year": 2015
+  },
+  {
+   "title": "NOT CUTE ANYMORE",
+   "artist": "ILLIT",
+   "year": 2025
   },
   {
    "title": "Rich Man",
@@ -459,54 +459,9 @@
    "year": 2025
   },
   {
-   "title": "CRAZY",
-   "artist": "LE SSERAFIM",
-   "year": 2024
-  },
-  {
-   "title": "Savage",
-   "artist": "aespa",
-   "year": 2021
-  },
-  {
-   "title": "Breathe",
-   "artist": "miss A",
-   "year": 2010
-  },
-  {
    "title": "미행 (그림자; Shadow)",
    "artist": "f(x)",
    "year": 2013
-  },
-  {
-   "title": "Lil’ Touch",
-   "artist": "Girls' Generation-Oh!GG",
-   "year": 2018
-  },
-  {
-   "title": "난리나",
-   "artist": "Block B",
-   "year": 2012
-  },
-  {
-   "title": "MONEY",
-   "artist": "Lisa",
-   "year": 2013
-  },
-  {
-   "title": "Chu~♡",
-   "artist": "f(x)",
-   "year": 2009
-  },
-  {
-   "title": "Dope",
-   "artist": "BTS",
-   "year": 2025
-  },
-  {
-   "title": "Mr. Simple",
-   "artist": "SUPER JUNIOR",
-   "year": 2011
   },
   {
    "title": "View",
@@ -514,9 +469,44 @@
    "year": 2015
   },
   {
-   "title": "Dreams Come True",
-   "artist": "aespa",
-   "year": 2021
+   "title": "No More Dream",
+   "artist": "BTS",
+   "year": 2013
+  },
+  {
+   "title": "난리나",
+   "artist": "Block B",
+   "year": 2012
+  },
+  {
+   "title": "Lil’ Touch",
+   "artist": "Girls' Generation-Oh!GG",
+   "year": 2018
+  },
+  {
+   "title": "Breathe",
+   "artist": "miss A",
+   "year": 2010
+  },
+  {
+   "title": "CRAZY",
+   "artist": "LE SSERAFIM",
+   "year": 2024
+  },
+  {
+   "title": "행복 (Happiness)",
+   "artist": "Red Velvet",
+   "year": 2014
+  },
+  {
+   "title": "Mr. Simple",
+   "artist": "SUPER JUNIOR",
+   "year": 2011
+  },
+  {
+   "title": "Chu~♡",
+   "artist": "f(x)",
+   "year": 2009
   },
   {
    "title": "STEP",
@@ -524,9 +514,44 @@
    "year": 2011
   },
   {
+   "title": "BBoom BBoom",
+   "artist": "MOMOLAND",
+   "year": 2018
+  },
+  {
+   "title": "Dreams Come True",
+   "artist": "aespa",
+   "year": 2021
+  },
+  {
    "title": "Hurt",
    "artist": "NewJeans",
    "year": 2022
+  },
+  {
+   "title": "Savage",
+   "artist": "aespa",
+   "year": 2021
+  },
+  {
+   "title": "Dope",
+   "artist": "BTS",
+   "year": 2025
+  },
+  {
+   "title": "MONEY",
+   "artist": "Lisa",
+   "year": 2013
+  },
+  {
+   "title": "All Night",
+   "artist": "f(x)",
+   "year": 2014
+  },
+  {
+   "title": "기대해",
+   "artist": "Girl's Day",
+   "year": 2013
   },
   {
    "title": "I NEED U",
@@ -534,8 +559,33 @@
    "year": 2015
   },
   {
-   "title": "BBoom BBoom",
-   "artist": "MOMOLAND",
+   "title": "Ma Boy",
+   "artist": "SISTAR19",
+   "year": 2011
+  },
+  {
+   "title": "닐리리맘보",
+   "artist": "Block B",
+   "year": 2012
+  },
+  {
+   "title": "Pretty Girl",
+   "artist": "Kara",
+   "year": 2008
+  },
+  {
+   "title": "Kissing You",
+   "artist": "소녀시대",
+   "year": 2013
+  },
+  {
+   "title": "134340",
+   "artist": "BTS",
+   "year": 2018
+  },
+  {
+   "title": "REALLY",
+   "artist": "BLACKPINK",
    "year": 2018
   },
   {
@@ -544,38 +594,13 @@
    "year": 2014
   },
   {
-   "title": "REALLY",
-   "artist": "BLACKPINK",
-   "year": 2018
-  },
-  {
-   "title": "134340",
-   "artist": "BTS",
-   "year": 2018
-  },
-  {
-   "title": "기대해",
-   "artist": "Girl's Day",
-   "year": 2013
-  },
-  {
    "title": "SIGNAL",
    "artist": "TWICE",
    "year": 2017
   },
   {
-   "title": "All Night",
-   "artist": "f(x)",
-   "year": 2014
-  },
-  {
-   "title": "Pretty Girl",
-   "artist": "Kara",
-   "year": 2008
-  },
-  {
-   "title": "Ma Boy",
-   "artist": "SISTAR19",
+   "title": "Fiction",
+   "artist": "Beast",
    "year": 2011
   },
   {
@@ -584,29 +609,9 @@
    "year": 2018
   },
   {
-   "title": "Fiction",
-   "artist": "Beast",
-   "year": 2011
-  },
-  {
    "title": "Whiplash",
    "artist": "aespa",
    "year": 2024
-  },
-  {
-   "title": "TTYL",
-   "artist": "Loossemble",
-   "year": 2024
-  },
-  {
-   "title": "Kissing You",
-   "artist": "소녀시대",
-   "year": 2013
-  },
-  {
-   "title": "Fire",
-   "artist": "2NE1",
-   "year": 2009
   },
   {
    "title": "Sour Grapes",
@@ -614,19 +619,19 @@
    "year": 2022
   },
   {
-   "title": "Good Day",
-   "artist": "IU",
-   "year": 2011
+   "title": "Very Good",
+   "artist": "Block B",
+   "year": 2013
   },
   {
-   "title": "What You Want",
-   "artist": "CORTIS",
-   "year": 2025
+   "title": "Ko Ko Bop",
+   "artist": "Exo",
+   "year": 2017
   },
   {
-   "title": "New Jeans",
-   "artist": "NewJeans",
-   "year": 2023
+   "title": "립스틱 (LIPSTICK)",
+   "artist": "Orange Caramel",
+   "year": 2012
   },
   {
    "title": "Best of Me",
@@ -634,14 +639,34 @@
    "year": 2017
   },
   {
-   "title": "FEARLESS",
-   "artist": "LE SSERAFIM",
-   "year": 2022
+   "title": "Fire",
+   "artist": "2NE1",
+   "year": 2009
   },
   {
-   "title": "Ko Ko Bop",
-   "artist": "Exo",
-   "year": 2017
+   "title": "Good Day",
+   "artist": "IU",
+   "year": 2011
+  },
+  {
+   "title": "TTYL",
+   "artist": "Loossemble",
+   "year": 2024
+  },
+  {
+   "title": "What You Want",
+   "artist": "CORTIS",
+   "year": 2025
+  },
+  {
+   "title": "WANNABE",
+   "artist": "ITZY",
+   "year": 2020
+  },
+  {
+   "title": "Magic Shop",
+   "artist": "BTS",
+   "year": 2018
   },
   {
    "title": "Pied Piper",
@@ -654,24 +679,14 @@
    "year": 2022
   },
   {
-   "title": "Shut Down",
-   "artist": "BLACKPINK",
+   "title": "FEARLESS",
+   "artist": "LE SSERAFIM",
    "year": 2022
   },
   {
-   "title": "Magic Shop",
-   "artist": "BTS",
-   "year": 2018
-  },
-  {
-   "title": "립스틱 (LIPSTICK)",
-   "artist": "Orange Caramel",
-   "year": 2012
-  },
-  {
-   "title": "POP!",
-   "artist": "NAYEON",
-   "year": 2022
+   "title": "New Jeans",
+   "artist": "NewJeans",
+   "year": 2023
   },
   {
    "title": "Anpanman",
@@ -679,29 +694,29 @@
    "year": 2018
   },
   {
-   "title": "Jamais Vu",
-   "artist": "BTS",
-   "year": 2019
-  },
-  {
    "title": "Only cry in the rain",
    "artist": "CHUU",
    "year": 2025
   },
   {
-   "title": "WANNABE",
-   "artist": "ITZY",
-   "year": 2020
-  },
-  {
-   "title": "Lovesick Girls",
+   "title": "Shut Down",
    "artist": "BLACKPINK",
-   "year": 2020
+   "year": 2022
   },
   {
-   "title": "Very Good",
-   "artist": "Block B",
-   "year": 2013
+   "title": "Pop",
+   "artist": "ILLIT",
+   "year": 2026
+  },
+  {
+   "title": "Jamais Vu",
+   "artist": "BTS",
+   "year": 2019
+  },
+  {
+   "title": "POP!",
+   "artist": "NAYEON",
+   "year": 2022
   },
   {
    "title": "Hands Up",
@@ -709,54 +724,14 @@
    "year": 2011
   },
   {
-   "title": "Cookie",
-   "artist": "NewJeans",
-   "year": 2022
-  },
-  {
    "title": "Takedown",
    "artist": "HUNTR/X",
    "year": 2025
   },
   {
-   "title": "Zimzalabim",
-   "artist": "Red Velvet",
-   "year": 2019
-  },
-  {
-   "title": "Tomorrow",
-   "artist": "BTS",
-   "year": 2014
-  },
-  {
-   "title": "ME+U",
-   "artist": "f(x)",
-   "year": 2010
-  },
-  {
-   "title": "Hot Issue",
-   "artist": "4minute",
-   "year": 2009
-  },
-  {
-   "title": "Perfect Night",
-   "artist": "LE SSERAFIM",
-   "year": 2023
-  },
-  {
-   "title": "Ice Cream Cake",
-   "artist": "Red Velvet",
-   "year": 2015
-  },
-  {
-   "title": "Like a Cat",
-   "artist": "AOA",
-   "year": 2015
-  },
-  {
-   "title": "KNOCK KNOCK",
-   "artist": "TWICE",
-   "year": 2017
+   "title": "Lovesick Girls",
+   "artist": "BLACKPINK",
+   "year": 2020
   },
   {
    "title": "COME BACK HOME",
@@ -764,23 +739,28 @@
    "year": 2014
   },
   {
+   "title": "MIROH",
+   "artist": "Stray Kids",
+   "year": 2019
+  },
+  {
    "title": "Cherry Bomb",
    "artist": "NCT 127",
    "year": 2017
   },
   {
-   "title": "Honey",
-   "artist": "Kara",
-   "year": 2010
+   "title": "Hot Issue",
+   "artist": "4minute",
+   "year": 2009
   },
   {
-   "title": "Hard To Love",
-   "artist": "BLACKPINK",
-   "year": 2022
+   "title": "KNOCK KNOCK",
+   "artist": "TWICE",
+   "year": 2017
   },
   {
-   "title": "MIROH",
-   "artist": "Stray Kids",
+   "title": "Zimzalabim",
+   "artist": "Red Velvet",
    "year": 2019
   },
   {
@@ -789,24 +769,14 @@
    "year": 2021
   },
   {
-   "title": "Up & Down",
-   "artist": "EXID",
-   "year": 2013
+   "title": "Like a Cat",
+   "artist": "AOA",
+   "year": 2015
   },
   {
-   "title": "I AM",
-   "artist": "IVE",
-   "year": 2023
-  },
-  {
-   "title": "Magnetic",
-   "artist": "ILLIT",
-   "year": 2024
-  },
-  {
-   "title": "Rollin'",
-   "artist": "Brave Girls",
-   "year": 2017
+   "title": "Ice Cream Cake",
+   "artist": "Red Velvet",
+   "year": 2015
   },
   {
    "title": "Thunderous",
@@ -814,9 +784,49 @@
    "year": 2021
   },
   {
-   "title": "TRICK",
+   "title": "Tomorrow",
+   "artist": "BTS",
+   "year": 2014
+  },
+  {
+   "title": "Perfect Night",
+   "artist": "LE SSERAFIM",
+   "year": 2023
+  },
+  {
+   "title": "Up & Down",
+   "artist": "EXID",
+   "year": 2013
+  },
+  {
+   "title": "Honey",
+   "artist": "Kara",
+   "year": 2010
+  },
+  {
+   "title": "Cookie",
+   "artist": "NewJeans",
+   "year": 2022
+  },
+  {
+   "title": "Show! Show! Show!",
    "artist": "소녀시대",
-   "year": 2011
+   "year": 2010
+  },
+  {
+   "title": "Diva",
+   "artist": "After School",
+   "year": 2009
+  },
+  {
+   "title": "Hard To Love",
+   "artist": "BLACKPINK",
+   "year": 2022
+  },
+  {
+   "title": "God’s Menu",
+   "artist": "Stray Kids",
+   "year": 2020
   },
   {
    "title": "AH",
@@ -829,59 +839,9 @@
    "year": 2022
   },
   {
-   "title": "Show! Show! Show!",
-   "artist": "소녀시대",
-   "year": 2010
-  },
-  {
-   "title": "Let Me Know",
-   "artist": "BTS",
-   "year": 2014
-  },
-  {
-   "title": "Dancing Queen",
-   "artist": "소녀시대",
-   "year": 2012
-  },
-  {
-   "title": "HOME",
-   "artist": "BTS",
+   "title": "Rollin'",
+   "artist": "Brave Girls",
    "year": 2017
-  },
-  {
-   "title": "MILK",
-   "artist": "f(x)",
-   "year": 2014
-  },
-  {
-   "title": "God’s Menu",
-   "artist": "Stray Kids",
-   "year": 2020
-  },
-  {
-   "title": "No",
-   "artist": "CLC",
-   "year": 2016
-  },
-  {
-   "title": "N.O",
-   "artist": "BTS",
-   "year": 2013
-  },
-  {
-   "title": "ETA",
-   "artist": "NewJeans",
-   "year": 2023
-  },
-  {
-   "title": "Crazy Over You",
-   "artist": "BLACKPINK",
-   "year": 2020
-  },
-  {
-   "title": "FOCUS",
-   "artist": "Hearts2Hearts",
-   "year": 2025
   },
   {
    "title": "Euphoria",
@@ -889,54 +849,9 @@
    "year": 2018
   },
   {
-   "title": "Serendipity (Full Length Edition)",
-   "artist": "BTS",
-   "year": 2018
-  },
-  {
-   "title": "Volume Up",
-   "artist": "4minute",
-   "year": 2012
-  },
-  {
-   "title": "Alcohol-Free",
-   "artist": "TWICE",
-   "year": 2021
-  },
-  {
-   "title": "HIP",
-   "artist": "MAMAMOO",
-   "year": 2019
-  },
-  {
-   "title": "Diva",
-   "artist": "After School",
-   "year": 2009
-  },
-  {
-   "title": "제트별 (Jet)",
-   "artist": "f(x)",
-   "year": 2012
-  },
-  {
-   "title": "Dangerous",
-   "artist": "f(x)",
-   "year": 2011
-  },
-  {
-   "title": "Flashback",
-   "artist": "After School",
-   "year": 2012
-  },
-  {
-   "title": "나비 (Butterfly)",
-   "artist": "f(x)",
-   "year": 2014
-  },
-  {
-   "title": "Airplane",
-   "artist": "f(x)",
-   "year": 2013
+   "title": "Magnetic",
+   "artist": "ILLIT",
+   "year": 2024
   },
   {
    "title": "반짝반짝",
@@ -944,9 +859,49 @@
    "year": 2011
   },
   {
-   "title": "Spring Day",
+   "title": "FOCUS",
+   "artist": "Hearts2Hearts",
+   "year": 2025
+  },
+  {
+   "title": "HOME",
    "artist": "BTS",
    "year": 2017
+  },
+  {
+   "title": "Dancing Queen",
+   "artist": "소녀시대",
+   "year": 2012
+  },
+  {
+   "title": "TRICK",
+   "artist": "소녀시대",
+   "year": 2011
+  },
+  {
+   "title": "I AM",
+   "artist": "IVE",
+   "year": 2023
+  },
+  {
+   "title": "ME+U",
+   "artist": "f(x)",
+   "year": 2010
+  },
+  {
+   "title": "Alcohol-Free",
+   "artist": "TWICE",
+   "year": 2021
+  },
+  {
+   "title": "Why So Lonely",
+   "artist": "Wonder Girls",
+   "year": 2016
+  },
+  {
+   "title": "Let Me Know",
+   "artist": "BTS",
+   "year": 2014
   },
   {
    "title": "Sherlock (Clue + Note)",
@@ -954,14 +909,79 @@
    "year": 2018
   },
   {
+   "title": "N.O",
+   "artist": "BTS",
+   "year": 2013
+  },
+  {
+   "title": "DAY BY DAY",
+   "artist": "T-ARA",
+   "year": 2012
+  },
+  {
+   "title": "Volume Up",
+   "artist": "4minute",
+   "year": 2012
+  },
+  {
+   "title": "Dressing Room",
+   "artist": "After School",
+   "year": 2013
+  },
+  {
+   "title": "HIP",
+   "artist": "MAMAMOO",
+   "year": 2019
+  },
+  {
+   "title": "Spring Day",
+   "artist": "BTS",
+   "year": 2017
+  },
+  {
+   "title": "ETA",
+   "artist": "NewJeans",
+   "year": 2023
+  },
+  {
    "title": "Touch My Body",
    "artist": "SISTAR",
    "year": 2014
   },
   {
-   "title": "Firestarter",
-   "artist": "K/DA",
-   "year": 2026
+   "title": "Serendipity (Full Length Edition)",
+   "artist": "BTS",
+   "year": 2018
+  },
+  {
+   "title": "MILK",
+   "artist": "f(x)",
+   "year": 2014
+  },
+  {
+   "title": "Flashback",
+   "artist": "After School",
+   "year": 2012
+  },
+  {
+   "title": "Pandora",
+   "artist": "Kara",
+   "year": 2012
+  },
+  {
+   "title": "Love Shot",
+   "artist": "Exo",
+   "year": 2018
+  },
+  {
+   "title": "LAST DANCE",
+   "artist": "Bigbang",
+   "year": 2016
+  },
+  {
+   "title": "No",
+   "artist": "CLC",
+   "year": 2016
   },
   {
    "title": "Touch",
@@ -970,38 +990,18 @@
   },
   {
    "title": "Monster",
-   "artist": "Red Velvet - IRENE & SEULGI",
-   "year": 2020
-  },
-  {
-   "title": "Feel Special",
-   "artist": "TWICE",
-   "year": 2019
-  },
-  {
-   "title": "Talk that Talk",
-   "artist": "TWICE",
-   "year": 2022
-  },
-  {
-   "title": "Monster",
    "artist": "Exo",
    "year": 2016
   },
   {
-   "title": "Love Shot",
-   "artist": "Exo",
-   "year": 2018
+   "title": "Dream Girl",
+   "artist": "SHINee",
+   "year": 2013
   },
   {
-   "title": "DAY BY DAY",
+   "title": "Sexy Love",
    "artist": "T-ARA",
    "year": 2012
-  },
-  {
-   "title": "Dressing Room",
-   "artist": "After School",
-   "year": 2013
   }
  ]
 }

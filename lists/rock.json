@@ -1,12 +1,17 @@
 {
  "name": "Rock",
  "tag": "rock",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Everlong",
    "artist": "Foo Fighters",
    "year": 1997
+  },
+  {
+   "title": "Sign of the Times",
+   "artist": "Harry Styles",
+   "year": 2017
   },
   {
    "title": "Bring Me to Life",
@@ -17,11 +22,6 @@
    "title": "Lover, You Should've Come Over",
    "artist": "Jeff Buckley",
    "year": 1994
-  },
-  {
-   "title": "Sign of the Times",
-   "artist": "Harry Styles",
-   "year": 2017
   },
   {
    "title": "Still Into You",
@@ -44,14 +44,14 @@
    "year": 1998
   },
   {
-   "title": "Helena",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
    "title": "In the End",
    "artist": "Linkin Park",
    "year": 2000
+  },
+  {
+   "title": "Helena",
+   "artist": "My Chemical Romance",
+   "year": 2004
   },
   {
    "title": "Sparks",
@@ -59,14 +59,9 @@
    "year": 2000
   },
   {
-   "title": "I Don't Love You",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Welcome to the Black Parade",
-   "artist": "My Chemical Romance",
-   "year": 2006
+   "title": "Faint",
+   "artist": "Linkin Park",
+   "year": 2003
   },
   {
    "title": "Numb",
@@ -74,14 +69,19 @@
    "year": 2003
   },
   {
-   "title": "Teenagers",
+   "title": "Misery Business",
+   "artist": "Paramore",
+   "year": 2007
+  },
+  {
+   "title": "Welcome to the Black Parade",
    "artist": "My Chemical Romance",
    "year": 2006
   },
   {
-   "title": "Faint",
-   "artist": "Linkin Park",
-   "year": 2003
+   "title": "Teenagers",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
    "title": "The Reason",
@@ -89,9 +89,9 @@
    "year": 2003
   },
   {
-   "title": "Misery Business",
-   "artist": "Paramore",
-   "year": 2007
+   "title": "I Don't Love You",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
    "title": "Decode",
@@ -102,11 +102,6 @@
    "title": "I Hate Everything About You",
    "artist": "Three Days Grace",
    "year": 2003
-  },
-  {
-   "title": "Ain't It Fun",
-   "artist": "Paramore",
-   "year": 2013
   },
   {
    "title": "No. 1 Party Anthem",
@@ -124,9 +119,29 @@
    "year": 2006
   },
   {
+   "title": "Ain't It Fun",
+   "artist": "Paramore",
+   "year": 2013
+  },
+  {
+   "title": "The Ghost of You",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
    "title": "How You Remind Me",
    "artist": "Nickelback",
    "year": 2000
+  },
+  {
+   "title": "What I've Done",
+   "artist": "Linkin Park",
+   "year": 2007
+  },
+  {
+   "title": "Scar Tissue",
+   "artist": "Red Hot Chili Peppers",
+   "year": 1999
   },
   {
    "title": "Smells Like Teen Spirit",
@@ -134,12 +149,17 @@
    "year": 1991
   },
   {
-   "title": "Dead!",
-   "artist": "My Chemical Romance",
-   "year": 2006
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers",
+   "year": 2001
   },
   {
-   "title": "The Ghost of You",
+   "title": "Like a Stone",
+   "artist": "Audioslave",
+   "year": 2002
+  },
+  {
+   "title": "I'm Not Okay (I Promise)",
    "artist": "My Chemical Romance",
    "year": 2004
   },
@@ -149,19 +169,14 @@
    "year": 2006
   },
   {
-   "title": "What I've Done",
-   "artist": "Linkin Park",
-   "year": 2007
+   "title": "Every Breath You Take",
+   "artist": "The Police",
+   "year": 1983
   },
   {
-   "title": "Like a Stone",
-   "artist": "Audioslave",
-   "year": 2002
-  },
-  {
-   "title": "Can't Stop",
-   "artist": "Red Hot Chili Peppers",
-   "year": 2001
+   "title": "November Rain",
+   "artist": "Guns N' Roses",
+   "year": 1986
   },
   {
    "title": "Dirty Little Secret",
@@ -169,9 +184,9 @@
    "year": 2005
   },
   {
-   "title": "I'm Not Okay (I Promise)",
-   "artist": "My Chemical Romance",
-   "year": 2004
+   "title": "Californication",
+   "artist": "Red Hot Chili Peppers",
+   "year": 1999
   },
   {
    "title": "Change (In the House of Flies)",
@@ -179,9 +194,14 @@
    "year": 2000
   },
   {
-   "title": "Scar Tissue",
+   "title": "Buddy Holly",
+   "artist": "Weezer",
+   "year": 1994
+  },
+  {
+   "title": "Under the Bridge",
    "artist": "Red Hot Chili Peppers",
-   "year": 1999
+   "year": 1991
   },
   {
    "title": "Going Under",
@@ -189,14 +209,24 @@
    "year": 2003
   },
   {
-   "title": "Every Breath You Take",
-   "artist": "The Police",
-   "year": 1983
+   "title": "Dead!",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
-   "title": "Teenage Dirtbag",
-   "artist": "Wheatus",
+   "title": "Yellow",
+   "artist": "Coldplay",
    "year": 2000
+  },
+  {
+   "title": "Bohemian Rhapsody",
+   "artist": "Queen",
+   "year": 1976
+  },
+  {
+   "title": "Dance, Dance",
+   "artist": "Fall Out Boy",
+   "year": 2005
   },
   {
    "title": "Go With the Flow",
@@ -204,14 +234,9 @@
    "year": 2002
   },
   {
-   "title": "Buddy Holly",
-   "artist": "Weezer",
-   "year": 1994
-  },
-  {
-   "title": "Californication",
-   "artist": "Red Hot Chili Peppers",
-   "year": 1999
+   "title": "Teenage Dirtbag",
+   "artist": "Wheatus",
+   "year": 2000
   },
   {
    "title": "Sex on Fire",
@@ -224,29 +249,9 @@
    "year": 1991
   },
   {
-   "title": "Yellow",
-   "artist": "Coldplay",
-   "year": 2000
-  },
-  {
    "title": "Somebody Told Me",
    "artist": "The Killers",
    "year": 2004
-  },
-  {
-   "title": "Bohemian Rhapsody",
-   "artist": "Queen",
-   "year": 1976
-  },
-  {
-   "title": "Creep",
-   "artist": "Radiohead",
-   "year": 1993
-  },
-  {
-   "title": "Cancer",
-   "artist": "My Chemical Romance",
-   "year": 2006
   },
   {
    "title": "Given Up",
@@ -254,54 +259,9 @@
    "year": 2007
   },
   {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
-   "year": 1991
-  },
-  {
-   "title": "Livin' on a Prayer",
-   "artist": "Bon Jovi",
-   "year": 1986
-  },
-  {
-   "title": "My Own Worst Enemy",
-   "artist": "Lit",
-   "year": 1999
-  },
-  {
-   "title": "Dance, Dance",
-   "artist": "Fall Out Boy",
-   "year": 2005
-  },
-  {
-   "title": "Killing in the Name",
-   "artist": "Rage Against the Machine",
-   "year": 1991
-  },
-  {
-   "title": "You Know What They Do to Guys Like Us in Prison",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "This Is How I Disappear",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Thnks fr th Mmrs",
-   "artist": "Fall Out Boy",
-   "year": 2007
-  },
-  {
-   "title": "Famous Last Words",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Reptilia",
-   "artist": "The Strokes",
-   "year": 2003
+   "title": "Creep",
+   "artist": "Radiohead",
+   "year": 1993
   },
   {
    "title": "I Write Sins Not Tragedies",
@@ -309,8 +269,38 @@
    "year": 2005
   },
   {
+   "title": "My Own Worst Enemy",
+   "artist": "Lit",
+   "year": 1999
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi",
+   "year": 1986
+  },
+  {
+   "title": "Thnks fr th Mmrs",
+   "artist": "Fall Out Boy",
+   "year": 2007
+  },
+  {
+   "title": "You Know What They Do to Guys Like Us in Prison",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "Cancer",
+   "artist": "My Chemical Romance",
+   "year": 2006
+  },
+  {
    "title": "Losing My Religion",
    "artist": "R.E.M.",
+   "year": 1991
+  },
+  {
+   "title": "Killing in the Name",
+   "artist": "Rage Against the Machine",
    "year": 1991
   },
   {
@@ -324,6 +314,36 @@
    "year": 2000
   },
   {
+   "title": "It's Been Awhile",
+   "artist": "Staind",
+   "year": 2001
+  },
+  {
+   "title": "Boulevard of Broken Dreams",
+   "artist": "Green Day",
+   "year": 2004
+  },
+  {
+   "title": "Famous Last Words",
+   "artist": "My Chemical Romance",
+   "year": 2006
+  },
+  {
+   "title": "crushcrushcrush",
+   "artist": "Paramore",
+   "year": 2007
+  },
+  {
+   "title": "Seven Nation Army",
+   "artist": "The White Stripes",
+   "year": 2003
+  },
+  {
+   "title": "No One Knows",
+   "artist": "Queens of the Stone Age",
+   "year": 2002
+  },
+  {
    "title": "One Last Breath",
    "artist": "Creed",
    "year": 2001
@@ -334,54 +354,9 @@
    "year": 2021
   },
   {
-   "title": "Boulevard of Broken Dreams",
-   "artist": "Green Day",
-   "year": 2004
-  },
-  {
-   "title": "Send the Pain Below",
-   "artist": "Chevelle",
-   "year": 2002
-  },
-  {
-   "title": "No One Knows",
-   "artist": "Queens of the Stone Age",
-   "year": 2002
-  },
-  {
-   "title": "Seven Nation Army",
-   "artist": "The White Stripes",
-   "year": 2003
-  },
-  {
-   "title": "crushcrushcrush",
-   "artist": "Paramore",
-   "year": 2007
-  },
-  {
    "title": "Breaking the Habit",
    "artist": "Linkin Park",
    "year": 2003
-  },
-  {
-   "title": "New Perspective",
-   "artist": "Panic! at the Disco",
-   "year": 2009
-  },
-  {
-   "title": "Lonely Day",
-   "artist": "System of a Down",
-   "year": 2005
-  },
-  {
-   "title": "The Pretender",
-   "artist": "Foo Fighters",
-   "year": 2007
-  },
-  {
-   "title": "That's What You Get",
-   "artist": "Paramore",
-   "year": 2007
   },
   {
    "title": "Otherside",
@@ -389,14 +364,39 @@
    "year": 1999
   },
   {
+   "title": "The Pretender",
+   "artist": "Foo Fighters",
+   "year": 2007
+  },
+  {
+   "title": "Send the Pain Below",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "That's What You Get",
+   "artist": "Paramore",
+   "year": 2007
+  },
+  {
    "title": "Crawling",
    "artist": "Linkin Park",
    "year": 2000
   },
   {
-   "title": "Kryptonite",
-   "artist": "3 Doors Down",
-   "year": 1997
+   "title": "Lonely Day",
+   "artist": "System of a Down",
+   "year": 2005
+  },
+  {
+   "title": "New Perspective",
+   "artist": "Panic! at the Disco",
+   "year": 2009
+  },
+  {
+   "title": "This Is How I Disappear",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
    "title": "Centuries",
@@ -404,29 +404,14 @@
    "year": 2014
   },
   {
-   "title": "brutal",
-   "artist": "Olivia Rodrigo",
-   "year": 2021
+   "title": "Don't Stop Me Now",
+   "artist": "Queen",
+   "year": 1978
   },
   {
-   "title": "November Rain",
-   "artist": "Guns N' Roses",
-   "year": 1986
-  },
-  {
-   "title": "The Sharpest Lives",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Dani California",
-   "artist": "Red Hot Chili Peppers",
-   "year": 2006
-  },
-  {
-   "title": "Sk8er Boi",
-   "artist": "Avril Lavigne",
-   "year": 2001
+   "title": "Kryptonite",
+   "artist": "3 Doors Down",
+   "year": 1997
   },
   {
    "title": "Last Nite",
@@ -434,14 +419,9 @@
    "year": 2000
   },
   {
-   "title": "Bleed It Out",
-   "artist": "Linkin Park",
-   "year": 2007
-  },
-  {
-   "title": "Killer Queen",
-   "artist": "Queen",
-   "year": 1974
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers",
+   "year": 2006
   },
   {
    "title": "Hysteria",
@@ -449,14 +429,19 @@
    "year": 2002
   },
   {
-   "title": "Mama",
-   "artist": "My Chemical Romance",
-   "year": 2006
+   "title": "Killer Queen",
+   "artist": "Queen",
+   "year": 1974
   },
   {
-   "title": "I'm So Sick",
-   "artist": "Flyleaf",
-   "year": 2005
+   "title": "Bleed It Out",
+   "artist": "Linkin Park",
+   "year": 2007
+  },
+  {
+   "title": "brutal",
+   "artist": "Olivia Rodrigo",
+   "year": 2021
   },
   {
    "title": "The Middle",
@@ -464,34 +449,14 @@
    "year": 2001
   },
   {
-   "title": "Don't Stop Me Now",
-   "artist": "Queen",
-   "year": 1978
-  },
-  {
    "title": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off",
    "artist": "Panic! at the Disco",
-   "year": 2005
-  },
-  {
-   "title": "Pressure",
-   "artist": "Paramore",
    "year": 2005
   },
   {
    "title": "Thank You for the Venom",
    "artist": "My Chemical Romance",
    "year": 2004
-  },
-  {
-   "title": "Monster",
-   "artist": "Skillet",
-   "year": 2009
-  },
-  {
-   "title": "Lying from You",
-   "artist": "Linkin Park",
-   "year": 2003
   },
   {
    "title": "Sugar, We're Goin Down",
@@ -504,6 +469,46 @@
    "year": 1995
   },
   {
+   "title": "Sk8er Boi",
+   "artist": "Avril Lavigne",
+   "year": 2001
+  },
+  {
+   "title": "Mama",
+   "artist": "My Chemical Romance",
+   "year": 2006
+  },
+  {
+   "title": "Counting Stars",
+   "artist": "OneRepublic",
+   "year": 2013
+  },
+  {
+   "title": "I'm So Sick",
+   "artist": "Flyleaf",
+   "year": 2005
+  },
+  {
+   "title": "Lying from You",
+   "artist": "Linkin Park",
+   "year": 2003
+  },
+  {
+   "title": "Monster",
+   "artist": "Skillet",
+   "year": 2009
+  },
+  {
+   "title": "Don't Speak",
+   "artist": "No Doubt",
+   "year": 1995
+  },
+  {
+   "title": "Reptilia",
+   "artist": "The Strokes",
+   "year": 2003
+  },
+  {
    "title": "Last Resort",
    "artist": "Papa Roach",
    "year": 2000
@@ -514,19 +519,14 @@
    "year": 2007
   },
   {
-   "title": "House of Wolves",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
    "title": "Island in the Sun",
    "artist": "Weezer",
    "year": 2001
   },
   {
-   "title": "Forget Her",
-   "artist": "Jeff Buckley",
-   "year": 1994
+   "title": "The Sharpest Lives",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
    "title": "Cemetery Drive",
@@ -534,24 +534,9 @@
    "year": 2004
   },
   {
-   "title": "Don't Speak",
-   "artist": "No Doubt",
-   "year": 1995
-  },
-  {
-   "title": "Knee Socks",
-   "artist": "Arctic Monkeys",
-   "year": 2013
-  },
-  {
-   "title": "Wake Me Up When September Ends",
-   "artist": "Green Day",
-   "year": 2004
-  },
-  {
-   "title": "Ignorance",
-   "artist": "Paramore",
-   "year": 2009
+   "title": "The Scientist",
+   "artist": "Coldplay",
+   "year": 2002
   },
   {
    "title": "This Love",
@@ -559,59 +544,14 @@
    "year": 2002
   },
   {
-   "title": "Sleep",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Counting Stars",
-   "artist": "OneRepublic",
-   "year": 2013
-  },
-  {
-   "title": "Rollin' (Air Raid Vehicle)",
-   "artist": "Limp Bizkit",
-   "year": 2000
-  },
-  {
-   "title": "The End.",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "It Ain't Over 'til It's Over",
-   "artist": "Lenny Kravitz",
-   "year": 1988
-  },
-  {
-   "title": "The Red",
-   "artist": "Chevelle",
-   "year": 2002
-  },
-  {
-   "title": "The Scientist",
-   "artist": "Coldplay",
-   "year": 2002
-  },
-  {
-   "title": "Let Down",
-   "artist": "Radiohead",
-   "year": 1996
-  },
-  {
-   "title": "Disenchanted",
-   "artist": "My Chemical Romance",
-   "year": 2006
-  },
-  {
-   "title": "Brick by Boring Brick",
-   "artist": "Paramore",
-   "year": 2009
-  },
-  {
-   "title": "American Idiot",
+   "title": "Wake Me Up When September Ends",
    "artist": "Green Day",
    "year": 2004
+  },
+  {
+   "title": "Forget Her",
+   "artist": "Jeff Buckley",
+   "year": 1994
   },
   {
    "title": "Use Somebody",
@@ -619,9 +559,39 @@
    "year": 2008
   },
   {
-   "title": "Message in a Bottle",
-   "artist": "The Police",
-   "year": 1979
+   "title": "Pressure",
+   "artist": "Paramore",
+   "year": 2005
+  },
+  {
+   "title": "It Ain't Over 'til It's Over",
+   "artist": "Lenny Kravitz",
+   "year": 1988
+  },
+  {
+   "title": "Rollin' (Air Raid Vehicle)",
+   "artist": "Limp Bizkit",
+   "year": 2000
+  },
+  {
+   "title": "Ignorance",
+   "artist": "Paramore",
+   "year": 2009
+  },
+  {
+   "title": "Let Down",
+   "artist": "Radiohead",
+   "year": 1996
+  },
+  {
+   "title": "House of Wolves",
+   "artist": "My Chemical Romance",
+   "year": 2006
+  },
+  {
+   "title": "Fly Away",
+   "artist": "Lenny Kravitz",
+   "year": 1998
   },
   {
    "title": "So Real",
@@ -629,9 +599,34 @@
    "year": 1994
   },
   {
-   "title": "Blurry",
-   "artist": "Puddle of Mudd",
-   "year": 2001
+   "title": "Knee Socks",
+   "artist": "Arctic Monkeys",
+   "year": 2013
+  },
+  {
+   "title": "Brick by Boring Brick",
+   "artist": "Paramore",
+   "year": 2009
+  },
+  {
+   "title": "The Red",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "Drive",
+   "artist": "Incubus",
+   "year": 1999
+  },
+  {
+   "title": "American Idiot",
+   "artist": "Green Day",
+   "year": 2004
+  },
+  {
+   "title": "To the End",
+   "artist": "My Chemical Romance",
+   "year": 2004
   },
   {
    "title": "Papercut",
@@ -639,18 +634,13 @@
    "year": 2000
   },
   {
-   "title": "You Give Love a Bad Name",
-   "artist": "Bon Jovi",
-   "year": 1986
+   "title": "Message in a Bottle",
+   "artist": "The Police",
+   "year": 1979
   },
   {
-   "title": "It's My Life",
-   "artist": "Bon Jovi",
-   "year": 1993
-  },
-  {
-   "title": "Sweet Sacrifice",
-   "artist": "Evanescence",
+   "title": "Disenchanted",
+   "artist": "My Chemical Romance",
    "year": 2006
   },
   {
@@ -659,34 +649,19 @@
    "year": 1993
   },
   {
-   "title": "Paint It Black",
-   "artist": "The Rolling Stones",
-   "year": 1966
+   "title": "It's My Life",
+   "artist": "Bon Jovi",
+   "year": 1993
   },
   {
-   "title": "Fly Away",
-   "artist": "Lenny Kravitz",
-   "year": 1998
+   "title": "Viva la Vida",
+   "artist": "Coldplay",
+   "year": 2008
   },
   {
-   "title": "Drive",
-   "artist": "Incubus",
-   "year": 1999
-  },
-  {
-   "title": "To the End",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "Girlfriend",
-   "artist": "Avril Lavigne",
-   "year": 2007
-  },
-  {
-   "title": "When You Were Young",
-   "artist": "The Killers",
-   "year": 2006
+   "title": "You Give Love a Bad Name",
+   "artist": "Bon Jovi",
+   "year": 1986
   },
   {
    "title": "Demolition Lovers",
@@ -694,14 +669,19 @@
    "year": 2002
   },
   {
-   "title": "I Was Made for Lovin' You",
-   "artist": "Kiss",
-   "year": 1979
+   "title": "How to Save a Life",
+   "artist": "The Fray",
+   "year": 2005
   },
   {
-   "title": "Undone - The Sweater Song",
-   "artist": "Weezer",
-   "year": 1994
+   "title": "The End.",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "(One of Those) Crazy Girls",
+   "artist": "Paramore",
+   "year": 2013
   },
   {
    "title": "Burn It Down",
@@ -709,13 +689,33 @@
    "year": 2012
   },
   {
-   "title": "(Don't Fear) The Reaper",
-   "artist": "Blue Öyster Cult",
-   "year": 1976
+   "title": "Sleep",
+   "artist": "My Chemical Romance",
+   "year": 2006
   },
   {
-   "title": "Viva la Vida",
-   "artist": "Coldplay",
+   "title": "Blurry",
+   "artist": "Puddle of Mudd",
+   "year": 2001
+  },
+  {
+   "title": "I Was Made for Lovin' You",
+   "artist": "Kiss",
+   "year": 1979
+  },
+  {
+   "title": "Sweet Sacrifice",
+   "artist": "Evanescence",
+   "year": 2006
+  },
+  {
+   "title": "When You Were Young",
+   "artist": "The Killers",
+   "year": 2006
+  },
+  {
+   "title": "The Man Who Can't Be Moved",
+   "artist": "The Script",
    "year": 2008
   },
   {
@@ -724,29 +724,9 @@
    "year": 2006
   },
   {
-   "title": "The Kill",
-   "artist": "30 Seconds to Mars",
-   "year": 2006
-  },
-  {
-   "title": "Grace",
-   "artist": "Jeff Buckley",
-   "year": 1994
-  },
-  {
-   "title": "Hard to Explain",
-   "artist": "The Strokes",
-   "year": 2001
-  },
-  {
-   "title": "Zombie",
-   "artist": "The Cranberries",
-   "year": 1994
-  },
-  {
-   "title": "Wonderwall",
-   "artist": "Oasis",
-   "year": 1995
+   "title": "Lithium",
+   "artist": "Nirvana",
+   "year": 1990
   },
   {
    "title": "Another One Bites the Dust",
@@ -754,24 +734,9 @@
    "year": 1980
   },
   {
-   "title": "Lithium",
-   "artist": "Nirvana",
-   "year": 1990
-  },
-  {
-   "title": "How to Save a Life",
-   "artist": "The Fray",
-   "year": 2005
-  },
-  {
-   "title": "Are You Gonna Be My Girl",
-   "artist": "Jet",
-   "year": 2003
-  },
-  {
-   "title": "Everybody's Fool",
-   "artist": "Evanescence",
-   "year": 2002
+   "title": "The Kill",
+   "artist": "30 Seconds to Mars",
+   "year": 2006
   },
   {
    "title": "Figure.09",
@@ -779,29 +744,14 @@
    "year": 2003
   },
   {
-   "title": "Gives You Hell",
-   "artist": "The All-American Rejects",
-   "year": 2008
+   "title": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "year": 1966
   },
   {
-   "title": "Playing God",
-   "artist": "Paramore",
-   "year": 2009
-  },
-  {
-   "title": "Give 'Em Hell, Kid",
-   "artist": "My Chemical Romance",
-   "year": 2004
-  },
-  {
-   "title": "About a Girl",
-   "artist": "Nirvana",
-   "year": 1990
-  },
-  {
-   "title": "Dream On",
-   "artist": "Aerosmith",
-   "year": 1973
+   "title": "Grace",
+   "artist": "Jeff Buckley",
+   "year": 1994
   },
   {
    "title": "I Don't Care",
@@ -809,19 +759,59 @@
    "year": 2008
   },
   {
-   "title": "(One of Those) Crazy Girls",
+   "title": "Good Old-Fashioned Lover Boy",
+   "artist": "Queen",
+   "year": 1976
+  },
+  {
+   "title": "Give 'Em Hell, Kid",
+   "artist": "My Chemical Romance",
+   "year": 2004
+  },
+  {
+   "title": "Are You Gonna Be My Girl",
+   "artist": "Jet",
+   "year": 2003
+  },
+  {
+   "title": "Wonderwall",
+   "artist": "Oasis",
+   "year": 1995
+  },
+  {
+   "title": "Playing God",
    "artist": "Paramore",
-   "year": 2013
+   "year": 2009
   },
   {
-   "title": "The Man Who Can't Be Moved",
-   "artist": "The Script",
+   "title": "Hard to Explain",
+   "artist": "The Strokes",
+   "year": 2001
+  },
+  {
+   "title": "Girlfriend",
+   "artist": "Avril Lavigne",
+   "year": 2007
+  },
+  {
+   "title": "Sultans of Swing",
+   "artist": "Dire Straits",
+   "year": 1979
+  },
+  {
+   "title": "Never Too Late",
+   "artist": "Three Days Grace",
+   "year": 2006
+  },
+  {
+   "title": "Dream On",
+   "artist": "Aerosmith",
+   "year": 1973
+  },
+  {
+   "title": "Gives You Hell",
+   "artist": "The All-American Rejects",
    "year": 2008
-  },
-  {
-   "title": "Petals",
-   "artist": "Hole",
-   "year": 1998
   },
   {
    "title": "Dancing in the Dark",
@@ -829,23 +819,43 @@
    "year": 1984
   },
   {
-   "title": "Kill All Your Friends",
-   "artist": "My Chemical Romance",
+   "title": "Everybody's Fool",
+   "artist": "Evanescence",
+   "year": 2002
+  },
+  {
+   "title": "About a Girl",
+   "artist": "Nirvana",
+   "year": 1990
+  },
+  {
+   "title": "Call Me When You're Sober",
+   "artist": "Evanescence",
    "year": 2006
+  },
+  {
+   "title": "Clocks",
+   "artist": "Coldplay",
+   "year": 2002
+  },
+  {
+   "title": "I Miss You",
+   "artist": "blink-182",
+   "year": 2003
+  },
+  {
+   "title": "(Don't Fear) The Reaper",
+   "artist": "Blue Öyster Cult",
+   "year": 1976
+  },
+  {
+   "title": "Breakeven",
+   "artist": "The Script",
+   "year": 2008
   },
   {
    "title": "Plug In Baby",
    "artist": "Muse",
-   "year": 2001
-  },
-  {
-   "title": "Good Old-Fashioned Lover Boy",
-   "artist": "Queen",
-   "year": 1976
-  },
-  {
-   "title": "Hella Good",
-   "artist": "No Doubt",
    "year": 2001
   },
   {
@@ -854,59 +864,9 @@
    "year": 1995
   },
   {
-   "title": "Clocks",
-   "artist": "Coldplay",
-   "year": 2002
-  },
-  {
-   "title": "Call Me When You're Sober",
-   "artist": "Evanescence",
-   "year": 2006
-  },
-  {
-   "title": "Never Too Late",
-   "artist": "Three Days Grace",
-   "year": 2006
-  },
-  {
-   "title": "Pet",
-   "artist": "A Perfect Circle",
-   "year": 2003
-  },
-  {
-   "title": "Sultans of Swing",
-   "artist": "Dire Straits",
-   "year": 1979
-  },
-  {
-   "title": "I Miss You",
-   "artist": "blink-182",
-   "year": 2003
-  },
-  {
-   "title": "Build God, Then We'll Talk",
-   "artist": "Panic! at the Disco",
-   "year": 2005
-  },
-  {
-   "title": "Breakeven",
-   "artist": "The Script",
-   "year": 2008
-  },
-  {
-   "title": "All Around Me",
-   "artist": "Flyleaf",
-   "year": 2005
-  },
-  {
    "title": "The Adults Are Talking",
    "artist": "The Strokes",
    "year": 2020
-  },
-  {
-   "title": "Face Down",
-   "artist": "The Red Jumpsuit Apparatus",
-   "year": 2004
   },
   {
    "title": "By the Way",
@@ -914,19 +874,14 @@
    "year": 2001
   },
   {
-   "title": "Jigsaw Falling Into Place",
-   "artist": "Radiohead",
-   "year": 2007
+   "title": "Petals",
+   "artist": "Hole",
+   "year": 1998
   },
   {
-   "title": "Show Me How To Live",
-   "artist": "Audioslave",
-   "year": 2002
-  },
-  {
-   "title": "Even Flow",
-   "artist": "Pearl Jam",
-   "year": 1990
+   "title": "Zombie",
+   "artist": "The Cranberries",
+   "year": 1994
   },
   {
    "title": "Learn to Fly",
@@ -934,9 +889,9 @@
    "year": 1999
   },
   {
-   "title": "My Immortal",
-   "artist": "Evanescence",
-   "year": 1998
+   "title": "Behind Blue Eyes",
+   "artist": "Limp Bizkit",
+   "year": 2003
   },
   {
    "title": "Immortals",
@@ -944,19 +899,49 @@
    "year": 2014
   },
   {
-   "title": "Emergency",
-   "artist": "Paramore",
-   "year": 2005
-  },
-  {
-   "title": "My Songs Know What You Did in the Dark (Light Em Up)",
-   "artist": "Fall Out Boy",
-   "year": 2013
-  },
-  {
    "title": "Wherever You Will Go",
    "artist": "The Calling",
    "year": 2001
+  },
+  {
+   "title": "Pet",
+   "artist": "A Perfect Circle",
+   "year": 2003
+  },
+  {
+   "title": "All Around Me",
+   "artist": "Flyleaf",
+   "year": 2005
+  },
+  {
+   "title": "Jigsaw Falling Into Place",
+   "artist": "Radiohead",
+   "year": 2007
+  },
+  {
+   "title": "Even Flow",
+   "artist": "Pearl Jam",
+   "year": 1990
+  },
+  {
+   "title": "Undone - The Sweater Song",
+   "artist": "Weezer",
+   "year": 1994
+  },
+  {
+   "title": "Build God, Then We'll Talk",
+   "artist": "Panic! at the Disco",
+   "year": 2005
+  },
+  {
+   "title": "Hella Good",
+   "artist": "No Doubt",
+   "year": 2001
+  },
+  {
+   "title": "Emergency",
+   "artist": "Paramore",
+   "year": 2005
   },
   {
    "title": "This Ain't a Scene, It's an Arms Race",
@@ -964,29 +949,29 @@
    "year": 2006
   },
   {
+   "title": "Face Down",
+   "artist": "The Red Jumpsuit Apparatus",
+   "year": 2004
+  },
+  {
    "title": "Pain",
    "artist": "Three Days Grace",
    "year": 2006
   },
   {
-   "title": "The Jetset Life Is Gonna Kill You",
-   "artist": "My Chemical Romance",
-   "year": 2004
+   "title": "My Immortal",
+   "artist": "Evanescence",
+   "year": 1998
   },
   {
-   "title": "Uprising",
-   "artist": "Muse",
-   "year": 2009
+   "title": "My Songs Know What You Did in the Dark (Light Em Up)",
+   "artist": "Fall Out Boy",
+   "year": 2013
   },
   {
-   "title": "Last Goodbye",
-   "artist": "Jeff Buckley",
-   "year": 1994
-  },
-  {
-   "title": "Heaven",
-   "artist": "Bryan Adams",
-   "year": 1984
+   "title": "A Place for My Head",
+   "artist": "Linkin Park",
+   "year": 1999
   },
   {
    "title": "Time Is Running Out",
@@ -994,14 +979,29 @@
    "year": 2003
   },
   {
-   "title": "Take Me Out",
-   "artist": "Franz Ferdinand",
-   "year": 2003
+   "title": "Honey, This Mirror Isn't Big Enough for the Two of Us",
+   "artist": "My Chemical Romance",
+   "year": 2002
   },
   {
    "title": "Black Hole Sun",
    "artist": "Soundgarden",
    "year": 1994
+  },
+  {
+   "title": "Mojo Pin",
+   "artist": "Jeff Buckley",
+   "year": 1993
+  },
+  {
+   "title": "Uprising",
+   "artist": "Muse",
+   "year": 2009
+  },
+  {
+   "title": "Here Without You",
+   "artist": "3 Doors Down",
+   "year": 2000
   }
  ]
 }

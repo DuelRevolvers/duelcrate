@@ -1,7 +1,7 @@
 {
  "name": "Reggae",
  "tag": "reggae",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Could You Be Loved",
@@ -34,13 +34,23 @@
    "year": 1996
   },
   {
+   "title": "Welcome to Jamrock",
+   "artist": "Damian Marley",
+   "year": 2005
+  },
+  {
+   "title": "Me gustas tú",
+   "artist": "Manu Chao",
+   "year": 2001
+  },
+  {
    "title": "Man Down",
    "artist": "Rihanna",
    "year": 2009
   },
   {
-   "title": "Welcome to Jamrock",
-   "artist": "Damian Marley",
+   "title": "Temperature",
+   "artist": "Sean Paul",
    "year": 2005
   },
   {
@@ -49,14 +59,14 @@
    "year": 2000
   },
   {
-   "title": "Me gustas tú",
-   "artist": "Manu Chao",
-   "year": 2001
+   "title": "Bam Bam",
+   "artist": "Sister Nancy",
+   "year": 1982
   },
   {
-   "title": "Temperature",
-   "artist": "Sean Paul",
-   "year": 2005
+   "title": "Outra Vida",
+   "artist": "Armandinho",
+   "year": 2007
   },
   {
    "title": "Buffalo Soldier",
@@ -64,17 +74,12 @@
    "year": 1983
   },
   {
-   "title": "Bam Bam",
-   "artist": "Sister Nancy",
-   "year": 1982
-  },
-  {
    "title": "Baby, I Love Your Way",
    "artist": "Big Mountain",
    "year": 1994
   },
   {
-   "title": "Waiting In Vain",
+   "title": "Natural Mystic",
    "artist": "Bob Marley & The Wailers",
    "year": 1977
   },
@@ -84,19 +89,9 @@
    "year": 1994
   },
   {
-   "title": "Natural Mystic",
+   "title": "Waiting In Vain",
    "artist": "Bob Marley & The Wailers",
    "year": 1977
-  },
-  {
-   "title": "Amber",
-   "artist": "311",
-   "year": 2001
-  },
-  {
-   "title": "Caress Me Down",
-   "artist": "Sublime",
-   "year": 1995
   },
   {
    "title": "Beautiful Girls",
@@ -109,6 +104,16 @@
    "year": 1996
   },
   {
+   "title": "Amber",
+   "artist": "311",
+   "year": 2001
+  },
+  {
+   "title": "Caress Me Down",
+   "artist": "Sublime",
+   "year": 1995
+  },
+  {
    "title": "Sun Is Shining",
    "artist": "Bob Marley & The Wailers",
    "year": 1970
@@ -117,11 +122,6 @@
    "title": "Pass the Dutchie",
    "artist": "Musical Youth",
    "year": 1982
-  },
-  {
-   "title": "Red Red Wine",
-   "artist": "UB40",
-   "year": 1983
   },
   {
    "title": "One Love/People Get Ready",
@@ -139,9 +139,9 @@
    "year": 1992
   },
   {
-   "title": "Get Busy",
-   "artist": "Sean Paul",
-   "year": 2002
+   "title": "Red Red Wine",
+   "artist": "UB40",
+   "year": 1983
   },
   {
    "title": "Satisfy My Soul",
@@ -149,9 +149,9 @@
    "year": 1978
   },
   {
-   "title": "Redemption Song",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1979
+   "title": "Presente De Um Beija-Flor",
+   "artist": "Natiruts",
+   "year": 1998
   },
   {
    "title": "Ride",
@@ -159,14 +159,24 @@
    "year": 2015
   },
   {
+   "title": "I Chase The Devil",
+   "artist": "Max Romeo",
+   "year": 1995
+  },
+  {
+   "title": "Get Busy",
+   "artist": "Sean Paul",
+   "year": 2002
+  },
+  {
    "title": "Bad Boys",
    "artist": "Inner Circle",
    "year": 1987
   },
   {
-   "title": "I Chase The Devil",
-   "artist": "Max Romeo",
-   "year": 1995
+   "title": "Ganja Smuggling",
+   "artist": "Eek-a-Mouse",
+   "year": 1981
   },
   {
    "title": "I Shot The Sheriff",
@@ -179,19 +189,9 @@
    "year": 1998
   },
   {
-   "title": "Presente De Um Beija-Flor",
-   "artist": "Natiruts",
-   "year": 1998
-  },
-  {
    "title": "Stir It Up",
    "artist": "Bob Marley & The Wailers",
    "year": 1973
-  },
-  {
-   "title": "Ganja Smuggling",
-   "artist": "Eek-a-Mouse",
-   "year": 1981
   },
   {
    "title": "Badfish",
@@ -204,24 +204,9 @@
    "year": 1982
   },
   {
-   "title": "Smoke Two Joints",
-   "artist": "Sublime",
-   "year": 1992
-  },
-  {
    "title": "Kingston Town",
    "artist": "UB40",
    "year": 1989
-  },
-  {
-   "title": "Who Let the Dogs Out",
-   "artist": "Baha Men",
-   "year": 2000
-  },
-  {
-   "title": "Murder She Wrote",
-   "artist": "Chaka Demus & Pliers",
-   "year": 1992
   },
   {
    "title": "Quero Ser Feliz Também",
@@ -229,19 +214,44 @@
    "year": 2005
   },
   {
-   "title": "Your House",
-   "artist": "Steel Pulse",
-   "year": 1982
+   "title": "Exodus",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1977
   },
   {
-   "title": "Turn Me On",
-   "artist": "Kevin Lyttle",
-   "year": 2001
+   "title": "Smoke Two Joints",
+   "artist": "Sublime",
+   "year": 1992
+  },
+  {
+   "title": "Murder She Wrote",
+   "artist": "Chaka Demus & Pliers",
+   "year": 1992
+  },
+  {
+   "title": "So Much Trouble in the World",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1979
   },
   {
    "title": "Get Up, Stand Up",
    "artist": "Bob Marley & The Wailers",
    "year": 1973
+  },
+  {
+   "title": "Your House",
+   "artist": "Steel Pulse",
+   "year": 1982
+  },
+  {
+   "title": "Who Let the Dogs Out",
+   "artist": "Baha Men",
+   "year": 2000
+  },
+  {
+   "title": "No Woman, No Cry",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1974
   },
   {
    "title": "Slumber Party",
@@ -254,14 +264,14 @@
    "year": 1980
   },
   {
+   "title": "Turn Me On",
+   "artist": "Kevin Lyttle",
+   "year": 2001
+  },
+  {
    "title": "Concrete Jungle",
    "artist": "Bob Marley & The Wailers",
    "year": 1973
-  },
-  {
-   "title": "Eu Juro",
-   "artist": "Armandinho",
-   "year": 2006
   },
   {
    "title": "Don't Worry Be Happy",
@@ -269,24 +279,14 @@
    "year": 1988
   },
   {
-   "title": "Road To Zion",
-   "artist": "Damian Marley",
-   "year": 2005
-  },
-  {
    "title": "Electric Avenue",
    "artist": "Eddy Grant",
    "year": 1982
   },
   {
-   "title": "Hey Sexy Lady",
-   "artist": "Shaggy",
-   "year": 2002
-  },
-  {
-   "title": "Turn Your Lights Down Low",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1977
+   "title": "Road To Zion",
+   "artist": "Damian Marley",
+   "year": 2005
   },
   {
    "title": "Do Lado De Cá",
@@ -299,8 +299,8 @@
    "year": 1973
   },
   {
-   "title": "2 AM",
-   "artist": "Slightly Stoopid",
+   "title": "Kingston Town",
+   "artist": "Alborosie",
    "year": 2007
   },
   {
@@ -309,14 +309,9 @@
    "year": 1983
   },
   {
-   "title": "Side to Side",
-   "artist": "Ariana Grande",
-   "year": 2017
-  },
-  {
-   "title": "Pescador De Ilusões",
-   "artist": "O Rappa",
-   "year": 1996
+   "title": "Turn Your Lights Down Low",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1977
   },
   {
    "title": "Dreadlock Holiday",
@@ -324,9 +319,19 @@
    "year": 1978
   },
   {
-   "title": "So Much Things To Say",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1977
+   "title": "Eu Juro",
+   "artist": "Armandinho",
+   "year": 2006
+  },
+  {
+   "title": "Side to Side",
+   "artist": "Ariana Grande",
+   "year": 2017
+  },
+  {
+   "title": "Hey Sexy Lady",
+   "artist": "Shaggy",
+   "year": 2002
   },
   {
    "title": "No Love Allowed",
@@ -334,9 +339,9 @@
    "year": 2012
   },
   {
-   "title": "Police & Thieves",
-   "artist": "Junior Murvin",
-   "year": 1977
+   "title": "Pescador",
+   "artist": "Armandinho",
+   "year": 2004
   },
   {
    "title": "Positive Vibration",
@@ -349,34 +354,14 @@
    "year": 2006
   },
   {
-   "title": "One Day",
-   "artist": "Matisyahu",
-   "year": 2009
-  },
-  {
-   "title": "You Can Get It If You Really Want",
-   "artist": "Jimmy Cliff",
-   "year": 1971
-  },
-  {
    "title": "Slow Ride",
    "artist": "Sublime",
    "year": 1990
   },
   {
-   "title": "Bad Boys (Theme From Cops)",
-   "artist": "Inner Circle",
-   "year": 1993
-  },
-  {
-   "title": "Don't Push",
-   "artist": "Sublime",
-   "year": 1990
-  },
-  {
-   "title": "Pescador",
-   "artist": "Armandinho",
-   "year": 2004
+   "title": "One Day",
+   "artist": "Matisyahu",
+   "year": 2009
   },
   {
    "title": "Here I Come",
@@ -384,94 +369,19 @@
    "year": 1985
   },
   {
-   "title": "Pawn Shop",
-   "artist": "Sublime",
-   "year": 1995
-  },
-  {
-   "title": "Zungguzungguguzungguzeng",
-   "artist": "Yellowman",
-   "year": 1983
-  },
-  {
-   "title": "Cool Down the Pace",
-   "artist": "Gregory Isaacs",
-   "year": 1982
-  },
-  {
-   "title": "Give It Up to Me",
-   "artist": "Sean Paul",
-   "year": 2005
-  },
-  {
-   "title": "Closer To The Sun",
-   "artist": "Slightly Stoopid",
-   "year": 2005
-  },
-  {
-   "title": "Forever Loving Jah",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1980
-  },
-  {
-   "title": "Kingston Town",
-   "artist": "Alborosie",
-   "year": 2007
-  },
-  {
-   "title": "No Letting Go",
-   "artist": "Wayne Wonder",
-   "year": 2002
-  },
-  {
-   "title": "One Drop",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1979
-  },
-  {
-   "title": "The Heathen",
+   "title": "So Much Things To Say",
    "artist": "Bob Marley & The Wailers",
    "year": 1977
   },
   {
-   "title": "1865 (96º In The Shade)",
-   "artist": "Third World",
-   "year": 1989
+   "title": "2 AM",
+   "artist": "Slightly Stoopid",
+   "year": 2007
   },
   {
-   "title": "The Harder They Come",
+   "title": "You Can Get It If You Really Want",
    "artist": "Jimmy Cliff",
-   "year": 1972
-  },
-  {
-   "title": "Black Roses",
-   "artist": "Barrington Levy",
-   "year": 1997
-  },
-  {
-   "title": "Je ne t'aime plus",
-   "artist": "Manu Chao",
-   "year": 1998
-  },
-  {
-   "title": "She Doesn't Mind",
-   "artist": "Sean Paul",
-   "year": 2011
-  },
-  {
-   "title": "Easy Skanking",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1978
-  },
-  {
-   "title": "Kaya",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1970
-  },
-  {
-   "title": "Wavin' Flag",
-   "artist": "K'naan",
-   "year": 2009
+   "year": 1971
   },
   {
    "title": "Burnin' and Lootin'",
@@ -479,74 +389,64 @@
    "year": 1973
   },
   {
-   "title": "Them Belly Full (But We Hungry)",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1973
+   "title": "Bad Boys (Theme From Cops)",
+   "artist": "Inner Circle",
+   "year": 1993
   },
   {
-   "title": "She's Gone",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1978
+   "title": "Pescador De Ilusões",
+   "artist": "O Rappa",
+   "year": 1996
   },
   {
-   "title": "Garden Grove",
+   "title": "Police & Thieves",
+   "artist": "Junior Murvin",
+   "year": 1977
+  },
+  {
+   "title": "Pawn Shop",
    "artist": "Sublime",
    "year": 1995
   },
   {
-   "title": "No Woman, No Cry",
-   "artist": "Fugees",
-   "year": 1995
+   "title": "Easy Skanking",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1978
   },
   {
-   "title": "Wa-Do-Dem",
-   "artist": "Eek-a-Mouse",
-   "year": 1981
+   "title": "Cool Down the Pace",
+   "artist": "Gregory Isaacs",
+   "year": 1982
   },
   {
-   "title": "Hey Baby",
-   "artist": "Stephen Marley",
+   "title": "Don't Push",
+   "artist": "Sublime",
+   "year": 1990
+  },
+  {
+   "title": "The Harder They Come",
+   "artist": "Jimmy Cliff",
+   "year": 1972
+  },
+  {
+   "title": "Give It Up to Me",
+   "artist": "Sean Paul",
    "year": 2005
   },
   {
-   "title": "Pressure Drop",
-   "artist": "Toots and The Maytals",
-   "year": 2008
+   "title": "Zungguzungguguzungguzeng",
+   "artist": "Yellowman",
+   "year": 1983
   },
   {
-   "title": "Bowl For Two",
-   "artist": "The Expendables",
+   "title": "Casinha",
+   "artist": "Armandinho",
    "year": 2004
   },
   {
-   "title": "I Can See Clearly Now",
-   "artist": "Jimmy Cliff",
-   "year": 1993
-  },
-  {
-   "title": "Outra Noite Que Se Vai",
-   "artist": "Armandinho",
-   "year": 2002
-  },
-  {
-   "title": "Guiltiness",
+   "title": "One Drop",
    "artist": "Bob Marley & The Wailers",
-   "year": 1977
-  },
-  {
-   "title": "Coming In From The Cold",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1980
-  },
-  {
-   "title": "Bandelero",
-   "artist": "Slightly Stoopid",
-   "year": 2005
-  },
-  {
-   "title": "Clandestino",
-   "artist": "Manu Chao",
-   "year": 1998
+   "year": 1979
   },
   {
    "title": "Why So Lonely",
@@ -554,13 +454,118 @@
    "year": 2016
   },
   {
-   "title": "Michael Talbot Affair",
-   "artist": "Keith Hudson",
-   "year": 1974
+   "title": "Forever Loving Jah",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1980
+  },
+  {
+   "title": "I Can See Clearly Now",
+   "artist": "Jimmy Cliff",
+   "year": 1993
+  },
+  {
+   "title": "Closer To The Sun",
+   "artist": "Slightly Stoopid",
+   "year": 2005
+  },
+  {
+   "title": "Leaving Babylon",
+   "artist": "Bad Brains",
+   "year": 1982
   },
   {
    "title": "Hills And Valleys",
    "artist": "Buju Banton",
+   "year": 1997
+  },
+  {
+   "title": "Coming In From The Cold",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1980
+  },
+  {
+   "title": "Outra Noite Que Se Vai",
+   "artist": "Armandinho",
+   "year": 2002
+  },
+  {
+   "title": "Kaya",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1970
+  },
+  {
+   "title": "The Heathen",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1977
+  },
+  {
+   "title": "No Letting Go",
+   "artist": "Wayne Wonder",
+   "year": 2002
+  },
+  {
+   "title": "Real Situation",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1980
+  },
+  {
+   "title": "Hey Baby",
+   "artist": "Stephen Marley",
+   "year": 2005
+  },
+  {
+   "title": "She Doesn't Mind",
+   "artist": "Sean Paul",
+   "year": 2011
+  },
+  {
+   "title": "Chant A Psalm",
+   "artist": "Steel Pulse",
+   "year": 1982
+  },
+  {
+   "title": "Garden Grove",
+   "artist": "Sublime",
+   "year": 1995
+  },
+  {
+   "title": "Je ne t'aime plus",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Wa-Do-Dem",
+   "artist": "Eek-a-Mouse",
+   "year": 1981
+  },
+  {
+   "title": "Wavin' Flag",
+   "artist": "K'naan",
+   "year": 2009
+  },
+  {
+   "title": "Bandelero",
+   "artist": "Slightly Stoopid",
+   "year": 2005
+  },
+  {
+   "title": "World a Music",
+   "artist": "Ini Kamoze",
+   "year": 1984
+  },
+  {
+   "title": "No Woman, No Cry",
+   "artist": "Fugees",
+   "year": 1995
+  },
+  {
+   "title": "1865 (96º In The Shade)",
+   "artist": "Third World",
+   "year": 1989
+  },
+  {
+   "title": "Black Roses",
+   "artist": "Barrington Levy",
    "year": 1997
   },
   {
@@ -569,118 +574,28 @@
    "year": 1982
   },
   {
-   "title": "Lively Up Yourself",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1974
-  },
-  {
-   "title": "True To Myself",
-   "artist": "Ziggy Marley",
-   "year": 2003
-  },
-  {
-   "title": "World a Music",
-   "artist": "Ini Kamoze",
-   "year": 1984
-  },
-  {
-   "title": "Pupilas Lejanas",
-   "artist": "Los Pericos",
-   "year": 2005
-  },
-  {
-   "title": "Let's Go Get Stoned",
-   "artist": "Sublime",
-   "year": 1994
-  },
-  {
    "title": "Could You Be Loved",
    "artist": "Bob Marley",
    "year": 1990
   },
   {
-   "title": "Andei Só",
-   "artist": "Natiruts",
-   "year": 2001
+   "title": "Bowl For Two",
+   "artist": "The Expendables",
+   "year": 2004
   },
   {
-   "title": "The Lazy Song",
-   "artist": "Bruno Mars",
-   "year": 2010
-  },
-  {
-   "title": "Many Rivers to Cross",
-   "artist": "Jimmy Cliff",
-   "year": 1969
-  },
-  {
-   "title": "Show Me",
-   "artist": "Bruno Mars",
-   "year": 2012
-  },
-  {
-   "title": "Jailhouse",
-   "artist": "Sublime",
-   "year": 1994
-  },
-  {
-   "title": "Here Comes the Hotstepper",
-   "artist": "Ini Kamoze",
-   "year": 1994
-  },
-  {
-   "title": "Africa Unite",
+   "title": "Guiltiness",
    "artist": "Bob Marley & The Wailers",
-   "year": 1979
-  },
-  {
-   "title": "Chant A Psalm",
-   "artist": "Steel Pulse",
-   "year": 1982
-  },
-  {
-   "title": "The Way You Do The Things You Do",
-   "artist": "UB40",
-   "year": 1989
-  },
-  {
-   "title": "Funky Kingston",
-   "artist": "Toots and The Maytals",
-   "year": 2023
-  },
-  {
-   "title": "Liberdade Pra Dentro Da Cabeça",
-   "artist": "Natiruts",
-   "year": 2003
-  },
-  {
-   "title": "Things In Life",
-   "artist": "Dennis Brown",
-   "year": 1986
-  },
-  {
-   "title": "I Wish You Were Here",
-   "artist": "Alpha Blondy",
-   "year": 2007
-  },
-  {
-   "title": "A Sombra Da Maldade",
-   "artist": "Cidade Negra",
-   "year": 1994
-  },
-  {
-   "title": "Fisherman",
-   "artist": "The Congos",
    "year": 1977
   },
   {
-   "title": "Time Tough",
+   "title": "Pressure Drop",
    "artist": "Toots and The Maytals",
    "year": 2008
   },
   {
-   "title": "There For You",
-   "artist": "Damian Marley",
+   "title": "Pupilas Lejanas",
+   "artist": "Los Pericos",
    "year": 2005
   },
   {
@@ -689,24 +604,64 @@
    "year": 2002
   },
   {
-   "title": "Rivers Of Babylon",
-   "artist": "The Melodians",
-   "year": 1970
+   "title": "She's Gone",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1978
   },
   {
-   "title": "Murderer",
-   "artist": "Barrington Levy",
-   "year": 1992
+   "title": "The Lazy Song",
+   "artist": "Bruno Mars",
+   "year": 2010
   },
   {
-   "title": "No More Trouble",
+   "title": "Michael Talbot Affair",
+   "artist": "Keith Hudson",
+   "year": 1974
+  },
+  {
+   "title": "Them Belly Full (But We Hungry)",
    "artist": "Bob Marley & The Wailers",
    "year": 1973
   },
   {
-   "title": "Rude",
-   "artist": "MAGIC!",
-   "year": 2013
+   "title": "The Way You Do The Things You Do",
+   "artist": "UB40",
+   "year": 1989
+  },
+  {
+   "title": "True To Myself",
+   "artist": "Ziggy Marley",
+   "year": 2003
+  },
+  {
+   "title": "Let's Go Get Stoned",
+   "artist": "Sublime",
+   "year": 1994
+  },
+  {
+   "title": "Andei Só",
+   "artist": "Natiruts",
+   "year": 2001
+  },
+  {
+   "title": "Clandestino",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "I Wish You Were Here",
+   "artist": "Alpha Blondy",
+   "year": 2007
+  },
+  {
+   "title": "Africa Unite",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1979
+  },
+  {
+   "title": "Show Me",
+   "artist": "Bruno Mars",
+   "year": 2012
   },
   {
    "title": "Nobody Move Nobody Get Hurt",
@@ -714,14 +669,24 @@
    "year": 1984
   },
   {
-   "title": "Informer",
-   "artist": "Snow",
-   "year": 1992
+   "title": "Many Rivers to Cross",
+   "artist": "Jimmy Cliff",
+   "year": 1969
   },
   {
-   "title": "Master Blaster (Jammin')",
-   "artist": "Stevie Wonder",
-   "year": 1980
+   "title": "Jailhouse",
+   "artist": "Sublime",
+   "year": 1994
+  },
+  {
+   "title": "I Luv I Jah",
+   "artist": "Bad Brains",
+   "year": 1982
+  },
+  {
+   "title": "Murderer",
+   "artist": "Barrington Levy",
+   "year": 1992
   },
   {
    "title": "Солдат",
@@ -734,14 +699,79 @@
    "year": 2007
   },
   {
+   "title": "Here Comes the Hotstepper",
+   "artist": "Ini Kamoze",
+   "year": 1994
+  },
+  {
    "title": "Jackie Tequila",
    "artist": "Skank",
    "year": 1994
   },
   {
-   "title": "Rat Race",
+   "title": "Funky Kingston",
+   "artist": "Toots and The Maytals",
+   "year": 2023
+  },
+  {
+   "title": "Rude",
+   "artist": "MAGIC!",
+   "year": 2013
+  },
+  {
+   "title": "A Sombra Da Maldade",
+   "artist": "Cidade Negra",
+   "year": 1994
+  },
+  {
+   "title": "Lively Up Yourself",
    "artist": "Bob Marley & The Wailers",
-   "year": 1973
+   "year": 1974
+  },
+  {
+   "title": "There For You",
+   "artist": "Damian Marley",
+   "year": 2005
+  },
+  {
+   "title": "Informer",
+   "artist": "Snow",
+   "year": 1992
+  },
+  {
+   "title": "Rivers Of Babylon",
+   "artist": "The Melodians",
+   "year": 1970
+  },
+  {
+   "title": "Rosa Norte",
+   "artist": "Armandinho",
+   "year": 2002
+  },
+  {
+   "title": "Running Away",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1977
+  },
+  {
+   "title": "Date Rape",
+   "artist": "Sublime",
+   "year": 1988
+  },
+  {
+   "title": "Time Tough",
+   "artist": "Toots and The Maytals",
+   "year": 2008
+  },
+  {
+   "title": "Liberdade Pra Dentro Da Cabeça",
+   "artist": "Natiruts",
+   "year": 2003
+  },
+  {
+   "title": "Fisherman",
+   "artist": "The Congos",
+   "year": 1977
   },
   {
    "title": "Zimbabwe",
@@ -754,12 +784,52 @@
    "year": 1986
   },
   {
-   "title": "Running Away",
+   "title": "Rat Race",
    "artist": "Bob Marley & The Wailers",
-   "year": 1977
+   "year": 1973
   },
   {
    "title": "War",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1973
+  },
+  {
+   "title": "Things In Life",
+   "artist": "Dennis Brown",
+   "year": 1986
+  },
+  {
+   "title": "Master Blaster (Jammin')",
+   "artist": "Stevie Wonder",
+   "year": 1980
+  },
+  {
+   "title": "No More Trouble",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1973
+  },
+  {
+   "title": "Who The Cap Fit",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1973
+  },
+  {
+   "title": "(I Can't Help) Falling In Love With You",
+   "artist": "UB40",
+   "year": 1993
+  },
+  {
+   "title": "Ice Cream Love",
+   "artist": "Johnny Osbourne",
+   "year": 1980
+  },
+  {
+   "title": "Stand Tall",
+   "artist": "The Dirty Heads",
+   "year": 2007
+  },
+  {
+   "title": "Crazy Baldhead",
    "artist": "Bob Marley & The Wailers",
    "year": 1973
   },
@@ -769,109 +839,9 @@
    "year": 1996
   },
   {
-   "title": "Runaway",
-   "artist": "Los Pericos",
-   "year": 2017
-  },
-  {
-   "title": "Ice Cream Love",
-   "artist": "Johnny Osbourne",
-   "year": 1980
-  },
-  {
-   "title": "Food For Thought",
-   "artist": "UB40",
-   "year": 1980
-  },
-  {
-   "title": "I'll Be Here Awhile",
-   "artist": "311",
-   "year": 2001
-  },
-  {
-   "title": "Uptown Top Ranking",
-   "artist": "Althea & Donna",
-   "year": 1977
-  },
-  {
-   "title": "Crazy Baldhead",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1973
-  },
-  {
-   "title": "Natty Dread",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1974
-  },
-  {
-   "title": "Kinky Reggae",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1973
-  },
-  {
-   "title": "Games People Play",
-   "artist": "Inner Circle",
-   "year": 1994
-  },
-  {
-   "title": "Wonderful Life",
-   "artist": "Seeed",
-   "year": 2011
-  },
-  {
-   "title": "Stand Tall",
-   "artist": "The Dirty Heads",
-   "year": 2007
-  },
-  {
-   "title": "Who The Cap Fit",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1973
-  },
-  {
-   "title": "Dream Land",
-   "artist": "Bunny Wailer",
-   "year": 1976
-  },
-  {
-   "title": "Mr Bobby",
-   "artist": "Manu Chao",
-   "year": 1998
-  },
-  {
-   "title": "Close to You",
-   "artist": "Maxi Priest",
-   "year": 1990
-  },
-  {
    "title": "Bad Card",
    "artist": "Bob Marley & The Wailers",
    "year": 1980
-  },
-  {
-   "title": "I Shot The Sheriff",
-   "artist": "Eric Clapton",
-   "year": 1974
-  },
-  {
-   "title": "Stone Love",
-   "artist": "Pepper",
-   "year": 2002
-  },
-  {
-   "title": "Beach In Hawaii",
-   "artist": "Ziggy Marley",
-   "year": 2006
-  },
-  {
-   "title": "Na szczycie",
-   "artist": "GrubSon",
-   "year": 2009
-  },
-  {
-   "title": "More Justice",
-   "artist": "Damian Marley",
-   "year": 2005
   },
   {
    "title": "Money In My Pocket",
@@ -879,7 +849,102 @@
    "year": 1973
   },
   {
+   "title": "Desenho De Deus",
+   "artist": "Armandinho",
+   "year": 2004
+  },
+  {
+   "title": "Wonderful Life",
+   "artist": "Seeed",
+   "year": 2011
+  },
+  {
+   "title": "Food For Thought",
+   "artist": "UB40",
+   "year": 1980
+  },
+  {
+   "title": "Uptown Top Ranking",
+   "artist": "Althea & Donna",
+   "year": 1977
+  },
+  {
+   "title": "Stone Love",
+   "artist": "Pepper",
+   "year": 2002
+  },
+  {
+   "title": "I Can See Clearly Now",
+   "artist": "Johnny Nash",
+   "year": 1972
+  },
+  {
    "title": "Misty Morning",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1978
+  },
+  {
+   "title": "Sensee Party",
+   "artist": "Eek-a-Mouse",
+   "year": 1982
+  },
+  {
+   "title": "I'll Be Here Awhile",
+   "artist": "311",
+   "year": 2001
+  },
+  {
+   "title": "Wild World",
+   "artist": "Maxi Priest",
+   "year": 1987
+  },
+  {
+   "title": "Runaway",
+   "artist": "Los Pericos",
+   "year": 2017
+  },
+  {
+   "title": "I and I Survive",
+   "artist": "Bad Brains",
+   "year": 1982
+  },
+  {
+   "title": "Kinky Reggae",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1973
+  },
+  {
+   "title": "Na szczycie",
+   "artist": "GrubSon",
+   "year": 2009
+  },
+  {
+   "title": "Herbalist",
+   "artist": "Alborosie",
+   "year": 2006
+  },
+  {
+   "title": "Milk & Honey",
+   "artist": "Hollie Cook",
+   "year": 2011
+  },
+  {
+   "title": "Champion",
+   "artist": "Buju Banton",
+   "year": 1994
+  },
+  {
+   "title": "I Got You Babe",
+   "artist": "UB40",
+   "year": 1985
+  },
+  {
+   "title": "Close to You",
+   "artist": "Maxi Priest",
+   "year": 1990
+  },
+  {
+   "title": "Time Will Tell",
    "artist": "Bob Marley & The Wailers",
    "year": 1978
   },
@@ -889,49 +954,44 @@
    "year": 1984
   },
   {
+   "title": "Natty Dread",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1974
+  },
+  {
+   "title": "I Shot The Sheriff",
+   "artist": "Eric Clapton",
+   "year": 1974
+  },
+  {
+   "title": "Cherry Oh Baby",
+   "artist": "UB40",
+   "year": 1983
+  },
+  {
+   "title": "Zion Train",
+   "artist": "Bob Marley & The Wailers",
+   "year": 1980
+  },
+  {
+   "title": "Dream Land",
+   "artist": "Bunny Wailer",
+   "year": 1976
+  },
+  {
+   "title": "Ursinho De Dormir",
+   "artist": "Armandinho",
+   "year": 2002
+  },
+  {
    "title": "Hold Up",
    "artist": "Beyoncé",
    "year": 2016
   },
   {
-   "title": "Súplica Cearense",
-   "artist": "O Rappa",
-   "year": 2008
-  },
-  {
-   "title": "Iron Lion Zion",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1974
-  },
-  {
-   "title": "Milk & Honey",
-   "artist": "Hollie Cook",
-   "year": 2011
-  },
-  {
-   "title": "In The Summertime",
-   "artist": "Shaggy",
-   "year": 1995
-  },
-  {
-   "title": "Ding",
-   "artist": "Seeed",
-   "year": 2005
-  },
-  {
-   "title": "Too Experienced",
-   "artist": "Barrington Levy",
-   "year": 1990
-  },
-  {
-   "title": "Champion",
-   "artist": "Buju Banton",
-   "year": 1994
-  },
-  {
-   "title": "Slave Driver",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1973
+   "title": "Jah Jah Know",
+   "artist": "Groundation",
+   "year": 2003
   },
   {
    "title": "The Bed's Too Big Without You",
@@ -939,69 +999,9 @@
    "year": 1979
   },
   {
-   "title": "Time Will Tell",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1978
-  },
-  {
-   "title": "Under Mi Sensi",
-   "artist": "Barrington Levy",
-   "year": 1984
-  },
-  {
-   "title": "Gimme the Light",
-   "artist": "Sean Paul",
-   "year": 2001
-  },
-  {
-   "title": "Herbalist",
-   "artist": "Alborosie",
-   "year": 2006
-  },
-  {
    "title": "No Cocaine",
    "artist": "Slightly Stoopid",
    "year": 2008
-  },
-  {
-   "title": "Officer",
-   "artist": "Slightly Stoopid",
-   "year": 2003
-  },
-  {
-   "title": "Like Glue",
-   "artist": "Sean Paul",
-   "year": 2001
-  },
-  {
-   "title": "King Without a Crown",
-   "artist": "Matisyahu",
-   "year": 2004
-  },
-  {
-   "title": "Sinsemilla",
-   "artist": "Black Uhuru",
-   "year": 1980
-  },
-  {
-   "title": "Roller Skates",
-   "artist": "Steel Pulse",
-   "year": 1984
-  },
-  {
-   "title": "Ambush In The Night",
-   "artist": "Bob Marley & The Wailers",
-   "year": 1979
-  },
-  {
-   "title": "I Got You Babe",
-   "artist": "UB40",
-   "year": 1985
-  },
-  {
-   "title": "Ursinho De Dormir",
-   "artist": "Armandinho",
-   "year": 2002
   }
  ]
 }

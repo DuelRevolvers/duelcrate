@@ -1,7 +1,7 @@
 {
  "name": "Hard Rock",
  "tag": "hard rock",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Highway to Hell",
@@ -12,6 +12,11 @@
    "title": "Thunderstruck",
    "artist": "AC/DC",
    "year": 1990
+  },
+  {
+   "title": "November Rain",
+   "artist": "Guns N' Roses",
+   "year": 1986
   },
   {
    "title": "Sweet Child o' Mine",
@@ -29,14 +34,14 @@
    "year": 1979
   },
   {
-   "title": "November Rain",
-   "artist": "Guns N' Roses",
-   "year": 1986
-  },
-  {
    "title": "Kickstart My Heart",
    "artist": "Mötley Crüe",
    "year": 1982
+  },
+  {
+   "title": "T.N.T.",
+   "artist": "AC/DC",
+   "year": 1976
   },
   {
    "title": "A Little Piece of Heaven",
@@ -49,9 +54,9 @@
    "year": 2002
   },
   {
-   "title": "T.N.T.",
+   "title": "You Shook Me All Night Long",
    "artist": "AC/DC",
-   "year": 1976
+   "year": 1980
   },
   {
    "title": "Paradise City",
@@ -64,14 +69,19 @@
    "year": 2010
   },
   {
-   "title": "Hells Bells",
-   "artist": "AC/DC",
-   "year": 1980
-  },
-  {
    "title": "Don't Cry (Original)",
    "artist": "Guns N' Roses",
    "year": 1991
+  },
+  {
+   "title": "Dirty Deeds Done Dirt Cheap",
+   "artist": "AC/DC",
+   "year": 1976
+  },
+  {
+   "title": "Hells Bells",
+   "artist": "AC/DC",
+   "year": 1980
   },
   {
    "title": "So Far Away",
@@ -79,24 +89,14 @@
    "year": 2010
   },
   {
-   "title": "Knockin' on Heaven's Door",
-   "artist": "Guns N' Roses",
-   "year": 1988
-  },
-  {
-   "title": "Almost Easy",
-   "artist": "Avenged Sevenfold",
-   "year": 2007
-  },
-  {
-   "title": "Animal I Have Become",
-   "artist": "Three Days Grace",
-   "year": 2006
-  },
-  {
    "title": "Click Click Boom",
    "artist": "Saliva",
    "year": 2000
+  },
+  {
+   "title": "Knockin' on Heaven's Door",
+   "artist": "Guns N' Roses",
+   "year": 1988
   },
   {
    "title": "No More Tears",
@@ -104,9 +104,19 @@
    "year": 1991
   },
   {
-   "title": "Mother",
-   "artist": "Danzig",
-   "year": 1988
+   "title": "Animal I Have Become",
+   "artist": "Three Days Grace",
+   "year": 2006
+  },
+  {
+   "title": "Almost Easy",
+   "artist": "Avenged Sevenfold",
+   "year": 2007
+  },
+  {
+   "title": "Shoot to Thrill",
+   "artist": "AC/DC",
+   "year": 1980
   },
   {
    "title": "Crazy Train",
@@ -114,9 +124,14 @@
    "year": 1980
   },
   {
-   "title": "Poison",
-   "artist": "Alice Cooper",
-   "year": 1989
+   "title": "In The End",
+   "artist": "Black Veil Brides",
+   "year": 2012
+  },
+  {
+   "title": "Mother",
+   "artist": "Danzig",
+   "year": 1988
   },
   {
    "title": "The Red",
@@ -129,24 +144,14 @@
    "year": 2007
   },
   {
-   "title": "Shoot to Thrill",
-   "artist": "AC/DC",
-   "year": 1980
+   "title": "Estranged",
+   "artist": "Guns N' Roses",
+   "year": 1991
   },
   {
-   "title": "In The End",
-   "artist": "Black Veil Brides",
-   "year": 2012
-  },
-  {
-   "title": "Send the Pain Below",
-   "artist": "Chevelle",
-   "year": 2002
-  },
-  {
-   "title": "Still Loving You",
-   "artist": "Scorpions",
-   "year": 1984
+   "title": "You Could Be Mine",
+   "artist": "Guns N' Roses",
+   "year": 1991
   },
   {
    "title": "Ace of Spades",
@@ -154,9 +159,19 @@
    "year": 1980
   },
   {
-   "title": "Photograph",
-   "artist": "Def Leppard",
-   "year": 1983
+   "title": "Still Loving You",
+   "artist": "Scorpions",
+   "year": 1984
+  },
+  {
+   "title": "Send the Pain Below",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "Poison",
+   "artist": "Alice Cooper",
+   "year": 1989
   },
   {
    "title": "I Hate Everything About You",
@@ -164,9 +179,9 @@
    "year": 2003
   },
   {
-   "title": "You Could Be Mine",
-   "artist": "Guns N' Roses",
-   "year": 1991
+   "title": "Seize the Day",
+   "artist": "Avenged Sevenfold",
+   "year": 2005
   },
   {
    "title": "Metalingus",
@@ -179,9 +194,9 @@
    "year": 2002
   },
   {
-   "title": "Estranged",
-   "artist": "Guns N' Roses",
-   "year": 1991
+   "title": "Photograph",
+   "artist": "Def Leppard",
+   "year": 1983
   },
   {
    "title": "Nightrain",
@@ -189,14 +204,9 @@
    "year": 1987
   },
   {
-   "title": "Feed My Frankenstein",
-   "artist": "Alice Cooper",
-   "year": 1991
-  },
-  {
-   "title": "Seize the Day",
-   "artist": "Avenged Sevenfold",
-   "year": 2005
+   "title": "Sound of Madness",
+   "artist": "Shinedown",
+   "year": 2008
   },
   {
    "title": "It's My Life",
@@ -204,24 +214,9 @@
    "year": 1993
   },
   {
-   "title": "No One Like You",
-   "artist": "Scorpions",
-   "year": 1981
-  },
-  {
-   "title": "Burn It To The Ground",
-   "artist": "Nickelback",
-   "year": 2008
-  },
-  {
-   "title": "Closure",
-   "artist": "Chevelle",
-   "year": 2002
-  },
-  {
-   "title": "Sound of Madness",
-   "artist": "Shinedown",
-   "year": 2008
+   "title": "Mr. Brownstone",
+   "artist": "Guns N' Roses",
+   "year": 1987
   },
   {
    "title": "Hail to the King",
@@ -229,9 +224,19 @@
    "year": 2013
   },
   {
-   "title": "Mr. Brownstone",
-   "artist": "Guns N' Roses",
-   "year": 1987
+   "title": "No One Like You",
+   "artist": "Scorpions",
+   "year": 1981
+  },
+  {
+   "title": "Closure",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "Detroit Rock City",
+   "artist": "Kiss",
+   "year": 1980
   },
   {
    "title": "Civil War",
@@ -244,9 +249,9 @@
    "year": 1989
   },
   {
-   "title": "Detroit Rock City",
-   "artist": "Kiss",
-   "year": 1980
+   "title": "This I Love",
+   "artist": "Guns N' Roses",
+   "year": 2008
   },
   {
    "title": "Rock You Like a Hurricane",
@@ -254,29 +259,14 @@
    "year": 1984
   },
   {
-   "title": "I'm So Sick",
-   "artist": "Flyleaf",
-   "year": 2005
-  },
-  {
-   "title": "This I Love",
-   "artist": "Guns N' Roses",
+   "title": "Burn It To The Ground",
+   "artist": "Nickelback",
    "year": 2008
   },
   {
-   "title": "18 and Life",
-   "artist": "Skid Row",
-   "year": 1989
-  },
-  {
-   "title": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
-   "artist": "AC/DC",
-   "year": 1975
-  },
-  {
-   "title": "Rats",
-   "artist": "Ghost",
-   "year": 2018
+   "title": "I'm So Sick",
+   "artist": "Flyleaf",
+   "year": 2005
   },
   {
    "title": "We're Not Gonna Take It",
@@ -284,34 +274,19 @@
    "year": 1984
   },
   {
-   "title": "Live and Let Die",
+   "title": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
+   "artist": "AC/DC",
+   "year": 1975
+  },
+  {
+   "title": "18 and Life",
+   "artist": "Skid Row",
+   "year": 1989
+  },
+  {
+   "title": "Rocket Queen",
    "artist": "Guns N' Roses",
-   "year": 1991
-  },
-  {
-   "title": "Family System",
-   "artist": "Chevelle",
-   "year": 2002
-  },
-  {
-   "title": "Girls, Girls, Girls",
-   "artist": "Mötley Crüe",
-   "year": 1987
-  },
-  {
-   "title": "Love Bites (So Do I)",
-   "artist": "Halestorm",
-   "year": 2012
-  },
-  {
-   "title": "It's So Easy",
-   "artist": "Guns N' Roses",
-   "year": 1987
-  },
-  {
-   "title": "I Miss the Misery",
-   "artist": "Halestorm",
-   "year": 2012
+   "year": 1986
   },
   {
    "title": "I'm Eighteen",
@@ -319,7 +294,82 @@
    "year": 1970
   },
   {
+   "title": "Live and Let Die",
+   "artist": "Guns N' Roses",
+   "year": 1991
+  },
+  {
+   "title": "It's So Easy",
+   "artist": "Guns N' Roses",
+   "year": 1987
+  },
+  {
+   "title": "Girls, Girls, Girls",
+   "artist": "Mötley Crüe",
+   "year": 1987
+  },
+  {
+   "title": "Rats",
+   "artist": "Ghost",
+   "year": 2018
+  },
+  {
+   "title": "I Miss the Misery",
+   "artist": "Halestorm",
+   "year": 2012
+  },
+  {
    "title": "Nightmare",
+   "artist": "Avenged Sevenfold",
+   "year": 2010
+  },
+  {
+   "title": "Love Bites (So Do I)",
+   "artist": "Halestorm",
+   "year": 2012
+  },
+  {
+   "title": "You Give Love a Bad Name",
+   "artist": "Bon Jovi",
+   "year": 1986
+  },
+  {
+   "title": "Bat Country",
+   "artist": "Avenged Sevenfold",
+   "year": 2005
+  },
+  {
+   "title": "Family System",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "Always Somewhere",
+   "artist": "Scorpions",
+   "year": 1978
+  },
+  {
+   "title": "Then Came the Last Days of May",
+   "artist": "Blue Öyster Cult",
+   "year": 1972
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi",
+   "year": 1986
+  },
+  {
+   "title": "Bleed the Freak",
+   "artist": "Alice in Chains",
+   "year": 1989
+  },
+  {
+   "title": "Man in the Box",
+   "artist": "Alice in Chains",
+   "year": 1990
+  },
+  {
+   "title": "Danger Line",
    "artist": "Avenged Sevenfold",
    "year": 2010
   },
@@ -329,59 +379,9 @@
    "year": 1982
   },
   {
-   "title": "Bat Country",
-   "artist": "Avenged Sevenfold",
-   "year": 2005
-  },
-  {
-   "title": "You Give Love a Bad Name",
-   "artist": "Bon Jovi",
-   "year": 1986
-  },
-  {
-   "title": "Danger Line",
-   "artist": "Avenged Sevenfold",
-   "year": 2010
-  },
-  {
-   "title": "Show Me How To Live",
-   "artist": "Audioslave",
-   "year": 2002
-  },
-  {
-   "title": "Livin' on a Prayer",
-   "artist": "Bon Jovi",
-   "year": 1986
-  },
-  {
-   "title": "Man in the Box",
-   "artist": "Alice in Chains",
-   "year": 1990
-  },
-  {
-   "title": "Saferwaters",
-   "artist": "Chevelle",
-   "year": 2007
-  },
-  {
-   "title": "Bleed the Freak",
-   "artist": "Alice in Chains",
-   "year": 1989
-  },
-  {
-   "title": "Something In Your Mouth",
-   "artist": "Nickelback",
-   "year": 2008
-  },
-  {
-   "title": "Dance Macabre",
-   "artist": "Ghost",
-   "year": 2018
-  },
-  {
-   "title": "Slither",
-   "artist": "Velvet Revolver",
-   "year": 2004
+   "title": "Monster",
+   "artist": "Skillet",
+   "year": 2009
   },
   {
    "title": "Dream On",
@@ -389,14 +389,14 @@
    "year": 1973
   },
   {
-   "title": "Monster",
-   "artist": "Skillet",
-   "year": 2009
+   "title": "Patience",
+   "artist": "Guns N' Roses",
+   "year": 1988
   },
   {
-   "title": "Always Somewhere",
-   "artist": "Scorpions",
-   "year": 1978
+   "title": "Show Me How To Live",
+   "artist": "Audioslave",
+   "year": 2002
   },
   {
    "title": "96 Quite Bitter Beings",
@@ -404,14 +404,9 @@
    "year": 1999
   },
   {
-   "title": "Voodoo",
-   "artist": "Godsmack",
-   "year": 1998
-  },
-  {
-   "title": "Then Came the Last Days of May",
-   "artist": "Blue Öyster Cult",
-   "year": 1972
+   "title": "Girl on the Moon",
+   "artist": "Foreigner",
+   "year": 1981
   },
   {
    "title": "Dead End Friends",
@@ -419,9 +414,9 @@
    "year": 2009
   },
   {
-   "title": "Go With the Flow",
-   "artist": "Queens of the Stone Age",
-   "year": 2002
+   "title": "Saferwaters",
+   "artist": "Chevelle",
+   "year": 2007
   },
   {
    "title": "Brompton Cocktail",
@@ -429,9 +424,9 @@
    "year": 2007
   },
   {
-   "title": "If You Want Blood (You've Got It)",
-   "artist": "AC/DC",
-   "year": 1976
+   "title": "Slither",
+   "artist": "Velvet Revolver",
+   "year": 2004
   },
   {
    "title": "Stargazer",
@@ -439,29 +434,29 @@
    "year": 1976
   },
   {
+   "title": "Dance Macabre",
+   "artist": "Ghost",
+   "year": 2018
+  },
+  {
+   "title": "Heaven's On Fire",
+   "artist": "Kiss",
+   "year": 1984
+  },
+  {
    "title": "Joker and the Thief",
    "artist": "Wolfmother",
    "year": 2005
   },
   {
-   "title": "Patience",
-   "artist": "Guns N' Roses",
-   "year": 1988
-  },
-  {
-   "title": "Cum on Feel the Noize",
-   "artist": "Quiet Riot",
-   "year": 1983
-  },
-  {
-   "title": "Grab Thy Hand",
-   "artist": "Chevelle",
+   "title": "Go With the Flow",
+   "artist": "Queens of the Stone Age",
    "year": 2002
   },
   {
-   "title": "Bodies",
-   "artist": "Drowning Pool",
-   "year": 2000
+   "title": "Voodoo",
+   "artist": "Godsmack",
+   "year": 1998
   },
   {
    "title": "Don't Fake This",
@@ -469,14 +464,14 @@
    "year": 2002
   },
   {
-   "title": "Dancing Dead",
-   "artist": "Avenged Sevenfold",
-   "year": 2008
-  },
-  {
    "title": "I Wanna Rock",
    "artist": "Twisted Sister",
    "year": 1984
+  },
+  {
+   "title": "Cum on Feel the Noize",
+   "artist": "Quiet Riot",
+   "year": 1983
   },
   {
    "title": "For Those About to Rock (We Salute You)",
@@ -484,59 +479,9 @@
    "year": 1981
   },
   {
-   "title": "Afterlife",
-   "artist": "Avenged Sevenfold",
-   "year": 2007
-  },
-  {
-   "title": "(Don't Fear) The Reaper",
-   "artist": "Blue Öyster Cult",
-   "year": 1976
-  },
-  {
-   "title": "Awake",
-   "artist": "Godsmack",
-   "year": 2000
-  },
-  {
-   "title": "Mama, I'm Coming Home",
-   "artist": "Ozzy Osbourne",
-   "year": 1991
-  },
-  {
-   "title": "Face to the Floor",
-   "artist": "Chevelle",
-   "year": 2011
-  },
-  {
-   "title": "Mr. Crowley",
-   "artist": "Ozzy Osbourne",
-   "year": 1980
-  },
-  {
    "title": "Runnin' Wild",
    "artist": "Airbourne",
    "year": 2007
-  },
-  {
-   "title": "Admirável Chip Novo",
-   "artist": "Pitty",
-   "year": 2003
-  },
-  {
-   "title": "No One Knows",
-   "artist": "Queens of the Stone Age",
-   "year": 2002
-  },
-  {
-   "title": "Down With the Sickness",
-   "artist": "Disturbed",
-   "year": 1998
-  },
-  {
-   "title": "Home Sweet Home",
-   "artist": "Mötley Crüe",
-   "year": 1985
   },
   {
    "title": "Crazy Bitch",
@@ -544,19 +489,119 @@
    "year": 2006
   },
   {
+   "title": "Afterlife",
+   "artist": "Avenged Sevenfold",
+   "year": 2007
+  },
+  {
+   "title": "Bodies",
+   "artist": "Drowning Pool",
+   "year": 2000
+  },
+  {
    "title": "Whole Lotta Rosie",
    "artist": "AC/DC",
    "year": 1977
   },
   {
-   "title": "Bark at the Moon",
+   "title": "Home Sweet Home",
+   "artist": "Mötley Crüe",
+   "year": 1985
+  },
+  {
+   "title": "Grab Thy Hand",
+   "artist": "Chevelle",
+   "year": 2002
+  },
+  {
+   "title": "Something In Your Mouth",
+   "artist": "Nickelback",
+   "year": 2008
+  },
+  {
+   "title": "Mama, I'm Coming Home",
    "artist": "Ozzy Osbourne",
+   "year": 1991
+  },
+  {
+   "title": "Down With the Sickness",
+   "artist": "Disturbed",
+   "year": 1998
+  },
+  {
+   "title": "No One Knows",
+   "artist": "Queens of the Stone Age",
+   "year": 2002
+  },
+  {
+   "title": "Face to the Floor",
+   "artist": "Chevelle",
+   "year": 2011
+  },
+  {
+   "title": "If You Want Blood (You've Got It)",
+   "artist": "AC/DC",
+   "year": 1976
+  },
+  {
+   "title": "Dancing Dead",
+   "artist": "Avenged Sevenfold",
+   "year": 2008
+  },
+  {
+   "title": "Rainbow in the Dark",
+   "artist": "Dio",
    "year": 1983
   },
   {
-   "title": "Heaven's On Fire",
-   "artist": "Kiss",
-   "year": 1984
+   "title": "Holy Diver",
+   "artist": "Dio",
+   "year": 1983
+  },
+  {
+   "title": "Absolute Zero",
+   "artist": "Stone Sour",
+   "year": 2012
+  },
+  {
+   "title": "Awake",
+   "artist": "Godsmack",
+   "year": 2000
+  },
+  {
+   "title": "You Think I Ain't Worth a Dollar, but I Feel Like a Millionaire",
+   "artist": "Queens of the Stone Age",
+   "year": 2002
+  },
+  {
+   "title": "Looks That Kill",
+   "artist": "Mötley Crüe",
+   "year": 1982
+  },
+  {
+   "title": "Catch the Rainbow",
+   "artist": "Rainbow",
+   "year": 1975
+  },
+  {
+   "title": "Mr. Crowley",
+   "artist": "Ozzy Osbourne",
+   "year": 1980
+  },
+  {
+   "title": "(Don't Fear) The Reaper",
+   "artist": "Blue Öyster Cult",
+   "year": 1976
+  },
+  {
+   "title": "How You Remind Me",
+   "artist": "Nickelback",
+   "year": 2000
+  },
+  {
+   "title": "Girls Got Rhythm",
+   "artist": "AC/DC",
+   "year": 1979
   },
   {
    "title": "Unbound (The Wild Ride)",
@@ -569,49 +614,9 @@
    "year": 1977
   },
   {
-   "title": "Rainbow in the Dark",
-   "artist": "Dio",
-   "year": 1983
-  },
-  {
-   "title": "Touch Too Much",
-   "artist": "AC/DC",
-   "year": 1976
-  },
-  {
-   "title": "How You Remind Me",
-   "artist": "Nickelback",
-   "year": 2000
-  },
-  {
-   "title": "Holy Diver",
-   "artist": "Dio",
-   "year": 1983
-  },
-  {
-   "title": "You Think I Ain't Worth a Dollar, but I Feel Like a Millionaire",
-   "artist": "Queens of the Stone Age",
-   "year": 2002
-  },
-  {
-   "title": "Home",
-   "artist": "Three Days Grace",
-   "year": 2003
-  },
-  {
-   "title": "Catch the Rainbow",
+   "title": "Man on the Silver Mountain",
    "artist": "Rainbow",
    "year": 1975
-  },
-  {
-   "title": "Girls Got Rhythm",
-   "artist": "AC/DC",
-   "year": 1979
-  },
-  {
-   "title": "Looks That Kill",
-   "artist": "Mötley Crüe",
-   "year": 1982
   },
   {
    "title": "Runaway",
@@ -619,29 +624,19 @@
    "year": 1984
   },
   {
+   "title": "Touch Too Much",
+   "artist": "AC/DC",
+   "year": 1976
+  },
+  {
+   "title": "Feed My Frankenstein",
+   "artist": "Alice Cooper",
+   "year": 1991
+  },
+  {
    "title": "Wild Side",
    "artist": "Mötley Crüe",
    "year": 1987
-  },
-  {
-   "title": "Man on the Silver Mountain",
-   "artist": "Rainbow",
-   "year": 1975
-  },
-  {
-   "title": "Absolute Zero",
-   "artist": "Stone Sour",
-   "year": 2012
-  },
-  {
-   "title": "Live Wire",
-   "artist": "Mötley Crüe",
-   "year": 1981
-  },
-  {
-   "title": "Blackbird",
-   "artist": "Alter Bridge",
-   "year": 2007
   },
   {
    "title": "Youth Gone Wild",
@@ -649,44 +644,9 @@
    "year": 1989
   },
   {
-   "title": "Moneytalks",
-   "artist": "AC/DC",
-   "year": 1990
-  },
-  {
-   "title": "Lost",
-   "artist": "Avenged Sevenfold",
+   "title": "Blackbird",
+   "artist": "Alter Bridge",
    "year": 2007
-  },
-  {
-   "title": "Girl on the Moon",
-   "artist": "Foreigner",
-   "year": 1981
-  },
-  {
-   "title": "You're Going Down",
-   "artist": "Sick Puppies",
-   "year": 2009
-  },
-  {
-   "title": "Vitamin R (Leading Us Along)",
-   "artist": "Chevelle",
-   "year": 2004
-  },
-  {
-   "title": "Moon Baby",
-   "artist": "Godsmack",
-   "year": 1997
-  },
-  {
-   "title": "Whatever",
-   "artist": "Godsmack",
-   "year": 1996
-  },
-  {
-   "title": "We Die Young",
-   "artist": "Alice in Chains",
-   "year": 1989
   },
   {
    "title": "In a Darkened Room",
@@ -694,39 +654,14 @@
    "year": 1991
   },
   {
-   "title": "Always",
-   "artist": "Saliva",
-   "year": 2002
+   "title": "Moneytalks",
+   "artist": "AC/DC",
+   "year": 1990
   },
   {
-   "title": "Shot in the Dark",
-   "artist": "Ozzy Osbourne",
-   "year": 1986
-  },
-  {
-   "title": "Riot",
-   "artist": "Three Days Grace",
-   "year": 2006
-  },
-  {
-   "title": "Out ta Get Me",
-   "artist": "Guns N' Roses",
-   "year": 1987
-  },
-  {
-   "title": "Sleep Apnea",
-   "artist": "Chevelle",
+   "title": "You're Going Down",
+   "artist": "Sick Puppies",
    "year": 2009
-  },
-  {
-   "title": "Critical Acclaim",
-   "artist": "Avenged Sevenfold",
-   "year": 2007
-  },
-  {
-   "title": "Round and Round",
-   "artist": "Ratt",
-   "year": 1984
   },
   {
    "title": "No One Loves Me & Neither Do I",
@@ -734,49 +669,24 @@
    "year": 2009
   },
   {
-   "title": "Welcome to the Family",
-   "artist": "Avenged Sevenfold",
-   "year": 2010
+   "title": "We Die Young",
+   "artist": "Alice in Chains",
+   "year": 1989
   },
   {
-   "title": "Jars",
+   "title": "Live Wire",
+   "artist": "Mötley Crüe",
+   "year": 1981
+  },
+  {
+   "title": "Vitamin R (Leading Us Along)",
    "artist": "Chevelle",
-   "year": 2009
-  },
-  {
-   "title": "School's Out",
-   "artist": "Alice Cooper",
-   "year": 1972
-  },
-  {
-   "title": "Keep Away",
-   "artist": "Godsmack",
-   "year": 1997
-  },
-  {
-   "title": "Song For The Dead",
-   "artist": "Queens of the Stone Age",
-   "year": 2002
-  },
-  {
-   "title": "Pain",
-   "artist": "Three Days Grace",
-   "year": 2006
-  },
-  {
-   "title": "Perfect Strangers",
-   "artist": "Deep Purple",
-   "year": 1984
-  },
-  {
-   "title": "Since You Been Gone",
-   "artist": "Rainbow",
-   "year": 1979
-  },
-  {
-   "title": "Woman",
-   "artist": "Wolfmother",
    "year": 2004
+  },
+  {
+   "title": "Lost",
+   "artist": "Avenged Sevenfold",
+   "year": 2007
   },
   {
    "title": "Love Gun",
@@ -784,29 +694,44 @@
    "year": 1977
   },
   {
-   "title": "Too Young to Fall in Love",
-   "artist": "Mötley Crüe",
+   "title": "Riot",
+   "artist": "Three Days Grace",
+   "year": 2006
+  },
+  {
+   "title": "Always",
+   "artist": "Saliva",
+   "year": 2002
+  },
+  {
+   "title": "Sleep Apnea",
+   "artist": "Chevelle",
+   "year": 2009
+  },
+  {
+   "title": "Whatever",
+   "artist": "Godsmack",
+   "year": 1996
+  },
+  {
+   "title": "Shot in the Dark",
+   "artist": "Ozzy Osbourne",
+   "year": 1986
+  },
+  {
+   "title": "Admirável Chip Novo",
+   "artist": "Pitty",
+   "year": 2003
+  },
+  {
+   "title": "Bark at the Moon",
+   "artist": "Ozzy Osbourne",
    "year": 1983
   },
   {
-   "title": "Highway Star",
-   "artist": "Deep Purple",
-   "year": 1972
-  },
-  {
-   "title": "Rock N Roll Train",
-   "artist": "AC/DC",
-   "year": 2008
-  },
-  {
-   "title": "Dude (Looks Like a Lady)",
-   "artist": "Aerosmith",
-   "year": 1987
-  },
-  {
-   "title": "Stricken",
-   "artist": "Disturbed",
-   "year": 2005
+   "title": "Too Young to Fall in Love",
+   "artist": "Mötley Crüe",
+   "year": 1983
   },
   {
    "title": "Lick It Up",
@@ -814,14 +739,49 @@
    "year": 1984
   },
   {
-   "title": "I Get Off",
-   "artist": "Halestorm",
+   "title": "Pain",
+   "artist": "Three Days Grace",
+   "year": 2006
+  },
+  {
+   "title": "Round and Round",
+   "artist": "Ratt",
+   "year": 1984
+  },
+  {
+   "title": "14 Years",
+   "artist": "Guns N' Roses",
+   "year": 1991
+  },
+  {
+   "title": "Highway Star",
+   "artist": "Deep Purple",
+   "year": 1972
+  },
+  {
+   "title": "Out ta Get Me",
+   "artist": "Guns N' Roses",
+   "year": 1987
+  },
+  {
+   "title": "Home",
+   "artist": "Three Days Grace",
+   "year": 2003
+  },
+  {
+   "title": "Jars",
+   "artist": "Chevelle",
    "year": 2009
   },
   {
-   "title": "You're Crazy",
-   "artist": "Guns N' Roses",
-   "year": 1986
+   "title": "Perfect Strangers",
+   "artist": "Deep Purple",
+   "year": 1984
+  },
+  {
+   "title": "Critical Acclaim",
+   "artist": "Avenged Sevenfold",
+   "year": 2007
   },
   {
    "title": "Life Is Beautiful",
@@ -829,9 +789,59 @@
    "year": 2007
   },
   {
-   "title": "Wonder What's Next",
-   "artist": "Chevelle",
+   "title": "Moon Baby",
+   "artist": "Godsmack",
+   "year": 1997
+  },
+  {
+   "title": "Stricken",
+   "artist": "Disturbed",
+   "year": 2005
+  },
+  {
+   "title": "Woman",
+   "artist": "Wolfmother",
+   "year": 2004
+  },
+  {
+   "title": "Since You Been Gone",
+   "artist": "Rainbow",
+   "year": 1979
+  },
+  {
+   "title": "Dust n' Bones",
+   "artist": "Guns N' Roses",
+   "year": 1991
+  },
+  {
+   "title": "Welcome to the Family",
+   "artist": "Avenged Sevenfold",
+   "year": 2010
+  },
+  {
+   "title": "Song For The Dead",
+   "artist": "Queens of the Stone Age",
    "year": 2002
+  },
+  {
+   "title": "Rock N Roll Train",
+   "artist": "AC/DC",
+   "year": 2008
+  },
+  {
+   "title": "School's Out",
+   "artist": "Alice Cooper",
+   "year": 1972
+  },
+  {
+   "title": "Better",
+   "artist": "Guns N' Roses",
+   "year": 2006
+  },
+  {
+   "title": "Never Too Late",
+   "artist": "Three Days Grace",
+   "year": 2006
   },
   {
    "title": "Rock of Ages",
@@ -839,9 +849,24 @@
    "year": 1983
   },
   {
-   "title": "Never Too Late",
-   "artist": "Three Days Grace",
-   "year": 2006
+   "title": "Dude (Looks Like a Lady)",
+   "artist": "Aerosmith",
+   "year": 1987
+  },
+  {
+   "title": "She's Gone",
+   "artist": "Steelheart",
+   "year": 1990
+  },
+  {
+   "title": "Shot Down in Flames",
+   "artist": "AC/DC",
+   "year": 1979
+  },
+  {
+   "title": "I Remember You",
+   "artist": "Skid Row",
+   "year": 1989
   },
   {
    "title": "Godzilla",
@@ -854,139 +879,14 @@
    "year": 1987
   },
   {
-   "title": "The Clincher",
+   "title": "Keep Away",
+   "artist": "Godsmack",
+   "year": 1997
+  },
+  {
+   "title": "Wonder What's Next",
    "artist": "Chevelle",
-   "year": 2004
-  },
-  {
-   "title": "It Ain't Like That",
-   "artist": "Alice in Chains",
-   "year": 1990
-  },
-  {
-   "title": "Rock and Roll Ain't Noise Pollution",
-   "artist": "AC/DC",
-   "year": 1980
-  },
-  {
-   "title": "She's Gone",
-   "artist": "Steelheart",
-   "year": 1990
-  },
-  {
-   "title": "High Voltage",
-   "artist": "AC/DC",
-   "year": 1975
-  },
-  {
-   "title": "Ready To Die",
-   "artist": "Andrew W.K.",
-   "year": 2001
-  },
-  {
-   "title": "Smoke on the Water",
-   "artist": "Deep Purple",
-   "year": 1972
-  },
-  {
-   "title": "Animal",
-   "artist": "Def Leppard",
-   "year": 1987
-  },
-  {
-   "title": "Call Me Little Sunshine",
-   "artist": "Ghost",
-   "year": 2022
-  },
-  {
-   "title": "No More Mr. Nice Guy",
-   "artist": "Alice Cooper",
-   "year": 1973
-  },
-  {
-   "title": "Iron Man",
-   "artist": "Black Sabbath",
-   "year": 1971
-  },
-  {
-   "title": "Too Late for Love",
-   "artist": "Def Leppard",
-   "year": 1983
-  },
-  {
-   "title": "Mz. Hyde",
-   "artist": "Halestorm",
-   "year": 2012
-  },
-  {
-   "title": "Better",
-   "artist": "Guns N' Roses",
-   "year": 2006
-  },
-  {
-   "title": "14 Years",
-   "artist": "Guns N' Roses",
-   "year": 1991
-  },
-  {
-   "title": "I Remember You",
-   "artist": "Skid Row",
-   "year": 1989
-  },
-  {
-   "title": "Hellraiser",
-   "artist": "Ozzy Osbourne",
-   "year": 1991
-  },
-  {
-   "title": "Heaven and Hell",
-   "artist": "Black Sabbath",
-   "year": 1980
-  },
-  {
-   "title": "Walk All Over You",
-   "artist": "AC/DC",
-   "year": 1979
-  },
-  {
-   "title": "Wind of Change",
-   "artist": "Scorpions",
-   "year": 1990
-  },
-  {
-   "title": "Have a Drink on Me",
-   "artist": "AC/DC",
-   "year": 1980
-  },
-  {
-   "title": "Think About You",
-   "artist": "Guns N' Roses",
-   "year": 1985
-  },
-  {
-   "title": "Shot Down in Flames",
-   "artist": "AC/DC",
-   "year": 1979
-  },
-  {
-   "title": "Runnin' With the Devil",
-   "artist": "Van Halen",
-   "year": 1978
-  },
-  {
-   "title": "The Final Countdown",
-   "artist": "Europe",
-   "year": 1986
-  },
-  {
-   "title": "He's Back (The Man Behind the Mask)",
-   "artist": "Alice Cooper",
-   "year": 1986
-  },
-  {
-   "title": "Who Made Who",
-   "artist": "AC/DC",
-   "year": 1986
+   "year": 2002
   },
   {
    "title": "Fly From the Inside",
@@ -994,14 +894,114 @@
    "year": 2003
   },
   {
-   "title": "Bad Girlfriend",
-   "artist": "Theory of a Deadman",
-   "year": 2008
+   "title": "I Get Off",
+   "artist": "Halestorm",
+   "year": 2009
   },
   {
-   "title": "Scream",
-   "artist": "Avenged Sevenfold",
-   "year": 2007
+   "title": "Missing",
+   "artist": "Flyleaf",
+   "year": 2009
+  },
+  {
+   "title": "Animal",
+   "artist": "Def Leppard",
+   "year": 1987
+  },
+  {
+   "title": "You're Crazy",
+   "artist": "Guns N' Roses",
+   "year": 1986
+  },
+  {
+   "title": "Have a Drink on Me",
+   "artist": "AC/DC",
+   "year": 1980
+  },
+  {
+   "title": "Ready To Die",
+   "artist": "Andrew W.K.",
+   "year": 2001
+  },
+  {
+   "title": "Since I Don't Have You",
+   "artist": "Guns N' Roses",
+   "year": 1993
+  },
+  {
+   "title": "It Ain't Like That",
+   "artist": "Alice in Chains",
+   "year": 1990
+  },
+  {
+   "title": "Hellraiser",
+   "artist": "Ozzy Osbourne",
+   "year": 1991
+  },
+  {
+   "title": "Smoke on the Water",
+   "artist": "Deep Purple",
+   "year": 1972
+  },
+  {
+   "title": "Walk All Over You",
+   "artist": "AC/DC",
+   "year": 1979
+  },
+  {
+   "title": "Rock and Roll Ain't Noise Pollution",
+   "artist": "AC/DC",
+   "year": 1980
+  },
+  {
+   "title": "Yesterdays",
+   "artist": "Guns N' Roses",
+   "year": 1991
+  },
+  {
+   "title": "The Clincher",
+   "artist": "Chevelle",
+   "year": 2004
+  },
+  {
+   "title": "The Final Countdown",
+   "artist": "Europe",
+   "year": 1986
+  },
+  {
+   "title": "Think About You",
+   "artist": "Guns N' Roses",
+   "year": 1985
+  },
+  {
+   "title": "What Do You Do for Money Honey",
+   "artist": "AC/DC",
+   "year": 1980
+  },
+  {
+   "title": "Wind of Change",
+   "artist": "Scorpions",
+   "year": 1990
+  },
+  {
+   "title": "No More Mr. Nice Guy",
+   "artist": "Alice Cooper",
+   "year": 1973
+  },
+  {
+   "title": "Bad Obsession",
+   "artist": "Guns N' Roses",
+   "year": 1990
+  },
+  {
+   "title": "Double Talkin' Jive",
+   "artist": "Guns N' Roses",
+   "year": 1991
+  },
+  {
+   "title": "Call Me Little Sunshine",
+   "artist": "Ghost",
+   "year": 2022
   }
  ]
 }

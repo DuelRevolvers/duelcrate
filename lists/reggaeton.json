@@ -1,7 +1,7 @@
 {
  "name": "Reggaeton",
  "tag": "reggaeton",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Rakata",
@@ -24,14 +24,14 @@
    "year": 2008
   },
   {
-   "title": "ANTIFRAGILE",
-   "artist": "LE SSERAFIM",
-   "year": 2022
-  },
-  {
    "title": "EoO",
    "artist": "Bad Bunny",
    "year": 2025
+  },
+  {
+   "title": "ANTIFRAGILE",
+   "artist": "LE SSERAFIM",
+   "year": 2022
   },
   {
    "title": "Rompe",
@@ -49,9 +49,9 @@
    "year": 2008
   },
   {
-   "title": "Atrévete-te-te",
-   "artist": "Calle 13",
-   "year": 2006
+   "title": "Si No Le Contesto",
+   "artist": "Plan B",
+   "year": 2010
   },
   {
    "title": "Ahora Es",
@@ -59,9 +59,14 @@
    "year": 2008
   },
   {
-   "title": "Si No Le Contesto",
-   "artist": "Plan B",
-   "year": 2010
+   "title": "Atrévete-te-te",
+   "artist": "Calle 13",
+   "year": 2006
+  },
+  {
+   "title": "Downtown",
+   "artist": "Anitta",
+   "year": 2017
   },
   {
    "title": "Dale Don Dale",
@@ -74,22 +79,7 @@
    "year": 2010
   },
   {
-   "title": "Punto Y Aparte",
-   "artist": "Tego Calderón",
-   "year": 2004
-  },
-  {
-   "title": "Downtown",
-   "artist": "Anitta",
-   "year": 2017
-  },
-  {
    "title": "Abusadora",
-   "artist": "Wisin & Yandel",
-   "year": 2009
-  },
-  {
-   "title": "Besos Mojados",
    "artist": "Wisin & Yandel",
    "year": 2009
   },
@@ -97,6 +87,11 @@
    "title": "Moscow Mule",
    "artist": "Bad Bunny",
    "year": 2022
+  },
+  {
+   "title": "Punto Y Aparte",
+   "artist": "Tego Calderón",
+   "year": 2004
   },
   {
    "title": "Sensacion Del Bloque",
@@ -109,9 +104,19 @@
    "year": 2008
   },
   {
-   "title": "Pam Pam",
+   "title": "Besos Mojados",
    "artist": "Wisin & Yandel",
-   "year": 2006
+   "year": 2009
+  },
+  {
+   "title": "Llamado De Emergencia",
+   "artist": "Daddy Yankee",
+   "year": 2008
+  },
+  {
+   "title": "VeLDÁ",
+   "artist": "Bad Bunny",
+   "year": 2025
   },
   {
    "title": "VOY A LLeVARTE PA PR",
@@ -119,9 +124,14 @@
    "year": 2025
   },
   {
-   "title": "VeLDÁ",
-   "artist": "Bad Bunny",
-   "year": 2025
+   "title": "Pam Pam",
+   "artist": "Wisin & Yandel",
+   "year": 2006
+  },
+  {
+   "title": "La Despedida",
+   "artist": "Daddy Yankee",
+   "year": 2010
   },
   {
    "title": "No Me Dejes Solo",
@@ -134,19 +144,14 @@
    "year": 2003
   },
   {
-   "title": "Llamado De Emergencia",
-   "artist": "Daddy Yankee",
-   "year": 2008
-  },
-  {
-   "title": "La Despedida",
-   "artist": "Daddy Yankee",
-   "year": 2010
-  },
-  {
    "title": "I Know You Want Me (Calle Ocho)",
    "artist": "Pitbull",
    "year": 2007
+  },
+  {
+   "title": "Mi Gente",
+   "artist": "J Balvin",
+   "year": 2018
   },
   {
    "title": "Guaya Guaya",
@@ -159,9 +164,9 @@
    "year": 2007
   },
   {
-   "title": "Mi Gente",
-   "artist": "J Balvin",
-   "year": 2018
+   "title": "KLOuFRENS",
+   "artist": "Bad Bunny",
+   "year": 2025
   },
   {
    "title": "Tití Me Preguntó",
@@ -174,29 +179,14 @@
    "year": 2007
   },
   {
-   "title": "Ojitos Chiquitos",
-   "artist": "Don Omar",
-   "year": 2006
-  },
-  {
    "title": "NUEVAYoL",
    "artist": "Bad Bunny",
    "year": 2025
   },
   {
-   "title": "The Anthem",
-   "artist": "Pitbull",
-   "year": 2007
-  },
-  {
-   "title": "Oye Mi Canto",
-   "artist": "N.O.R.E.",
-   "year": 2004
-  },
-  {
-   "title": "La Botella",
-   "artist": "Mach & Daddy",
-   "year": 2005
+   "title": "Ojitos Chiquitos",
+   "artist": "Don Omar",
+   "year": 2006
   },
   {
    "title": "Sexy Robotica",
@@ -204,19 +194,14 @@
    "year": 2009
   },
   {
-   "title": "Hasta Abajo",
-   "artist": "Don Omar",
-   "year": 2009
+   "title": "Descontrol",
+   "artist": "Daddy Yankee",
+   "year": 2010
   },
   {
-   "title": "KLOuFRENS",
-   "artist": "Bad Bunny",
-   "year": 2025
-  },
-  {
-   "title": "5 Letras",
-   "artist": "Alexis y Fido",
-   "year": 2008
+   "title": "The Anthem",
+   "artist": "Pitbull",
+   "year": 2007
   },
   {
    "title": "Es un Secreto",
@@ -224,14 +209,19 @@
    "year": 2010
   },
   {
+   "title": "Hasta Abajo",
+   "artist": "Don Omar",
+   "year": 2009
+  },
+  {
+   "title": "La Botella",
+   "artist": "Mach & Daddy",
+   "year": 2005
+  },
+  {
    "title": "Con Altura",
    "artist": "ROSALÍA",
    "year": 2019
-  },
-  {
-   "title": "Quiero Saber",
-   "artist": "Ivy Queen",
-   "year": 2002
   },
   {
    "title": "Impacto",
@@ -244,14 +234,19 @@
    "year": 2014
   },
   {
+   "title": "Oye Mi Canto",
+   "artist": "N.O.R.E.",
+   "year": 2004
+  },
+  {
    "title": "Callaita",
    "artist": "Bad Bunny",
    "year": 2019
   },
   {
-   "title": "Quizas",
-   "artist": "Tony Dize",
-   "year": 2006
+   "title": "5 Letras",
+   "artist": "Alexis y Fido",
+   "year": 2008
   },
   {
    "title": "Mayores",
@@ -259,9 +254,19 @@
    "year": 2017
   },
   {
-   "title": "BIZCOCHITO",
-   "artist": "ROSALÍA",
-   "year": 2022
+   "title": "Quizas",
+   "artist": "Tony Dize",
+   "year": 2006
+  },
+  {
+   "title": "Quiero Saber",
+   "artist": "Ivy Queen",
+   "year": 2002
+  },
+  {
+   "title": "Taboo",
+   "artist": "Don Omar",
+   "year": 2010
   },
   {
    "title": "Ojitos Lindos",
@@ -269,9 +274,14 @@
    "year": 2022
   },
   {
-   "title": "Taboo",
-   "artist": "Don Omar",
-   "year": 2010
+   "title": "BIZCOCHITO",
+   "artist": "ROSALÍA",
+   "year": 2022
+  },
+  {
+   "title": "Dale Caliente",
+   "artist": "Daddy Yankee",
+   "year": 2004
   },
   {
    "title": "Conteo",
@@ -284,59 +294,9 @@
    "year": 2026
   },
   {
-   "title": "Yo Perreo Sola",
-   "artist": "Bad Bunny",
-   "year": 2020
-  },
-  {
    "title": "Perdóname",
    "artist": "La Factoria",
    "year": 2006
-  },
-  {
-   "title": "PROVENZA",
-   "artist": "KAROL G",
-   "year": 2022
-  },
-  {
-   "title": "Yo No Soy Tu Marido",
-   "artist": "Nicky Jam",
-   "year": 2003
-  },
-  {
-   "title": "Ayer La Vi",
-   "artist": "Don Omar",
-   "year": 2006
-  },
-  {
-   "title": "Estoy Enamorado",
-   "artist": "Wisin & Yandel",
-   "year": 2010
-  },
-  {
-   "title": "Felices los 4",
-   "artist": "Maluma",
-   "year": 2017
-  },
-  {
-   "title": "Borro Cassette",
-   "artist": "Maluma",
-   "year": 2015
-  },
-  {
-   "title": "CHICKEN TERIYAKI",
-   "artist": "ROSALÍA",
-   "year": 2022
-  },
-  {
-   "title": "Dale Caliente",
-   "artist": "Daddy Yankee",
-   "year": 2004
-  },
-  {
-   "title": "Vete",
-   "artist": "Bad Bunny",
-   "year": 2019
   },
   {
    "title": "Yo Quiero Bailar",
@@ -344,9 +304,49 @@
    "year": 2002
   },
   {
+   "title": "Yo Perreo Sola",
+   "artist": "Bad Bunny",
+   "year": 2020
+  },
+  {
+   "title": "Felices los 4",
+   "artist": "Maluma",
+   "year": 2017
+  },
+  {
+   "title": "Estoy Enamorado",
+   "artist": "Wisin & Yandel",
+   "year": 2010
+  },
+  {
+   "title": "PROVENZA",
+   "artist": "KAROL G",
+   "year": 2022
+  },
+  {
+   "title": "Borro Cassette",
+   "artist": "Maluma",
+   "year": 2015
+  },
+  {
    "title": "VOLVER",
    "artist": "Tainy",
    "year": 2023
+  },
+  {
+   "title": "Yo No Soy Tu Marido",
+   "artist": "Nicky Jam",
+   "year": 2003
+  },
+  {
+   "title": "CHICKEN TERIYAKI",
+   "artist": "ROSALÍA",
+   "year": 2022
+  },
+  {
+   "title": "Vete",
+   "artist": "Bad Bunny",
+   "year": 2019
   },
   {
    "title": "Chk Chk Boom",
@@ -354,13 +354,28 @@
    "year": 2024
   },
   {
+   "title": "Ayer La Vi",
+   "artist": "Don Omar",
+   "year": 2006
+  },
+  {
+   "title": "Con Calma",
+   "artist": "Daddy Yankee",
+   "year": 2020
+  },
+  {
+   "title": "FANTASMA | AVC",
+   "artist": "Tainy",
+   "year": 2023
+  },
+  {
    "title": "TQG",
    "artist": "KAROL G",
    "year": 2023
   },
   {
-   "title": "FANTASMA | AVC",
-   "artist": "Tainy",
+   "title": "Safaera",
+   "artist": "Bad Bunny",
    "year": 2023
   },
   {
@@ -369,9 +384,9 @@
    "year": 1996
   },
   {
-   "title": "Con Calma",
-   "artist": "Daddy Yankee",
-   "year": 2020
+   "title": "6 AM",
+   "artist": "J Balvin",
+   "year": 2013
   },
   {
    "title": "Te Quiero",
@@ -379,19 +394,9 @@
    "year": 2007
   },
   {
-   "title": "Safaera",
-   "artist": "Bad Bunny",
+   "title": "Chulo PT.2",
+   "artist": "Bad Gyal",
    "year": 2023
-  },
-  {
-   "title": "DIABLO",
-   "artist": "ROSALÍA",
-   "year": 2022
-  },
-  {
-   "title": "6 AM",
-   "artist": "J Balvin",
-   "year": 2013
   },
   {
    "title": "Te He Querido, Te He Llorado",
@@ -399,19 +404,9 @@
    "year": 2005
   },
   {
-   "title": "Chulo PT.2",
-   "artist": "Bad Gyal",
-   "year": 2023
-  },
-  {
    "title": "Noche De Sexo",
    "artist": "Wisin & Yandel",
    "year": 2005
-  },
-  {
-   "title": "Solita",
-   "artist": "Kali Uchis",
-   "year": 2019
   },
   {
    "title": "MIA",
@@ -419,29 +414,9 @@
    "year": 2018
   },
   {
-   "title": "Como Me Duele",
-   "artist": "La Factoria",
-   "year": 2009
-  },
-  {
-   "title": "Culo",
-   "artist": "Pitbull",
-   "year": 2004
-  },
-  {
-   "title": "Classy 101",
-   "artist": "Feid",
-   "year": 2023
-  },
-  {
-   "title": "Limbo",
-   "artist": "Daddy Yankee",
-   "year": 2012
-  },
-  {
-   "title": "Pegao",
-   "artist": "Wisin & Yandel",
-   "year": 2006
+   "title": "Solita",
+   "artist": "Kali Uchis",
+   "year": 2019
   },
   {
    "title": "Te Amo",
@@ -449,14 +424,29 @@
    "year": 2008
   },
   {
-   "title": "Frikitona",
-   "artist": "Plan B",
-   "year": 2005
+   "title": "Culo",
+   "artist": "Pitbull",
+   "year": 2004
+  },
+  {
+   "title": "DIABLO",
+   "artist": "ROSALÍA",
+   "year": 2022
   },
   {
    "title": "Ginza",
    "artist": "J Balvin",
    "year": 2015
+  },
+  {
+   "title": "Limbo",
+   "artist": "Daddy Yankee",
+   "year": 2012
+  },
+  {
+   "title": "Classy 101",
+   "artist": "Feid",
+   "year": 2023
   },
   {
    "title": "Candy",
@@ -469,9 +459,24 @@
    "year": 2021
   },
   {
+   "title": "Frikitona",
+   "artist": "Plan B",
+   "year": 2005
+  },
+  {
+   "title": "Pegao",
+   "artist": "Wisin & Yandel",
+   "year": 2006
+  },
+  {
    "title": "Ella Me Levantó",
    "artist": "Daddy Yankee",
    "year": 2007
+  },
+  {
+   "title": "Gata Only",
+   "artist": "FloyyMenor",
+   "year": 2024
   },
   {
    "title": "Lo Que Pasó, Pasó",
@@ -479,19 +484,19 @@
    "year": 2004
   },
   {
-   "title": "Hotel Room Service",
-   "artist": "Pitbull",
-   "year": 2009
-  },
-  {
    "title": "Obsesion",
    "artist": "Aventura",
    "year": 2002
   },
   {
-   "title": "Gata Only",
-   "artist": "FloyyMenor",
-   "year": 2024
+   "title": "Hotel Room Service",
+   "artist": "Pitbull",
+   "year": 2009
+  },
+  {
+   "title": "Niña Bonita",
+   "artist": "Chino & Nacho",
+   "year": 2009
   },
   {
    "title": "Wait On Me",
@@ -504,9 +509,19 @@
    "year": 2025
   },
   {
-   "title": "Machucando",
-   "artist": "Daddy Yankee",
-   "year": 2005
+   "title": "Como Me Duele",
+   "artist": "La Factoria",
+   "year": 2009
+  },
+  {
+   "title": "LA CANCIÓN",
+   "artist": "J Balvin",
+   "year": 2019
+  },
+  {
+   "title": "QUE PRETENDES",
+   "artist": "J Balvin",
+   "year": 2019
   },
   {
    "title": "Lovumba",
@@ -514,9 +529,14 @@
    "year": 2011
   },
   {
-   "title": "Niña Bonita",
-   "artist": "Chino & Nacho",
-   "year": 2009
+   "title": "Cuando No Era Cantante",
+   "artist": "El Bogueto",
+   "year": 2024
+  },
+  {
+   "title": "Machucando",
+   "artist": "Daddy Yankee",
+   "year": 2005
   },
   {
    "title": "KLK",
@@ -534,21 +554,6 @@
    "year": 2021
   },
   {
-   "title": "QUE PRETENDES",
-   "artist": "J Balvin",
-   "year": 2019
-  },
-  {
-   "title": "LA CANCIÓN",
-   "artist": "J Balvin",
-   "year": 2019
-  },
-  {
-   "title": "Cuando No Era Cantante",
-   "artist": "El Bogueto",
-   "year": 2024
-  },
-  {
    "title": "Salgo Pa' La Calle",
    "artist": "Daddy Yankee",
    "year": 2008
@@ -564,7 +569,22 @@
    "year": 2022
   },
   {
+   "title": "El Perdedor",
+   "artist": "Maluma",
+   "year": 2015
+  },
+  {
+   "title": "Mayor Que Yo",
+   "artist": "Baby Ranks",
+   "year": 2012
+  },
+  {
    "title": "Ignorantes",
+   "artist": "Bad Bunny",
+   "year": 2020
+  },
+  {
+   "title": "La Difícil",
    "artist": "Bad Bunny",
    "year": 2020
   },
@@ -574,14 +594,19 @@
    "year": 2022
   },
   {
+   "title": "ROMEO",
+   "artist": "Anitta",
+   "year": 2025
+  },
+  {
+   "title": "Medicina",
+   "artist": "Anitta",
+   "year": 2018
+  },
+  {
    "title": "Pa' Que La Pases Bien",
    "artist": "Arcangel",
    "year": 2008
-  },
-  {
-   "title": "La Difícil",
-   "artist": "Bad Bunny",
-   "year": 2020
   },
   {
    "title": "Yo Te Quiero",
@@ -589,8 +614,23 @@
    "year": 2006
   },
   {
-   "title": "Paradinha",
-   "artist": "Anitta",
+   "title": "El Doctorado",
+   "artist": "Tony Dize",
+   "year": 2009
+  },
+  {
+   "title": "Ella Me Levanto",
+   "artist": "Daddy Yankee",
+   "year": 2007
+  },
+  {
+   "title": "GATÚBELA",
+   "artist": "KAROL G",
+   "year": 2022
+  },
+  {
+   "title": "Despacito",
+   "artist": "Luis Fonsi",
    "year": 2017
   },
   {
@@ -599,53 +639,18 @@
    "year": 2008
   },
   {
+   "title": "Paradinha",
+   "artist": "Anitta",
+   "year": 2017
+  },
+  {
    "title": "Periodico De Ayer",
    "artist": "Zion",
    "year": 2007
   },
   {
-   "title": "Medicina",
-   "artist": "Anitta",
-   "year": 2018
-  },
-  {
-   "title": "ROMEO",
-   "artist": "Anitta",
-   "year": 2025
-  },
-  {
-   "title": "El Doctorado",
-   "artist": "Tony Dize",
-   "year": 2009
-  },
-  {
-   "title": "GATÚBELA",
-   "artist": "KAROL G",
-   "year": 2022
-  },
-  {
-   "title": "Mayor Que Yo",
-   "artist": "Baby Ranks",
-   "year": 2012
-  },
-  {
-   "title": "Salio El Sol",
-   "artist": "Don Omar",
-   "year": 2006
-  },
-  {
-   "title": "Despacito",
-   "artist": "Luis Fonsi",
-   "year": 2017
-  },
-  {
    "title": "KETU TeCRÉ",
    "artist": "Bad Bunny",
-   "year": 2025
-  },
-  {
-   "title": "LATINA FOREVA",
-   "artist": "KAROL G",
    "year": 2025
   },
   {
@@ -654,24 +659,14 @@
    "year": 2014
   },
   {
-   "title": "En Su Nota",
-   "artist": "Don Omar",
-   "year": 2006
-  },
-  {
-   "title": "Muévelo",
-   "artist": "Kali Uchis",
-   "year": 2025
-  },
-  {
    "title": "Échame La Culpa",
    "artist": "Luis Fonsi",
    "year": 2017
   },
   {
-   "title": "Un Millón",
-   "artist": "The Marías",
-   "year": 2021
+   "title": "En Su Nota",
+   "artist": "Don Omar",
+   "year": 2006
   },
   {
    "title": "Sin Pijama",
@@ -679,14 +674,24 @@
    "year": 2018
   },
   {
+   "title": "LATINA FOREVA",
+   "artist": "KAROL G",
+   "year": 2025
+  },
+  {
+   "title": "Muévelo",
+   "artist": "Kali Uchis",
+   "year": 2025
+  },
+  {
+   "title": "King Daddy",
+   "artist": "Daddy Yankee",
+   "year": 2004
+  },
+  {
    "title": "Hasta el Amanecer",
    "artist": "Nicky Jam",
    "year": 2016
-  },
-  {
-   "title": "Gatita",
-   "artist": "Bellakath",
-   "year": 2022
   },
   {
    "title": "Nuestro Amor Es Asi",
@@ -694,7 +699,22 @@
    "year": 2007
   },
   {
+   "title": "La Romana",
+   "artist": "Bad Bunny",
+   "year": 2019
+  },
+  {
+   "title": "Un Millón",
+   "artist": "The Marías",
+   "year": 2021
+  },
+  {
    "title": "te pongo mal(prendelo)",
+   "artist": "Kali Uchis",
+   "year": 2020
+  },
+  {
+   "title": "no eres tu(soy yo)",
    "artist": "Kali Uchis",
    "year": 2020
   },
@@ -709,9 +729,14 @@
    "year": 2022
   },
   {
-   "title": "Caile",
-   "artist": "Tito El Bambino",
-   "year": 2006
+   "title": "El Alma Que Te Trajo",
+   "artist": "SAFETY TRANCE",
+   "year": 2022
+  },
+  {
+   "title": "Gatita",
+   "artist": "Bellakath",
+   "year": 2022
   },
   {
    "title": "Double Team",
@@ -719,24 +744,9 @@
    "year": 2024
   },
   {
-   "title": "La Prendo",
-   "artist": "Bad Gyal",
-   "year": 2022
-  },
-  {
-   "title": "Efecto",
-   "artist": "Bad Bunny",
-   "year": 2022
-  },
-  {
-   "title": "Rover",
-   "artist": "Kai",
-   "year": 2023
-  },
-  {
-   "title": "PERRO NEGRO",
-   "artist": "Bad Bunny",
-   "year": 2023
+   "title": "Perros Salvajes",
+   "artist": "Daddy Yankee",
+   "year": 2012
   },
   {
    "title": "Tarot",
@@ -744,24 +754,19 @@
    "year": 2022
   },
   {
-   "title": "Yo x Ti, Tu x Mi",
-   "artist": "ROSALÍA",
-   "year": 2019
+   "title": "Salio El Sol",
+   "artist": "Don Omar",
+   "year": 2006
   },
   {
-   "title": "Amorfoda",
+   "title": "PERRO NEGRO",
    "artist": "Bad Bunny",
-   "year": 2018
-  },
-  {
-   "title": "King Daddy",
-   "artist": "Daddy Yankee",
-   "year": 2004
-  },
-  {
-   "title": "mañana",
-   "artist": "Tainy",
    "year": 2023
+  },
+  {
+   "title": "Efecto",
+   "artist": "Bad Bunny",
+   "year": 2022
   },
   {
    "title": "Que Malo",
@@ -769,19 +774,44 @@
    "year": 2020
   },
   {
-   "title": "Se Vale To-To",
-   "artist": "Calle 13",
-   "year": 2005
+   "title": "Amorfoda",
+   "artist": "Bad Bunny",
+   "year": 2018
   },
   {
-   "title": "Ella Y Yo",
-   "artist": "Aventura",
-   "year": 2005
+   "title": "Rover",
+   "artist": "Kai",
+   "year": 2023
   },
   {
-   "title": "Algo Me Gusta De Ti",
-   "artist": "Wisin & Yandel",
-   "year": 2012
+   "title": "Mi Vecinita",
+   "artist": "Plan B",
+   "year": 2014
+  },
+  {
+   "title": "Yo x Ti, Tu x Mi",
+   "artist": "ROSALÍA",
+   "year": 2019
+  },
+  {
+   "title": "La Prendo",
+   "artist": "Bad Gyal",
+   "year": 2022
+  },
+  {
+   "title": "mañana",
+   "artist": "Tainy",
+   "year": 2023
+  },
+  {
+   "title": "Criminal",
+   "artist": "Natti Natasha",
+   "year": 2022
+  },
+  {
+   "title": "Desesperados",
+   "artist": "Rauw Alejandro",
+   "year": 2021
   },
   {
    "title": "La Pregunta",
@@ -789,9 +819,14 @@
    "year": 2011
   },
   {
-   "title": "Lento",
-   "artist": "RBD",
-   "year": 2006
+   "title": "Algo Me Gusta De Ti",
+   "artist": "Wisin & Yandel",
+   "year": 2012
+  },
+  {
+   "title": "Somos De Calle",
+   "artist": "Daddy Yankee",
+   "year": 2008
   },
   {
    "title": "China",
@@ -804,19 +839,14 @@
    "year": 2007
   },
   {
-   "title": "Hooka",
-   "artist": "Don Omar",
-   "year": 2010
+   "title": "COLMILLO",
+   "artist": "Tainy",
+   "year": 2023
   },
   {
-   "title": "Desesperados",
+   "title": "La Old Skul",
    "artist": "Rauw Alejandro",
    "year": 2021
-  },
-  {
-   "title": "Perros Salvajes",
-   "artist": "Daddy Yankee",
-   "year": 2012
   },
   {
    "title": "Junto Al Amanecer",
@@ -824,34 +854,14 @@
    "year": 2010
   },
   {
-   "title": "Criminal",
-   "artist": "Natti Natasha",
-   "year": 2022
+   "title": "Se Vale To-To",
+   "artist": "Calle 13",
+   "year": 2005
   },
   {
-   "title": "COLMILLO",
-   "artist": "Tainy",
-   "year": 2023
-  },
-  {
-   "title": "Choca",
-   "artist": "Plan B",
-   "year": 2014
-  },
-  {
-   "title": "Mi Vecinita",
-   "artist": "Plan B",
-   "year": 2014
-  },
-  {
-   "title": "RITMO (Bad Boys For Life)",
-   "artist": "Black Eyed Peas",
-   "year": 2019
-  },
-  {
-   "title": "Descara",
-   "artist": "Yomo",
-   "year": 2008
+   "title": "Hooka",
+   "artist": "Don Omar",
+   "year": 2010
   },
   {
    "title": "Te Siento",
@@ -859,9 +869,14 @@
    "year": 2009
   },
   {
-   "title": "So Fine",
-   "artist": "Sean Paul",
-   "year": 2009
+   "title": "Caile",
+   "artist": "Tito El Bambino",
+   "year": 2006
+  },
+  {
+   "title": "RITMO (Bad Boys For Life)",
+   "artist": "Black Eyed Peas",
+   "year": 2019
   },
   {
    "title": "Chichabeba",
@@ -869,14 +884,14 @@
    "year": 2025
   },
   {
-   "title": "Somos De Calle",
-   "artist": "Daddy Yankee",
-   "year": 2008
+   "title": "Choca",
+   "artist": "Plan B",
+   "year": 2014
   },
   {
-   "title": "Veneno",
-   "artist": "Anitta",
-   "year": 2018
+   "title": "Like You",
+   "artist": "Daddy Yankee",
+   "year": 2004
   },
   {
    "title": "Bandoleros",
@@ -884,14 +899,69 @@
    "year": 2007
   },
   {
-   "title": "El Perdedor",
-   "artist": "Maluma",
-   "year": 2015
+   "title": "Ella Y Yo",
+   "artist": "Aventura",
+   "year": 2005
   },
   {
-   "title": "Toma",
-   "artist": "Pitbull",
-   "year": 2005
+   "title": "Veneno",
+   "artist": "Anitta",
+   "year": 2018
+  },
+  {
+   "title": "So Fine",
+   "artist": "Sean Paul",
+   "year": 2009
+  },
+  {
+   "title": "Lento",
+   "artist": "RBD",
+   "year": 2006
+  },
+  {
+   "title": "Descara",
+   "artist": "Yomo",
+   "year": 2008
+  },
+  {
+   "title": "SiNoMeLloranVivo",
+   "artist": "La Obsesion",
+   "year": 2025
+  },
+  {
+   "title": "Amor",
+   "artist": "Zion",
+   "year": 2007
+  },
+  {
+   "title": "Estamos Bien",
+   "artist": "Bad Bunny",
+   "year": 2018
+  },
+  {
+   "title": "Se Preparó",
+   "artist": "Ozuna",
+   "year": 2017
+  },
+  {
+   "title": "Pa Que La Pases Bien",
+   "artist": "Arcangel",
+   "year": 2008
+  },
+  {
+   "title": "La Corriente",
+   "artist": "Bad Bunny",
+   "year": 2022
+  },
+  {
+   "title": "Lo Siento BB:/",
+   "artist": "Tainy",
+   "year": 2021
+  },
+  {
+   "title": "La Señal",
+   "artist": "Daddy Yankee",
+   "year": 2010
   },
   {
    "title": "Belly Danza",
@@ -899,9 +969,19 @@
    "year": 2006
   },
   {
-   "title": "Ella Me Levanto",
-   "artist": "Daddy Yankee",
-   "year": 2007
+   "title": "Exclusive.mp3",
+   "artist": "Emilia",
+   "year": 2023
+  },
+  {
+   "title": "Descará",
+   "artist": "Yomo",
+   "year": 2008
+  },
+  {
+   "title": "Safari",
+   "artist": "J Balvin",
+   "year": 2017
   },
   {
    "title": "Hipnotízame",
@@ -914,94 +994,14 @@
    "year": 2008
   },
   {
-   "title": "SiNoMeLloranVivo",
-   "artist": "La Obsesion",
-   "year": 2025
-  },
-  {
-   "title": "La Señal",
-   "artist": "Daddy Yankee",
-   "year": 2010
-  },
-  {
-   "title": "Estamos Bien",
-   "artist": "Bad Bunny",
-   "year": 2018
-  },
-  {
-   "title": "Like You",
-   "artist": "Daddy Yankee",
-   "year": 2004
-  },
-  {
-   "title": "Lo Siento BB:/",
-   "artist": "Tainy",
-   "year": 2021
-  },
-  {
-   "title": "Se Preparó",
-   "artist": "Ozuna",
-   "year": 2017
-  },
-  {
-   "title": "Aparentemente",
-   "artist": "Yaga & Mackie",
-   "year": 2007
-  },
-  {
-   "title": "La Corriente",
-   "artist": "Bad Bunny",
-   "year": 2022
-  },
-  {
-   "title": "Amor",
-   "artist": "Zion",
-   "year": 2007
-  },
-  {
-   "title": "AMARGURA",
-   "artist": "KAROL G",
-   "year": 2023
-  },
-  {
    "title": "La Jumpa",
    "artist": "Arcángel",
    "year": 2022
   },
   {
-   "title": "La Santa",
-   "artist": "Bad Bunny",
-   "year": 2020
-  },
-  {
-   "title": "Money Money",
-   "artist": "RBD",
-   "year": 2006
-  },
-  {
-   "title": "Sígueme y Te Sigo",
-   "artist": "Daddy Yankee",
-   "year": 2015
-  },
-  {
-   "title": "Todo De Ti",
-   "artist": "Rauw Alejandro",
-   "year": 2021
-  },
-  {
-   "title": "Safari",
-   "artist": "J Balvin",
-   "year": 2017
-  },
-  {
-   "title": "Exclusive.mp3",
-   "artist": "Emilia",
-   "year": 2023
-  },
-  {
-   "title": "Llori Pari",
-   "artist": "Alvaro Diaz",
-   "year": 2021
+   "title": "Aparentemente",
+   "artist": "Yaga & Mackie",
+   "year": 2007
   }
  ]
 }

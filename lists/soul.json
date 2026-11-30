@@ -1,7 +1,7 @@
 {
  "name": "Soul",
  "tag": "soul",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Like a Tattoo",
@@ -14,19 +14,9 @@
    "year": 1992
   },
   {
-   "title": "Back to Black",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
    "title": "Thinkin Bout You",
    "artist": "Frank Ocean",
    "year": 2012
-  },
-  {
-   "title": "Love on the Brain",
-   "artist": "Rihanna",
-   "year": 2016
   },
   {
    "title": "Distant Lover",
@@ -34,14 +24,29 @@
    "year": 1973
   },
   {
-   "title": "Ain't No Mountain High Enough",
-   "artist": "Marvin Gaye",
-   "year": 1996
+   "title": "Back to Black",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "Love on the Brain",
+   "artist": "Rihanna",
+   "year": 2016
   },
   {
    "title": "Pearls",
    "artist": "Sade",
    "year": 1992
+  },
+  {
+   "title": "Ain't No Mountain High Enough",
+   "artist": "Marvin Gaye",
+   "year": 1996
+  },
+  {
+   "title": "Is It a Crime",
+   "artist": "Sade",
+   "year": 1984
   },
   {
    "title": "Pyramids",
@@ -54,9 +59,9 @@
    "year": 2013
   },
   {
-   "title": "Is It a Crime",
-   "artist": "Sade",
-   "year": 1984
+   "title": "Isn't She Lovely",
+   "artist": "Stevie Wonder",
+   "year": 1976
   },
   {
    "title": "No Ordinary Love",
@@ -64,24 +69,9 @@
    "year": 1992
   },
   {
-   "title": "Isn't She Lovely",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
    "title": "Paradise",
    "artist": "Sade",
    "year": 1988
-  },
-  {
-   "title": "You Know I'm No Good",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
-   "title": "I'm Not the Only One",
-   "artist": "Sam Smith",
-   "year": 2014
   },
   {
    "title": "Lost",
@@ -89,7 +79,22 @@
    "year": 2010
   },
   {
+   "title": "I'm Not the Only One",
+   "artist": "Sam Smith",
+   "year": 2014
+  },
+  {
+   "title": "Ain't No Sunshine",
+   "artist": "Bill Withers",
+   "year": 1971
+  },
+  {
    "title": "Crack Rock",
+   "artist": "Frank Ocean",
+   "year": 2012
+  },
+  {
+   "title": "Sweet Life",
    "artist": "Frank Ocean",
    "year": 2012
   },
@@ -99,13 +104,8 @@
    "year": 2003
   },
   {
-   "title": "Sweet Life",
-   "artist": "Frank Ocean",
-   "year": 2012
-  },
-  {
-   "title": "Ain't No Sunshine",
-   "artist": "Bill Withers",
+   "title": "What's Going On",
+   "artist": "Marvin Gaye",
    "year": 1971
   },
   {
@@ -114,14 +114,9 @@
    "year": 2010
   },
   {
-   "title": "Tears Dry on Their Own",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
-   "title": "What's Going On",
-   "artist": "Marvin Gaye",
-   "year": 1971
+   "title": "Stand by Me",
+   "artist": "Ben E. King",
+   "year": 1962
   },
   {
    "title": "Cherish the Day",
@@ -129,7 +124,22 @@
    "year": 1992
   },
   {
-   "title": "Love Is a Losing Game",
+   "title": "Work Song",
+   "artist": "Hozier",
+   "year": 2014
+  },
+  {
+   "title": "You Know I'm No Good",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "Didn't Cha Know",
+   "artist": "Erykah Badu",
+   "year": 2000
+  },
+  {
+   "title": "Tears Dry on Their Own",
    "artist": "Amy Winehouse",
    "year": 2006
   },
@@ -139,24 +149,14 @@
    "year": 2003
   },
   {
-   "title": "Work Song",
-   "artist": "Hozier",
-   "year": 2014
+   "title": "Mercy Mercy Me (The Ecology)",
+   "artist": "Marvin Gaye",
+   "year": 1971
   },
   {
    "title": "Heaven Can Wait",
    "artist": "Michael Jackson",
    "year": 2001
-  },
-  {
-   "title": "Didn't Cha Know",
-   "artist": "Erykah Badu",
-   "year": 2000
-  },
-  {
-   "title": "Mercy Mercy Me (The Ecology)",
-   "artist": "Marvin Gaye",
-   "year": 1971
   },
   {
    "title": "Someone Like You",
@@ -169,39 +169,9 @@
    "year": 2011
   },
   {
-   "title": "Rehab",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
    "title": "I Want You",
    "artist": "Marvin Gaye",
    "year": 1976
-  },
-  {
-   "title": "As",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "Let's Stay Together",
-   "artist": "Al Green",
-   "year": 1971
-  },
-  {
-   "title": "Fallin'",
-   "artist": "Alicia Keys",
-   "year": 2001
-  },
-  {
-   "title": "By Your Side",
-   "artist": "Sade",
-   "year": 2000
-  },
-  {
-   "title": "Who's Lovin' You",
-   "artist": "The Jackson 5",
-   "year": 1969
   },
   {
    "title": "Lovely Day",
@@ -209,19 +179,34 @@
    "year": 1977
   },
   {
-   "title": "Me & Mr Jones",
-   "artist": "Amy Winehouse",
-   "year": 2006
+   "title": "Stay with Me",
+   "artist": "Sam Smith",
+   "year": 2014
   },
   {
-   "title": "Sir Duke",
+   "title": "As",
    "artist": "Stevie Wonder",
    "year": 1976
   },
   {
-   "title": "How Can You Mend a Broken Heart",
+   "title": "By Your Side",
+   "artist": "Sade",
+   "year": 2000
+  },
+  {
+   "title": "Love Is a Losing Game",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "Who's Lovin' You",
+   "artist": "The Jackson 5",
+   "year": 1969
+  },
+  {
+   "title": "Let's Stay Together",
    "artist": "Al Green",
-   "year": 1972
+   "year": 1971
   },
   {
    "title": "I Want You Back",
@@ -229,24 +214,9 @@
    "year": 1969
   },
   {
-   "title": "Stay with Me",
-   "artist": "Sam Smith",
-   "year": 2014
-  },
-  {
-   "title": "Just To Keep You Satisfied",
-   "artist": "Marvin Gaye",
-   "year": 1973
-  },
-  {
-   "title": "Crazy",
-   "artist": "Gnarls Barkley",
-   "year": 2006
-  },
-  {
-   "title": "Chasing Pavements",
-   "artist": "Adele",
-   "year": 2007
+   "title": "Sir Duke",
+   "artist": "Stevie Wonder",
+   "year": 1976
   },
   {
    "title": "You're a Big Girl Now",
@@ -254,8 +224,28 @@
    "year": 1971
   },
   {
-   "title": "He Can Only Hold Her",
+   "title": "Chasing Pavements",
+   "artist": "Adele",
+   "year": 2007
+  },
+  {
+   "title": "Rehab",
    "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "How Can You Mend a Broken Heart",
+   "artist": "Al Green",
+   "year": 1972
+  },
+  {
+   "title": "Fallin'",
+   "artist": "Alicia Keys",
+   "year": 2001
+  },
+  {
+   "title": "Crazy",
+   "artist": "Gnarls Barkley",
    "year": 2006
   },
   {
@@ -264,14 +254,29 @@
    "year": 2010
   },
   {
+   "title": "Thinking Out Loud",
+   "artist": "Ed Sheeran",
+   "year": 2014
+  },
+  {
+   "title": "Just To Keep You Satisfied",
+   "artist": "Marvin Gaye",
+   "year": 1973
+  },
+  {
+   "title": "A Change Is Gonna Come",
+   "artist": "Sam Cooke",
+   "year": 1964
+  },
+  {
    "title": "Killing Me Softly with His Song",
    "artist": "Fugees",
    "year": 2010
   },
   {
-   "title": "Un-Thinkable (I'm Ready)",
-   "artist": "Alicia Keys",
-   "year": 2009
+   "title": "Sierra Leone",
+   "artist": "Frank Ocean",
+   "year": 2012
   },
   {
    "title": "It Will Rain",
@@ -279,14 +284,9 @@
    "year": 2011
   },
   {
-   "title": "Thinking Out Loud",
-   "artist": "Ed Sheeran",
-   "year": 2014
-  },
-  {
-   "title": "A Change Is Gonna Come",
-   "artist": "Sam Cooke",
-   "year": 1964
+   "title": "Me & Mr Jones",
+   "artist": "Amy Winehouse",
+   "year": 2006
   },
   {
    "title": "No One",
@@ -299,34 +299,14 @@
    "year": 1976
   },
   {
-   "title": "Spooky",
-   "artist": "Dusty Springfield",
-   "year": 1970
-  },
-  {
-   "title": "Sierra Leone",
-   "artist": "Frank Ocean",
-   "year": 2012
-  },
-  {
    "title": "Never Too Much",
    "artist": "Luther Vandross",
    "year": 1981
   },
   {
-   "title": "Let's Get It On",
-   "artist": "Marvin Gaye",
-   "year": 1974
-  },
-  {
-   "title": "Wake Up Alone",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
-   "title": "Love on Top",
-   "artist": "Beyoncé",
-   "year": 2011
+   "title": "Un-Thinkable (I'm Ready)",
+   "artist": "Alicia Keys",
+   "year": 2009
   },
   {
    "title": "Self Control",
@@ -334,34 +314,9 @@
    "year": 2016
   },
   {
-   "title": "I'd Rather Go Blind",
-   "artist": "Etta James",
-   "year": 1967
-  },
-  {
-   "title": "Your Love Is King",
-   "artist": "Sade",
-   "year": 1984
-  },
-  {
-   "title": "Didn't I",
-   "artist": "Darondo",
-   "year": 1972
-  },
-  {
-   "title": "The Sweetest Taboo",
-   "artist": "Sade",
-   "year": 1985
-  },
-  {
-   "title": "My Girl",
-   "artist": "The Temptations",
-   "year": 1964
-  },
-  {
-   "title": "I Say a Little Prayer",
-   "artist": "Aretha Franklin",
-   "year": 1968
+   "title": "Love on Top",
+   "artist": "Beyoncé",
+   "year": 2011
   },
   {
    "title": "When We Were Young",
@@ -369,9 +324,34 @@
    "year": 2005
   },
   {
-   "title": "Forrest Gump",
-   "artist": "Frank Ocean",
-   "year": 2012
+   "title": "Your Love Is King",
+   "artist": "Sade",
+   "year": 1984
+  },
+  {
+   "title": "The Sweetest Taboo",
+   "artist": "Sade",
+   "year": 1985
+  },
+  {
+   "title": "Let's Get It On",
+   "artist": "Marvin Gaye",
+   "year": 1974
+  },
+  {
+   "title": "Tattooed Heart",
+   "artist": "Ariana Grande",
+   "year": 2013
+  },
+  {
+   "title": "He Can Only Hold Her",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "I Say a Little Prayer",
+   "artist": "Aretha Franklin",
+   "year": 1968
   },
   {
    "title": "On & On",
@@ -379,9 +359,14 @@
    "year": 1997
   },
   {
-   "title": "Tattooed Heart",
-   "artist": "Ariana Grande",
-   "year": 2013
+   "title": "Didn't I",
+   "artist": "Darondo",
+   "year": 1972
+  },
+  {
+   "title": "Forrest Gump",
+   "artist": "Frank Ocean",
+   "year": 2012
   },
   {
    "title": "What You Won't Do for Love",
@@ -394,14 +379,9 @@
    "year": 1968
   },
   {
-   "title": "Tired of Being Alone",
-   "artist": "Al Green",
-   "year": 1971
-  },
-  {
-   "title": "Lovesong",
-   "artist": "Adele",
-   "year": 2011
+   "title": "My Girl",
+   "artist": "The Temptations",
+   "year": 1964
   },
   {
    "title": "Here",
@@ -409,9 +389,9 @@
    "year": 2015
   },
   {
-   "title": "Addicted",
-   "artist": "Amy Winehouse",
-   "year": 2006
+   "title": "I'd Rather Go Blind",
+   "artist": "Etta James",
+   "year": 1967
   },
   {
    "title": "Hello",
@@ -419,19 +399,19 @@
    "year": 2005
   },
   {
+   "title": "Lovesong",
+   "artist": "Adele",
+   "year": 2011
+  },
+  {
+   "title": "Tired of Being Alone",
+   "artist": "Al Green",
+   "year": 1971
+  },
+  {
    "title": "Bullet Proof Soul",
    "artist": "Sade",
    "year": 1992
-  },
-  {
-   "title": "Human",
-   "artist": "Rag'n'Bone Man",
-   "year": 2016
-  },
-  {
-   "title": "Summer Soft",
-   "artist": "Stevie Wonder",
-   "year": 1976
   },
   {
    "title": "Nothing Can Come Between Us",
@@ -439,94 +419,14 @@
    "year": 1988
   },
   {
-   "title": "Superstition",
-   "artist": "Stevie Wonder",
-   "year": 1972
-  },
-  {
-   "title": "Just Friends",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
    "title": "Easy",
    "artist": "Commodores",
    "year": 1977
   },
   {
-   "title": "Respect",
-   "artist": "Aretha Franklin",
-   "year": 1967
-  },
-  {
-   "title": "Untitled (How Does It Feel)",
-   "artist": "D'Angelo",
-   "year": 1999
-  },
-  {
-   "title": "Love Me Again",
-   "artist": "John Newman",
-   "year": 2013
-  },
-  {
-   "title": "Tears Dry (Original Version)",
-   "artist": "Amy Winehouse",
-   "year": 2006
-  },
-  {
-   "title": "Feel No Pain",
-   "artist": "Sade",
-   "year": 1992
-  },
-  {
-   "title": "Never as Good as the First Time",
-   "artist": "Sade",
-   "year": 1985
-  },
-  {
-   "title": "Pastime Paradise",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "I Couldn't Love You More",
-   "artist": "Sade",
-   "year": 1992
-  },
-  {
-   "title": "Call Out My Name",
-   "artist": "The Weeknd",
-   "year": 2018
-  },
-  {
-   "title": "I'm Every Woman",
-   "artist": "Chaka Khan",
-   "year": 1978
-  },
-  {
-   "title": "Love's in Need of Love Today",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "Les Fleurs",
-   "artist": "Minnie Riperton",
-   "year": 2002
-  },
-  {
-   "title": "Inner City Blues (Make Me Wanna Holler)",
-   "artist": "Marvin Gaye",
-   "year": 1971
-  },
-  {
-   "title": "Coming Home",
-   "artist": "Leon Bridges",
-   "year": 2015
-  },
-  {
-   "title": "Smooth Operator",
-   "artist": "Sade",
-   "year": 1984
+   "title": "Spooky",
+   "artist": "Dusty Springfield",
+   "year": 1970
   },
   {
    "title": "If I Should Die Tonight",
@@ -534,9 +434,69 @@
    "year": 1973
   },
   {
-   "title": "Don't You Worry 'Bout a Thing",
+   "title": "Human",
+   "artist": "Rag'n'Bone Man",
+   "year": 2016
+  },
+  {
+   "title": "Never as Good as the First Time",
+   "artist": "Sade",
+   "year": 1985
+  },
+  {
+   "title": "Respect",
+   "artist": "Aretha Franklin",
+   "year": 1967
+  },
+  {
+   "title": "Love Me Again",
+   "artist": "John Newman",
+   "year": 2013
+  },
+  {
+   "title": "Inner City Blues (Make Me Wanna Holler)",
+   "artist": "Marvin Gaye",
+   "year": 1971
+  },
+  {
+   "title": "Untitled (How Does It Feel)",
+   "artist": "D'Angelo",
+   "year": 1999
+  },
+  {
+   "title": "Call Out My Name",
+   "artist": "The Weeknd",
+   "year": 2018
+  },
+  {
+   "title": "Summer Soft",
    "artist": "Stevie Wonder",
-   "year": 1973
+   "year": 1976
+  },
+  {
+   "title": "Smooth Operator",
+   "artist": "Sade",
+   "year": 1984
+  },
+  {
+   "title": "Les Fleurs",
+   "artist": "Minnie Riperton",
+   "year": 2002
+  },
+  {
+   "title": "Feel No Pain",
+   "artist": "Sade",
+   "year": 1992
+  },
+  {
+   "title": "I Couldn't Love You More",
+   "artist": "Sade",
+   "year": 1992
+  },
+  {
+   "title": "Wake Up Alone",
+   "artist": "Amy Winehouse",
+   "year": 2006
   },
   {
    "title": "Elastic Heart",
@@ -544,39 +504,24 @@
    "year": 2014
   },
   {
-   "title": "Sexual Healing",
-   "artist": "Marvin Gaye",
-   "year": 1982
+   "title": "I'm Every Woman",
+   "artist": "Chaka Khan",
+   "year": 1978
   },
   {
-   "title": "American Boy",
-   "artist": "Estelle",
-   "year": 2007
-  },
-  {
-   "title": "Family Affair",
-   "artist": "Mary J. Blige",
-   "year": 2000
-  },
-  {
-   "title": "Rumour Has It",
-   "artist": "Adele",
-   "year": 2011
-  },
-  {
-   "title": "Golden Lady",
+   "title": "Don't You Worry 'Bout a Thing",
    "artist": "Stevie Wonder",
    "year": 1973
   },
   {
-   "title": "High for This",
-   "artist": "The Weeknd",
-   "year": 2011
+   "title": "Coming Home",
+   "artist": "Leon Bridges",
+   "year": 2015
   },
   {
-   "title": "In My Bed",
-   "artist": "Amy Winehouse",
-   "year": 2003
+   "title": "What's Happening Brother",
+   "artist": "Marvin Gaye",
+   "year": 1971
   },
   {
    "title": "Mary Jane (All Night Long)",
@@ -584,9 +529,44 @@
    "year": 1994
   },
   {
-   "title": "Another Star",
+   "title": "Family Affair",
+   "artist": "Mary J. Blige",
+   "year": 2000
+  },
+  {
+   "title": "Pastime Paradise",
    "artist": "Stevie Wonder",
    "year": 1976
+  },
+  {
+   "title": "American Boy",
+   "artist": "Estelle",
+   "year": 2007
+  },
+  {
+   "title": "Love's in Need of Love Today",
+   "artist": "Stevie Wonder",
+   "year": 1976
+  },
+  {
+   "title": "Tears Dry (Original Version)",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "High for This",
+   "artist": "The Weeknd",
+   "year": 2011
+  },
+  {
+   "title": "Superstition",
+   "artist": "Stevie Wonder",
+   "year": 1972
+  },
+  {
+   "title": "Sexual Healing",
+   "artist": "Marvin Gaye",
+   "year": 1982
   },
   {
    "title": "Lean on Me",
@@ -594,19 +574,29 @@
    "year": 1972
   },
   {
+   "title": "Rumour Has It",
+   "artist": "Adele",
+   "year": 2011
+  },
+  {
+   "title": "Some Unholy War",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
    "title": "I Wish",
    "artist": "Stevie Wonder",
    "year": 1976
   },
   {
-   "title": "Hang On to Your Love",
-   "artist": "Sade",
-   "year": 1984
+   "title": "Golden Lady",
+   "artist": "Stevie Wonder",
+   "year": 1973
   },
   {
-   "title": "Butterflies",
-   "artist": "Michael Jackson",
-   "year": 2001
+   "title": "Another Star",
+   "artist": "Stevie Wonder",
+   "year": 1976
   },
   {
    "title": "Purple Rain",
@@ -614,19 +604,14 @@
    "year": 1990
   },
   {
-   "title": "Village Ghetto Land",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "I Just Called to Say I Love You",
-   "artist": "Stevie Wonder",
+   "title": "Hang On to Your Love",
+   "artist": "Sade",
    "year": 1984
   },
   {
-   "title": "Hold On, I'm Comin'",
-   "artist": "Sam & Dave",
-   "year": 1967
+   "title": "In My Bed",
+   "artist": "Amy Winehouse",
+   "year": 2003
   },
   {
    "title": "Flyin' High (In the Friendly Sky)",
@@ -634,9 +619,34 @@
    "year": 1971
   },
   {
+   "title": "Hold On, I'm Comin'",
+   "artist": "Sam & Dave",
+   "year": 1967
+  },
+  {
+   "title": "Love Is Stronger Than Pride",
+   "artist": "Sade",
+   "year": 1988
+  },
+  {
+   "title": "I Just Called to Say I Love You",
+   "artist": "Stevie Wonder",
+   "year": 1984
+  },
+  {
+   "title": "I Heard It Through the Grapevine",
+   "artist": "Marvin Gaye",
+   "year": 1968
+  },
+  {
    "title": "Baby, This Love I Have",
    "artist": "Minnie Riperton",
    "year": 1975
+  },
+  {
+   "title": "Nothing Can Change This Love",
+   "artist": "Sam Cooke",
+   "year": 1963
   },
   {
    "title": "Inside My Love",
@@ -649,19 +659,39 @@
    "year": 1984
   },
   {
+   "title": "Hit the Road Jack",
+   "artist": "Ray Charles",
+   "year": 1961
+  },
+  {
+   "title": "Butterflies",
+   "artist": "Michael Jackson",
+   "year": 2001
+  },
+  {
+   "title": "Monks",
+   "artist": "Frank Ocean",
+   "year": 2012
+  },
+  {
    "title": "It's a Wrap",
    "artist": "Mariah Carey",
    "year": 2009
   },
   {
-   "title": "Love Is Stronger Than Pride",
-   "artist": "Sade",
-   "year": 1988
+   "title": "I Need a Dollar",
+   "artist": "Aloe Blacc",
+   "year": 2010
   },
   {
-   "title": "Hit the Road Jack",
-   "artist": "Ray Charles",
-   "year": 1961
+   "title": "Oh Honey",
+   "artist": "Delegation",
+   "year": 1977
+  },
+  {
+   "title": "Addicted",
+   "artist": "Amy Winehouse",
+   "year": 2006
   },
   {
    "title": "Between the Sheets",
@@ -669,39 +699,9 @@
    "year": 1983
   },
   {
-   "title": "Have a Talk with God",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "I Heard It Through the Grapevine",
-   "artist": "Marvin Gaye",
-   "year": 1968
-  },
-  {
    "title": "Lovers Rock",
    "artist": "Sade",
    "year": 2002
-  },
-  {
-   "title": "Bag Lady",
-   "artist": "Erykah Badu",
-   "year": 2000
-  },
-  {
-   "title": "Distant Dreamer",
-   "artist": "Duffy",
-   "year": 2007
-  },
-  {
-   "title": "At Last",
-   "artist": "Etta James",
-   "year": 1960
-  },
-  {
-   "title": "Nothing Can Change This Love",
-   "artist": "Sam Cooke",
-   "year": 1963
   },
   {
    "title": "Love in the Dark",
@@ -709,29 +709,19 @@
    "year": 2015
   },
   {
-   "title": "Try a Little Tenderness",
-   "artist": "Otis Redding",
-   "year": 1964
+   "title": "Distant Dreamer",
+   "artist": "Duffy",
+   "year": 2007
   },
   {
-   "title": "Fuck Me Pumps",
-   "artist": "Amy Winehouse",
-   "year": 2003
-  },
-  {
-   "title": "Send My Love (to Your New Lover)",
-   "artist": "Adele",
-   "year": 2015
+   "title": "Part-Time Lover",
+   "artist": "Stevie Wonder",
+   "year": 1985
   },
   {
    "title": "Pilot Jones",
    "artist": "Frank Ocean",
    "year": 2012
-  },
-  {
-   "title": "Oh Honey",
-   "artist": "Delegation",
-   "year": 1977
   },
   {
    "title": "Signed, Sealed, Delivered (I'm Yours)",
@@ -744,9 +734,34 @@
    "year": 1973
   },
   {
+   "title": "At Last",
+   "artist": "Etta James",
+   "year": 1960
+  },
+  {
    "title": "Brown Sugar",
    "artist": "D'Angelo",
    "year": 1995
+  },
+  {
+   "title": "Send My Love (to Your New Lover)",
+   "artist": "Adele",
+   "year": 2015
+  },
+  {
+   "title": "Village Ghetto Land",
+   "artist": "Stevie Wonder",
+   "year": 1976
+  },
+  {
+   "title": "God Is Love",
+   "artist": "Marvin Gaye",
+   "year": 1971
+  },
+  {
+   "title": "Stronger Than Me",
+   "artist": "Amy Winehouse",
+   "year": 2003
   },
   {
    "title": "The Lady in My Life",
@@ -754,17 +769,47 @@
    "year": 1982
   },
   {
-   "title": "Part-Time Lover",
+   "title": "Bag Lady",
+   "artist": "Erykah Badu",
+   "year": 2000
+  },
+  {
+   "title": "Have a Talk with God",
    "artist": "Stevie Wonder",
+   "year": 1976
+  },
+  {
+   "title": "Just Friends",
+   "artist": "Amy Winehouse",
+   "year": 2006
+  },
+  {
+   "title": "Try a Little Tenderness",
+   "artist": "Otis Redding",
+   "year": 1964
+  },
+  {
+   "title": "Lovin' You",
+   "artist": "Minnie Riperton",
+   "year": 1974
+  },
+  {
+   "title": "Killing Me Softly With His Song",
+   "artist": "Roberta Flack",
+   "year": 1973
+  },
+  {
+   "title": "Human Nature",
+   "artist": "Michael Jackson",
+   "year": 1982
+  },
+  {
+   "title": "Jezebel",
+   "artist": "Sade",
    "year": 1985
   },
   {
-   "title": "Take the Box",
-   "artist": "Amy Winehouse",
-   "year": 2003
-  },
-  {
-   "title": "Stronger Than Me",
+   "title": "Fuck Me Pumps",
    "artist": "Amy Winehouse",
    "year": 2003
   },
@@ -774,99 +819,9 @@
    "year": 1982
   },
   {
-   "title": "Wishing on a Star",
-   "artist": "Rose Royce",
-   "year": 1977
-  },
-  {
-   "title": "I Need a Dollar",
-   "artist": "Aloe Blacc",
-   "year": 2010
-  },
-  {
-   "title": "Give Me the Night",
-   "artist": "George Benson",
-   "year": 1980
-  },
-  {
-   "title": "Joy Inside My Tears",
-   "artist": "Stevie Wonder",
-   "year": 1976
-  },
-  {
-   "title": "Lovin' You",
-   "artist": "Minnie Riperton",
-   "year": 1974
-  },
-  {
-   "title": "Human Nature",
-   "artist": "Michael Jackson",
-   "year": 1982
-  },
-  {
-   "title": "Green Eyes",
-   "artist": "Erykah Badu",
-   "year": 2000
-  },
-  {
    "title": "Lady",
    "artist": "D'Angelo",
    "year": 1995
-  },
-  {
-   "title": "I Can't Help It",
-   "artist": "Michael Jackson",
-   "year": 1979
-  },
-  {
-   "title": "Window Seat",
-   "artist": "Erykah Badu",
-   "year": 2009
-  },
-  {
-   "title": "Bring It on Home to Me",
-   "artist": "Sam Cooke",
-   "year": 1962
-  },
-  {
-   "title": "God Is Love",
-   "artist": "Marvin Gaye",
-   "year": 1971
-  },
-  {
-   "title": "Killing Me Softly With His Song",
-   "artist": "Roberta Flack",
-   "year": 1973
-  },
-  {
-   "title": "...& On",
-   "artist": "Erykah Badu",
-   "year": 1997
-  },
-  {
-   "title": "(You Make Me Feel Like) a Natural Woman",
-   "artist": "Aretha Franklin",
-   "year": 1967
-  },
-  {
-   "title": "King of Sorrow",
-   "artist": "Sade",
-   "year": 2000
-  },
-  {
-   "title": "Orange Moon",
-   "artist": "Erykah Badu",
-   "year": 2000
-  },
-  {
-   "title": "Only When I'm Dreaming",
-   "artist": "Minnie Riperton",
-   "year": 1970
-  },
-  {
-   "title": "Son of a Preacher Man",
-   "artist": "Dusty Springfield",
-   "year": 1968
   },
   {
    "title": "Make You Feel My Love",
@@ -874,9 +829,14 @@
    "year": 2008
   },
   {
-   "title": "Ordinary Pain",
-   "artist": "Stevie Wonder",
-   "year": 1976
+   "title": "I Can't Help It",
+   "artist": "Michael Jackson",
+   "year": 1979
+  },
+  {
+   "title": "Give Me the Night",
+   "artist": "George Benson",
+   "year": 1980
   },
   {
    "title": "Right On",
@@ -884,24 +844,39 @@
    "year": 1971
   },
   {
-   "title": "Jezebel",
-   "artist": "Sade",
-   "year": 1985
+   "title": "(You Make Me Feel Like) a Natural Woman",
+   "artist": "Aretha Franklin",
+   "year": 1967
   },
   {
-   "title": "All Night",
-   "artist": "Beyoncé",
-   "year": 2016
-  },
-  {
-   "title": "Come Get to This",
+   "title": "Save the Children",
    "artist": "Marvin Gaye",
-   "year": 1973
+   "year": 1971
   },
   {
-   "title": "Feeling Good",
-   "artist": "Nina Simone",
-   "year": 1965
+   "title": "Half Time",
+   "artist": "Amy Winehouse",
+   "year": 2011
+  },
+  {
+   "title": "King of Sorrow",
+   "artist": "Sade",
+   "year": 2000
+  },
+  {
+   "title": "...& On",
+   "artist": "Erykah Badu",
+   "year": 1997
+  },
+  {
+   "title": "Wishing on a Star",
+   "artist": "Rose Royce",
+   "year": 1977
+  },
+  {
+   "title": "Orange Moon",
+   "artist": "Erykah Badu",
+   "year": 2000
   },
   {
    "title": "Come Live With Me Angel",
@@ -909,14 +884,54 @@
    "year": 1976
   },
   {
-   "title": "At Your Best (You Are Love)",
-   "artist": "Aaliyah",
-   "year": 1994
+   "title": "Bring It on Home to Me",
+   "artist": "Sam Cooke",
+   "year": 1962
   },
   {
-   "title": "Next Lifetime",
+   "title": "Feeling Good",
+   "artist": "Nina Simone",
+   "year": 1965
+  },
+  {
+   "title": "So In Love",
+   "artist": "Curtis Mayfield",
+   "year": 1975
+  },
+  {
+   "title": "Joy Inside My Tears",
+   "artist": "Stevie Wonder",
+   "year": 1976
+  },
+  {
+   "title": "Green Eyes",
    "artist": "Erykah Badu",
-   "year": 1997
+   "year": 2000
+  },
+  {
+   "title": "Come Get to This",
+   "artist": "Marvin Gaye",
+   "year": 1973
+  },
+  {
+   "title": "All Night",
+   "artist": "Beyoncé",
+   "year": 2016
+  },
+  {
+   "title": "Son of a Preacher Man",
+   "artist": "Dusty Springfield",
+   "year": 1968
+  },
+  {
+   "title": "Take the Box",
+   "artist": "Amy Winehouse",
+   "year": 2003
+  },
+  {
+   "title": "Lose Control",
+   "artist": "Teddy Swims",
+   "year": 2023
   },
   {
    "title": "Kiss from a Rose",
@@ -929,49 +944,24 @@
    "year": 1997
   },
   {
-   "title": "Ain't No Way",
-   "artist": "Aretha Franklin",
-   "year": 1968
+   "title": "Cherry Pie",
+   "artist": "Sade",
+   "year": 1984
   },
   {
-   "title": "Save the Children",
-   "artist": "Marvin Gaye",
-   "year": 1971
-  },
-  {
-   "title": "Empire State of Mind (Part II) Broken Down",
-   "artist": "Alicia Keys",
+   "title": "Window Seat",
+   "artist": "Erykah Badu",
    "year": 2009
   },
   {
-   "title": "So In Love",
-   "artist": "Curtis Mayfield",
-   "year": 1975
+   "title": "Next Lifetime",
+   "artist": "Erykah Badu",
+   "year": 1997
   },
   {
-   "title": "Age Ain't Nothing but a Number",
-   "artist": "Aaliyah",
-   "year": 1994
-  },
-  {
-   "title": "Lose Control",
-   "artist": "Teddy Swims",
-   "year": 2023
-  },
-  {
-   "title": "I Like It",
-   "artist": "DeBarge",
-   "year": 1982
-  },
-  {
-   "title": "Visions",
+   "title": "Do I Do",
    "artist": "Stevie Wonder",
-   "year": 1973
-  },
-  {
-   "title": "Home Again",
-   "artist": "Michael Kiwanuka",
-   "year": 2012
+   "year": 1982
   },
   {
    "title": "Other Side Of The Game",
@@ -979,29 +969,39 @@
    "year": 1997
   },
   {
+   "title": "Love Train",
+   "artist": "The O'Jays",
+   "year": 1972
+  },
+  {
    "title": "How Long Do I Have To Wait For You?",
    "artist": "Sharon Jones and the Dap-Kings",
    "year": 2005
   },
   {
-   "title": "The Worst",
-   "artist": "Jhené Aiko",
-   "year": 2013
+   "title": "At Your Best (You Are Love)",
+   "artist": "Aaliyah",
+   "year": 1994
   },
   {
-   "title": "So Fine",
-   "artist": "Mint Condition",
-   "year": 1993
+   "title": "Ordinary Pain",
+   "artist": "Stevie Wonder",
+   "year": 1976
   },
   {
-   "title": "Cigarettes and Coffee",
-   "artist": "Otis Redding",
-   "year": 1966
+   "title": "The World (Is Going Up in Flames)",
+   "artist": "Charles Bradley",
+   "year": 2011
   },
   {
-   "title": "Cherry Pie",
-   "artist": "Sade",
-   "year": 1984
+   "title": "Home Again",
+   "artist": "Michael Kiwanuka",
+   "year": 2012
+  },
+  {
+   "title": "Hometown Glory",
+   "artist": "Adele",
+   "year": 2007
   }
  ]
 }

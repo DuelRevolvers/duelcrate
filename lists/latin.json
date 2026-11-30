@@ -1,7 +1,7 @@
 {
  "name": "Latin",
  "tag": "latin",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Livin' La Vida Loca",
@@ -19,14 +19,14 @@
    "year": 2001
   },
   {
-   "title": "Danza Kuduro",
-   "artist": "Don Omar",
-   "year": 2010
-  },
-  {
    "title": "Señorita",
    "artist": "Shawn Mendes",
    "year": 2019
+  },
+  {
+   "title": "Danza Kuduro",
+   "artist": "Don Omar",
+   "year": 2010
   },
   {
    "title": "Moscow Mule",
@@ -69,14 +69,29 @@
    "year": 2002
   },
   {
-   "title": "Evil Ways",
-   "artist": "Santana",
-   "year": 1969
+   "title": "Suavemente",
+   "artist": "Elvis Crespo",
+   "year": 1998
   },
   {
    "title": "Let's Get Loud",
    "artist": "Jennifer Lopez",
    "year": 1999
+  },
+  {
+   "title": "Como La Flor",
+   "artist": "Selena",
+   "year": 1992
+  },
+  {
+   "title": "Amor Prohibido",
+   "artist": "Selena",
+   "year": 1994
+  },
+  {
+   "title": "Evil Ways",
+   "artist": "Santana",
+   "year": 1969
   },
   {
    "title": "Oye Como Va",
@@ -89,19 +104,9 @@
    "year": 1997
   },
   {
-   "title": "Como La Flor",
-   "artist": "Selena",
-   "year": 1992
-  },
-  {
    "title": "La Bamba",
    "artist": "Los Lobos",
    "year": 1987
-  },
-  {
-   "title": "Amor Prohibido",
-   "artist": "Selena",
-   "year": 1994
   },
   {
    "title": "Ojitos Lindos",
@@ -109,13 +114,28 @@
    "year": 2022
   },
   {
+   "title": "Bongo Bong",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Caraluna",
+   "artist": "Bacilos",
+   "year": 2002
+  },
+  {
    "title": "Addicted to You",
    "artist": "Shakira",
    "year": 2010
   },
   {
-   "title": "Bongo Bong",
-   "artist": "Manu Chao",
+   "title": "El cuarto de tula",
+   "artist": "Buena Vista Social Club",
+   "year": 1997
+  },
+  {
+   "title": "Ciega, Sordomuda",
+   "artist": "Shakira",
    "year": 1998
   },
   {
@@ -129,7 +149,12 @@
    "year": 2001
   },
   {
-   "title": "El cuarto de tula",
+   "title": "Corazón partío",
+   "artist": "Alejandro Sanz",
+   "year": 1997
+  },
+  {
+   "title": "Dos Gardenias",
    "artist": "Buena Vista Social Club",
    "year": 1997
   },
@@ -139,34 +164,9 @@
    "year": 2009
   },
   {
-   "title": "Ciega, Sordomuda",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "Frijolero",
-   "artist": "Molotov",
-   "year": 2002
-  },
-  {
-   "title": "Ojos Así",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "Caraluna",
-   "artist": "Bacilos",
-   "year": 2002
-  },
-  {
-   "title": "Te Aviso, Te Anuncio (Tango)",
-   "artist": "Shakira",
-   "year": 2001
-  },
-  {
-   "title": "La Vida Es Un Carnaval",
-   "artist": "Celia Cruz",
-   "year": 1998
+   "title": "Candela",
+   "artist": "Buena Vista Social Club",
+   "year": 1997
   },
   {
    "title": "Limón y Sal",
@@ -174,22 +174,17 @@
    "year": 2006
   },
   {
-   "title": "Candela",
+   "title": "Frijolero",
+   "artist": "Molotov",
+   "year": 2002
+  },
+  {
+   "title": "De camino a la vereda",
    "artist": "Buena Vista Social Club",
    "year": 1997
   },
   {
-   "title": "Dos Gardenias",
-   "artist": "Buena Vista Social Club",
-   "year": 1997
-  },
-  {
-   "title": "Corazón partío",
-   "artist": "Alejandro Sanz",
-   "year": 1997
-  },
-  {
-   "title": "Si Te Vas",
+   "title": "Ojos Así",
    "artist": "Shakira",
    "year": 1998
   },
@@ -199,13 +194,13 @@
    "year": 2001
   },
   {
-   "title": "Me Enamora",
-   "artist": "Juanes",
-   "year": 2007
+   "title": "Día de Enero",
+   "artist": "Shakira",
+   "year": 2005
   },
   {
-   "title": "Clandestino",
-   "artist": "Manu Chao",
+   "title": "La Vida Es Un Carnaval",
+   "artist": "Celia Cruz",
    "year": 1998
   },
   {
@@ -214,19 +209,29 @@
    "year": 1997
   },
   {
-   "title": "Inolvidable",
-   "artist": "Reik",
-   "year": 2008
+   "title": "Te Aviso, Te Anuncio (Tango)",
+   "artist": "Shakira",
+   "year": 2001
   },
   {
-   "title": "De camino a la vereda",
-   "artist": "Buena Vista Social Club",
-   "year": 1997
+   "title": "Si Te Vas",
+   "artist": "Shakira",
+   "year": 1998
   },
   {
    "title": "Que Lloro",
    "artist": "Sin Bandera",
    "year": 2003
+  },
+  {
+   "title": "Clandestino",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Me Enamora",
+   "artist": "Juanes",
+   "year": 2007
   },
   {
    "title": "Mi Primer Millon",
@@ -244,29 +249,14 @@
    "year": 2001
   },
   {
-   "title": "Lento",
-   "artist": "Julieta Venegas",
-   "year": 2003
-  },
-  {
-   "title": "Waiting",
-   "artist": "Santana",
-   "year": 1969
-  },
-  {
-   "title": "Nada Valgo Sin Tu Amor",
-   "artist": "Juanes",
-   "year": 2004
-  },
-  {
-   "title": "Desaparecido",
-   "artist": "Manu Chao",
-   "year": 1998
-  },
-  {
    "title": "Taboo",
    "artist": "Don Omar",
    "year": 2010
+  },
+  {
+   "title": "Lento",
+   "artist": "Julieta Venegas",
+   "year": 2003
   },
   {
    "title": "El carretero",
@@ -279,9 +269,19 @@
    "year": 2004
   },
   {
-   "title": "I Like It",
-   "artist": "Enrique Iglesias",
-   "year": 2010
+   "title": "Nada Valgo Sin Tu Amor",
+   "artist": "Juanes",
+   "year": 2004
+  },
+  {
+   "title": "Desaparecido",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Inolvidable",
+   "artist": "Reik",
+   "year": 2008
   },
   {
    "title": "Niño",
@@ -294,39 +294,19 @@
    "year": 1998
   },
   {
-   "title": "I Like It Like That",
-   "artist": "Pete Rodriguez",
-   "year": 1967
-  },
-  {
-   "title": "Me muero",
-   "artist": "La Quinta Estación",
-   "year": 2006
-  },
-  {
    "title": "Antología",
    "artist": "Shakira",
    "year": 1995
   },
   {
-   "title": "Savor",
-   "artist": "Santana",
-   "year": 1969
+   "title": "I Like It Like That",
+   "artist": "Pete Rodriguez",
+   "year": 1967
   },
   {
-   "title": "La Paga",
-   "artist": "Juanes",
-   "year": 2002
-  },
-  {
-   "title": "Dale Don Dale",
-   "artist": "Don Omar",
-   "year": 2003
-  },
-  {
-   "title": "Loba",
-   "artist": "Shakira",
-   "year": 2009
+   "title": "I Like It",
+   "artist": "Enrique Iglesias",
+   "year": 2010
   },
   {
    "title": "Andar Conmigo",
@@ -334,34 +314,9 @@
    "year": 2003
   },
   {
-   "title": "Jingo",
-   "artist": "Santana",
-   "year": 1969
-  },
-  {
-   "title": "Soul Sacrifice",
-   "artist": "Santana",
-   "year": 1969
-  },
-  {
-   "title": "Pies Descalzos, Sueños Blancos",
-   "artist": "Shakira",
-   "year": 1995
-  },
-  {
-   "title": "Despacito",
-   "artist": "Luis Fonsi",
-   "year": 2017
-  },
-  {
-   "title": "Ai se eu te pego",
-   "artist": "Michel Teló",
-   "year": 2011
-  },
-  {
-   "title": "You Just Don't Care",
-   "artist": "Santana",
-   "year": 1969
+   "title": "Me muero",
+   "artist": "La Quinta Estación",
+   "year": 2006
   },
   {
    "title": "Baila Esta Cumbia",
@@ -379,9 +334,34 @@
    "year": 1993
   },
   {
+   "title": "Dale Don Dale",
+   "artist": "Don Omar",
+   "year": 2003
+  },
+  {
+   "title": "Despacito",
+   "artist": "Luis Fonsi",
+   "year": 2017
+  },
+  {
+   "title": "Soul Sacrifice",
+   "artist": "Santana",
+   "year": 1969
+  },
+  {
    "title": "Si Una Vez",
    "artist": "Selena",
    "year": 1994
+  },
+  {
+   "title": "Loba",
+   "artist": "Shakira",
+   "year": 2009
+  },
+  {
+   "title": "Jingo",
+   "artist": "Santana",
+   "year": 1969
   },
   {
    "title": "Amor de loca juventud",
@@ -389,29 +369,14 @@
    "year": 1997
   },
   {
-   "title": "Gotas De Agua Dulce",
-   "artist": "Juanes",
-   "year": 2007
-  },
-  {
-   "title": "Persuasion",
-   "artist": "Santana",
-   "year": 1969
-  },
-  {
-   "title": "Dile",
-   "artist": "Don Omar",
-   "year": 2003
-  },
-  {
-   "title": "Dos Locos",
-   "artist": "Monchy & Alexandra",
-   "year": 2002
-  },
-  {
    "title": "Torero",
    "artist": "Chayanne",
    "year": 2002
+  },
+  {
+   "title": "Ai se eu te pego",
+   "artist": "Michel Teló",
+   "year": 2011
   },
   {
    "title": "Murmullo",
@@ -419,14 +384,24 @@
    "year": 1997
   },
   {
-   "title": "Paradinha",
-   "artist": "Anitta",
-   "year": 2017
+   "title": "Waiting",
+   "artist": "Santana",
+   "year": 1969
   },
   {
-   "title": "Volare (Nel Blu Di Pinto Di Blu)",
-   "artist": "Gipsy Kings",
-   "year": 2011
+   "title": "La Paga",
+   "artist": "Juanes",
+   "year": 2002
+  },
+  {
+   "title": "Dile",
+   "artist": "Don Omar",
+   "year": 2003
+  },
+  {
+   "title": "Pies Descalzos, Sueños Blancos",
+   "artist": "Shakira",
+   "year": 1995
   },
   {
    "title": "Orgullecida",
@@ -434,19 +409,24 @@
    "year": 1997
   },
   {
-   "title": "Me Llaman Calle",
-   "artist": "Manu Chao",
+   "title": "Dos Locos",
+   "artist": "Monchy & Alexandra",
+   "year": 2002
+  },
+  {
+   "title": "Volare (Nel Blu Di Pinto Di Blu)",
+   "artist": "Gipsy Kings",
+   "year": 2011
+  },
+  {
+   "title": "Gotas De Agua Dulce",
+   "artist": "Juanes",
    "year": 2007
   },
   {
-   "title": "Me Voy",
-   "artist": "Julieta Venegas",
-   "year": 2006
-  },
-  {
-   "title": "Subeme la radio",
-   "artist": "Enrique Iglesias",
-   "year": 2017
+   "title": "Savor",
+   "artist": "Santana",
+   "year": 1969
   },
   {
    "title": "Lo Hecho Está Hecho",
@@ -454,19 +434,14 @@
    "year": 2009
   },
   {
-   "title": "Todo Se Transforma",
-   "artist": "Jorge Drexler",
-   "year": 2004
+   "title": "Me Voy",
+   "artist": "Julieta Venegas",
+   "year": 2006
   },
   {
-   "title": "Salomé",
-   "artist": "Chayanne",
-   "year": 1998
-  },
-  {
-   "title": "Hero",
-   "artist": "Enrique Iglesias",
-   "year": 2001
+   "title": "You Just Don't Care",
+   "artist": "Santana",
+   "year": 1969
   },
   {
    "title": "Mi Gente",
@@ -474,9 +449,14 @@
    "year": 2018
   },
   {
-   "title": "Macarena",
-   "artist": "Los Del Rio",
-   "year": 1993
+   "title": "Subeme la radio",
+   "artist": "Enrique Iglesias",
+   "year": 2017
+  },
+  {
+   "title": "Todo Se Transforma",
+   "artist": "Jorge Drexler",
+   "year": 2004
   },
   {
    "title": "Pepas",
@@ -484,24 +464,14 @@
    "year": 2021
   },
   {
-   "title": "Para Tu Amor",
-   "artist": "Juanes",
-   "year": 2004
+   "title": "Paradinha",
+   "artist": "Anitta",
+   "year": 2017
   },
   {
-   "title": "Vuelve",
-   "artist": "Ricky Martin",
-   "year": 1993
-  },
-  {
-   "title": "No Me Doy Por Vencido",
-   "artist": "Luis Fonsi",
-   "year": 2008
-  },
-  {
-   "title": "Vivir Mi Vida",
-   "artist": "Marc Anthony",
-   "year": 2013
+   "title": "Persuasion",
+   "artist": "Santana",
+   "year": 1969
   },
   {
    "title": "La Bayamesa",
@@ -509,9 +479,29 @@
    "year": 1997
   },
   {
+   "title": "Heaven",
+   "artist": "Los Lonely Boys",
+   "year": 2003
+  },
+  {
+   "title": "Para Tu Amor",
+   "artist": "Juanes",
+   "year": 2004
+  },
+  {
+   "title": "Hero",
+   "artist": "Enrique Iglesias",
+   "year": 2001
+  },
+  {
    "title": "La Primavera",
    "artist": "Manu Chao",
    "year": 2001
+  },
+  {
+   "title": "Salomé",
+   "artist": "Chayanne",
+   "year": 1998
   },
   {
    "title": "Downtown",
@@ -519,19 +509,29 @@
    "year": 2017
   },
   {
-   "title": "Dreaming of You",
-   "artist": "Selena",
-   "year": 1995
-  },
-  {
    "title": "Procura",
    "artist": "Chichi Peralta",
    "year": 2001
   },
   {
-   "title": "Nunca Me Acuerdo de Olvidarte",
-   "artist": "Shakira",
-   "year": 2014
+   "title": "No Me Doy Por Vencido",
+   "artist": "Luis Fonsi",
+   "year": 2008
+  },
+  {
+   "title": "Me Llaman Calle",
+   "artist": "Manu Chao",
+   "year": 2007
+  },
+  {
+   "title": "Macarena",
+   "artist": "Los Del Rio",
+   "year": 1993
+  },
+  {
+   "title": "Un Beso",
+   "artist": "Aventura",
+   "year": 2005
   },
   {
    "title": "Buena Vista Social Club",
@@ -544,19 +544,9 @@
    "year": 1992
   },
   {
-   "title": "Rosas",
-   "artist": "La Oreja de Van Gogh",
-   "year": 2000
-  },
-  {
-   "title": "Un Beso",
-   "artist": "Aventura",
-   "year": 2005
-  },
-  {
-   "title": "Objection (Tango)",
-   "artist": "Shakira",
-   "year": 2001
+   "title": "Dreaming of You",
+   "artist": "Selena",
+   "year": 1995
   },
   {
    "title": "Labios Compartidos",
@@ -564,14 +554,29 @@
    "year": 2006
   },
   {
-   "title": "Fruta Fresca",
-   "artist": "Carlos Vives",
-   "year": 1999
+   "title": "Rosas",
+   "artist": "La Oreja de Van Gogh",
+   "year": 2000
   },
   {
-   "title": "Heaven",
-   "artist": "Los Lonely Boys",
-   "year": 2003
+   "title": "Rechazame",
+   "artist": "Prince Royce",
+   "year": 2010
+  },
+  {
+   "title": "Vuelve",
+   "artist": "Ricky Martin",
+   "year": 1993
+  },
+  {
+   "title": "1977",
+   "artist": "Ana Tijoux",
+   "year": 2009
+  },
+  {
+   "title": "Ain't It Funny",
+   "artist": "Jennifer Lopez",
+   "year": 2001
   },
   {
    "title": "Mi Corazoncito",
@@ -579,8 +584,43 @@
    "year": 2006
   },
   {
-   "title": "Ain't It Funny",
-   "artist": "Jennifer Lopez",
+   "title": "Pero Me Acuerdo de Tí",
+   "artist": "Christina Aguilera",
+   "year": 2000
+  },
+  {
+   "title": "Vivir Mi Vida",
+   "artist": "Marc Anthony",
+   "year": 2013
+  },
+  {
+   "title": "Donde Estas Corazon",
+   "artist": "Shakira",
+   "year": 1995
+  },
+  {
+   "title": "Cuando nadie me ve",
+   "artist": "Alejandro Sanz",
+   "year": 2000
+  },
+  {
+   "title": "Nunca Me Acuerdo de Olvidarte",
+   "artist": "Shakira",
+   "year": 2014
+  },
+  {
+   "title": "La Pared",
+   "artist": "Shakira",
+   "year": 2005
+  },
+  {
+   "title": "Querida",
+   "artist": "Juan Gabriel",
+   "year": 1984
+  },
+  {
+   "title": "Objection (Tango)",
+   "artist": "Shakira",
    "year": 2001
   },
   {
@@ -589,174 +629,14 @@
    "year": 2001
   },
   {
-   "title": "Pero Me Acuerdo de Tí",
-   "artist": "Christina Aguilera",
-   "year": 2000
-  },
-  {
-   "title": "Magalenha",
-   "artist": "Sérgio Mendes",
-   "year": 1992
-  },
-  {
-   "title": "Cuando nadie me ve",
-   "artist": "Alejandro Sanz",
-   "year": 2000
-  },
-  {
-   "title": "Sale el Sol",
-   "artist": "Shakira",
-   "year": 2010
-  },
-  {
-   "title": "1977",
-   "artist": "Ana Tijoux",
-   "year": 2009
-  },
-  {
-   "title": "Octavo Día",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "Black Magic Woman",
-   "artist": "Santana",
-   "year": 1970
-  },
-  {
-   "title": "Gimme Tha Power",
-   "artist": "Molotov",
-   "year": 1997
-  },
-  {
    "title": "The Girl From Ipanema",
    "artist": "Stan Getz",
    "year": 1987
   },
   {
-   "title": "Lluvia",
-   "artist": "Eddie Santiago",
-   "year": 1987
-  },
-  {
-   "title": "No Creo",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "Dejaría Todo",
-   "artist": "Chayanne",
-   "year": 1998
-  },
-  {
-   "title": "Dígale",
-   "artist": "David Bisbal",
-   "year": 2002
-  },
-  {
-   "title": "Querida",
-   "artist": "Juan Gabriel",
-   "year": 1984
-  },
-  {
-   "title": "María",
-   "artist": "Ricky Martin",
-   "year": 1995
-  },
-  {
-   "title": "Piel Morena",
-   "artist": "Thalía",
-   "year": 1995
-  },
-  {
-   "title": "Smooth",
-   "artist": "Santana",
-   "year": 1992
-  },
-  {
-   "title": "Ahora Es",
-   "artist": "Wisin & Yandel",
-   "year": 2008
-  },
-  {
-   "title": "Samba de Janeiro",
-   "artist": "Bellini",
-   "year": 1996
-  },
-  {
-   "title": "Con los Años Que Me Quedan",
-   "artist": "Gloria Estefan",
-   "year": 1993
-  },
-  {
-   "title": "Donde Estas Corazon",
-   "artist": "Shakira",
-   "year": 1995
-  },
-  {
-   "title": "La Cura",
-   "artist": "Frankie Ruiz",
-   "year": 1999
-  },
-  {
-   "title": "Pecado",
-   "artist": "Caetano Veloso",
-   "year": 1993
-  },
-  {
-   "title": "Minha Galera",
-   "artist": "Manu Chao",
-   "year": 1998
-  },
-  {
-   "title": "Tú",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "Welcome to Tijuana",
-   "artist": "Manu Chao",
-   "year": 1998
-  },
-  {
-   "title": "Dónde Están los Ladrones",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "La Tortura",
-   "artist": "Shakira",
-   "year": 2005
-  },
-  {
-   "title": "Rompe",
-   "artist": "Daddy Yankee",
-   "year": 2005
-  },
-  {
-   "title": "Bailando",
-   "artist": "Paradisio",
-   "year": 1995
-  },
-  {
-   "title": "Mandinga",
-   "artist": "Rubén González",
-   "year": 1997
-  },
-  {
-   "title": "Que vuelvas",
-   "artist": "Shakira",
-   "year": 1998
-  },
-  {
-   "title": "La Pared",
-   "artist": "Shakira",
-   "year": 2005
-  },
-  {
-   "title": "Lloraras",
-   "artist": "Oscar D'León",
-   "year": 1989
+   "title": "Feliz Navidad",
+   "artist": "José Feliciano",
+   "year": 1970
   },
   {
    "title": "A Mi Manera (Comme D'habitude)",
@@ -764,14 +644,59 @@
    "year": 2014
   },
   {
-   "title": "Malagueña Salerosa",
-   "artist": "Chingon",
-   "year": 2004
+   "title": "Gimme Tha Power",
+   "artist": "Molotov",
+   "year": 1997
   },
   {
-   "title": "La Negra Tiene Tumbao",
-   "artist": "Celia Cruz",
-   "year": 2012
+   "title": "Smooth",
+   "artist": "Santana",
+   "year": 1992
+  },
+  {
+   "title": "Dejaría Todo",
+   "artist": "Chayanne",
+   "year": 1998
+  },
+  {
+   "title": "Sale el Sol",
+   "artist": "Shakira",
+   "year": 2010
+  },
+  {
+   "title": "Lluvia",
+   "artist": "Eddie Santiago",
+   "year": 1987
+  },
+  {
+   "title": "Dígale",
+   "artist": "David Bisbal",
+   "year": 2002
+  },
+  {
+   "title": "Aguas de Marco",
+   "artist": "Cibo Matto",
+   "year": 1996
+  },
+  {
+   "title": "Pecado",
+   "artist": "Caetano Veloso",
+   "year": 1993
+  },
+  {
+   "title": "Piel Morena",
+   "artist": "Thalía",
+   "year": 1995
+  },
+  {
+   "title": "La Tortura",
+   "artist": "Shakira",
+   "year": 2005
+  },
+  {
+   "title": "Tú",
+   "artist": "Shakira",
+   "year": 1998
   },
   {
    "title": "I Need to Know",
@@ -784,9 +709,69 @@
    "year": 1995
   },
   {
-   "title": "Mr Bobby",
-   "artist": "Manu Chao",
-   "year": 1998
+   "title": "Tal Vez",
+   "artist": "Ricky Martin",
+   "year": 2003
+  },
+  {
+   "title": "Rompe",
+   "artist": "Daddy Yankee",
+   "year": 2005
+  },
+  {
+   "title": "Bailando",
+   "artist": "Paradisio",
+   "year": 1995
+  },
+  {
+   "title": "Fruta Fresca",
+   "artist": "Carlos Vives",
+   "year": 1999
+  },
+  {
+   "title": "Malagueña Salerosa",
+   "artist": "Chingon",
+   "year": 2004
+  },
+  {
+   "title": "Samba de Janeiro",
+   "artist": "Bellini",
+   "year": 1996
+  },
+  {
+   "title": "Magalenha",
+   "artist": "Sérgio Mendes",
+   "year": 1992
+  },
+  {
+   "title": "Mandinga",
+   "artist": "Rubén González",
+   "year": 1997
+  },
+  {
+   "title": "La Negra Tiene Tumbao",
+   "artist": "Celia Cruz",
+   "year": 2012
+  },
+  {
+   "title": "María",
+   "artist": "Ricky Martin",
+   "year": 1995
+  },
+  {
+   "title": "La Cura",
+   "artist": "Frankie Ruiz",
+   "year": 1999
+  },
+  {
+   "title": "Felices los 4",
+   "artist": "Maluma",
+   "year": 2017
+  },
+  {
+   "title": "Impacto",
+   "artist": "Daddy Yankee",
+   "year": 2007
   },
   {
    "title": "El Matador",
@@ -794,14 +779,14 @@
    "year": 1996
   },
   {
-   "title": "Tal Vez",
-   "artist": "Ricky Martin",
-   "year": 2003
+   "title": "Ahora Es",
+   "artist": "Wisin & Yandel",
+   "year": 2008
   },
   {
-   "title": "Todo cambia",
-   "artist": "Mercedes Sosa",
-   "year": 1984
+   "title": "Lloraras",
+   "artist": "Oscar D'León",
+   "year": 1989
   },
   {
    "title": "PROVENZA",
@@ -809,28 +794,28 @@
    "year": 2022
   },
   {
-   "title": "Je ne t'aime plus",
+   "title": "California Dreamin'",
+   "artist": "José Feliciano",
+   "year": 1968
+  },
+  {
+   "title": "Minha Galera",
    "artist": "Manu Chao",
    "year": 1998
   },
   {
-   "title": "La Vida Tombola",
-   "artist": "Manu Chao",
-   "year": 2007
+   "title": "Conga",
+   "artist": "Gloria Estefan",
+   "year": 1992
   },
   {
-   "title": "Por El Suelo",
-   "artist": "Manu Chao",
-   "year": 1998
+   "title": "Petit Pays",
+   "artist": "Cesária Évora",
+   "year": 1995
   },
   {
-   "title": "Me Va a Extrañar",
-   "artist": "Ricardo Montaner",
-   "year": 2005
-  },
-  {
-   "title": "Be With You",
-   "artist": "Enrique Iglesias",
+   "title": "Waiting for Tonight",
+   "artist": "Jennifer Lopez",
    "year": 1999
   },
   {
@@ -839,14 +824,9 @@
    "year": 1996
   },
   {
-   "title": "Fiesta De Locos",
-   "artist": "Calle 13",
-   "year": 2008
-  },
-  {
-   "title": "Takin' Back My Love",
+   "title": "Be With You",
    "artist": "Enrique Iglesias",
-   "year": 2008
+   "year": 1999
   },
   {
    "title": "Un Siglo Sin Ti",
@@ -854,44 +834,24 @@
    "year": 2003
   },
   {
-   "title": "Volare",
-   "artist": "Gipsy Kings",
+   "title": "Welcome to Tijuana",
+   "artist": "Manu Chao",
    "year": 1998
   },
   {
-   "title": "Impacto",
-   "artist": "Daddy Yankee",
-   "year": 2007
-  },
-  {
-   "title": "Infatuation",
-   "artist": "Christina Aguilera",
-   "year": 2002
-  },
-  {
-   "title": "Waiting for Tonight",
-   "artist": "Jennifer Lopez",
-   "year": 1999
-  },
-  {
-   "title": "Petit Pays",
-   "artist": "Cesária Évora",
-   "year": 1995
-  },
-  {
-   "title": "Conga",
-   "artist": "Gloria Estefan",
-   "year": 1992
-  },
-  {
-   "title": "Que me quedes tú",
+   "title": "Octavo Día",
    "artist": "Shakira",
-   "year": 2001
+   "year": 1998
   },
   {
-   "title": "Felices los 4",
-   "artist": "Maluma",
-   "year": 2017
+   "title": "Je ne t'aime plus",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Volare",
+   "artist": "Gipsy Kings",
+   "year": 1998
   },
   {
    "title": "Aquellos Ojos Verdes",
@@ -899,9 +859,14 @@
    "year": 1999
   },
   {
-   "title": "Denia",
-   "artist": "Manu Chao",
-   "year": 2001
+   "title": "Maria Maria",
+   "artist": "Santana",
+   "year": 2000
+  },
+  {
+   "title": "Falsas Esperanzas",
+   "artist": "Christina Aguilera",
+   "year": 2000
   },
   {
    "title": "Tu Con El",
@@ -909,14 +874,49 @@
    "year": 1996
   },
   {
+   "title": "Infatuation",
+   "artist": "Christina Aguilera",
+   "year": 2002
+  },
+  {
+   "title": "Black Magic Woman",
+   "artist": "Santana",
+   "year": 1970
+  },
+  {
+   "title": "Por El Suelo",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Takin' Back My Love",
+   "artist": "Enrique Iglesias",
+   "year": 2008
+  },
+  {
+   "title": "Todo cambia",
+   "artist": "Mercedes Sosa",
+   "year": 1984
+  },
+  {
+   "title": "Mr Bobby",
+   "artist": "Manu Chao",
+   "year": 1998
+  },
+  {
+   "title": "Fiesta De Locos",
+   "artist": "Calle 13",
+   "year": 2008
+  },
+  {
    "title": "En Tus Pupilas",
    "artist": "Shakira",
    "year": 2005
   },
   {
-   "title": "Un Poco de Amor",
-   "artist": "Shakira",
-   "year": 1995
+   "title": "Con los Años Que Me Quedan",
+   "artist": "Gloria Estefan",
+   "year": 1993
   },
   {
    "title": "Si Antes Te Hubiera Conocido",
@@ -924,49 +924,14 @@
    "year": 2024
   },
   {
-   "title": "DÁKITI",
-   "artist": "Bad Bunny",
-   "year": 2020
+   "title": "Que me quedes tú",
+   "artist": "Shakira",
+   "year": 2001
   },
   {
-   "title": "La Despedida",
-   "artist": "Manu Chao",
+   "title": "No Creo",
+   "artist": "Shakira",
    "year": 1998
-  },
-  {
-   "title": "Lambada",
-   "artist": "Kaoma",
-   "year": 1989
-  },
-  {
-   "title": "Contigo En La Distancia",
-   "artist": "Caetano Veloso",
-   "year": 1994
-  },
-  {
-   "title": "Suelta Mi Mano",
-   "artist": "Sin Bandera",
-   "year": 2005
-  },
-  {
-   "title": "La marea",
-   "artist": "Manu Chao",
-   "year": 2001
-  },
-  {
-   "title": "Merry blues",
-   "artist": "Manu Chao",
-   "year": 2001
-  },
-  {
-   "title": "Mas que nada",
-   "artist": "Sérgio Mendes",
-   "year": 1985
-  },
-  {
-   "title": "Maria Maria",
-   "artist": "Milton Nascimento",
-   "year": 1978
   },
   {
    "title": "La Despedida",
@@ -974,34 +939,69 @@
    "year": 2010
   },
   {
+   "title": "Fuego",
+   "artist": "Bomba Estéreo",
+   "year": 2008
+  },
+  {
+   "title": "Un Poco de Amor",
+   "artist": "Shakira",
+   "year": 1995
+  },
+  {
    "title": "Amarte Duele",
    "artist": "Natalia Lafourcade",
    "year": 2002
   },
   {
-   "title": "Gitana",
-   "artist": "Willie Colón",
-   "year": 1984
+   "title": "DÁKITI",
+   "artist": "Bad Bunny",
+   "year": 2020
   },
   {
-   "title": "Aunque no te pueda ver",
-   "artist": "Alex Ubago",
-   "year": 2003
+   "title": "El Amor Que Perdimos",
+   "artist": "Prince Royce",
+   "year": 2010
   },
   {
-   "title": "Invierno",
-   "artist": "Reik",
-   "year": 2006
+   "title": "La Carcacha",
+   "artist": "Selena",
+   "year": 1992
   },
   {
-   "title": "Fuera",
-   "artist": "RBD",
+   "title": "Dónde Están los Ladrones",
+   "artist": "Shakira",
+   "year": 1998
+  },
+  {
+   "title": "Puerto Rico",
+   "artist": "Vaya Con Dios",
+   "year": 1988
+  },
+  {
+   "title": "Africa Bamba",
+   "artist": "Santana",
+   "year": 1999
+  },
+  {
+   "title": "Ahora Quien",
+   "artist": "Marc Anthony",
+   "year": 2004
+  },
+  {
+   "title": "Me Va a Extrañar",
+   "artist": "Ricardo Montaner",
    "year": 2005
   },
   {
-   "title": "Fuego",
-   "artist": "Bomba Estéreo",
-   "year": 2008
+   "title": "Contigo En La Distancia",
+   "artist": "Caetano Veloso",
+   "year": 1994
+  },
+  {
+   "title": "Gitana",
+   "artist": "Willie Colón",
+   "year": 1984
   }
  ]
 }

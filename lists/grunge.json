@@ -1,7 +1,7 @@
 {
  "name": "Grunge",
  "tag": "grunge",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "songs": [
   {
    "title": "Come as You Are",
@@ -34,11 +34,6 @@
    "year": 1990
   },
   {
-   "title": "Breed",
-   "artist": "Nirvana",
-   "year": 1992
-  },
-  {
    "title": "In Bloom",
    "artist": "Nirvana",
    "year": 1991
@@ -64,6 +59,11 @@
    "year": 1990
   },
   {
+   "title": "Breed",
+   "artist": "Nirvana",
+   "year": 1992
+  },
+  {
    "title": "Dumb",
    "artist": "Nirvana",
    "year": 1992
@@ -74,14 +74,14 @@
    "year": 1990
   },
   {
-   "title": "All Apologies",
-   "artist": "Nirvana",
-   "year": 1993
-  },
-  {
    "title": "Rotten Apple",
    "artist": "Alice in Chains",
    "year": 1994
+  },
+  {
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "year": 1993
   },
   {
    "title": "Something in the Way",
@@ -89,19 +89,24 @@
    "year": 1991
   },
   {
+   "title": "Rape Me",
+   "artist": "Nirvana",
+   "year": 1993
+  },
+  {
    "title": "Bleed the Freak",
    "artist": "Alice in Chains",
    "year": 1989
   },
   {
-   "title": "Petals",
-   "artist": "Hole",
-   "year": 1998
-  },
-  {
    "title": "Fell on Black Days",
    "artist": "Soundgarden",
    "year": 1994
+  },
+  {
+   "title": "Petals",
+   "artist": "Hole",
+   "year": 1998
   },
   {
    "title": "Aneurysm",
@@ -114,14 +119,14 @@
    "year": 1996
   },
   {
-   "title": "Love Buzz",
-   "artist": "Nirvana",
-   "year": 1990
-  },
-  {
    "title": "Lounge Act",
    "artist": "Nirvana",
    "year": 1991
+  },
+  {
+   "title": "Love Buzz",
+   "artist": "Nirvana",
+   "year": 1990
   },
   {
    "title": "Territorial Pissings",
@@ -132,11 +137,6 @@
    "title": "Alive",
    "artist": "Pearl Jam",
    "year": 1992
-  },
-  {
-   "title": "Jeremy",
-   "artist": "Pearl Jam",
-   "year": 1991
   },
   {
    "title": "Serve the Servants",
@@ -154,8 +154,8 @@
    "year": 1994
   },
   {
-   "title": "Violet",
-   "artist": "Hole",
+   "title": "Jeremy",
+   "artist": "Pearl Jam",
    "year": 1991
   },
   {
@@ -164,14 +164,19 @@
    "year": 1989
   },
   {
-   "title": "Blew",
-   "artist": "Nirvana",
-   "year": 1989
-  },
-  {
    "title": "Stay Away",
    "artist": "Nirvana",
    "year": 1990
+  },
+  {
+   "title": "Violet",
+   "artist": "Hole",
+   "year": 1991
+  },
+  {
+   "title": "Blew",
+   "artist": "Nirvana",
+   "year": 1989
   },
   {
    "title": "Miss World",
@@ -214,13 +219,18 @@
    "year": 1990
   },
   {
-   "title": "Sliver",
-   "artist": "Nirvana",
+   "title": "Hunger Strike",
+   "artist": "Temple of the Dog",
    "year": 1990
   },
   {
-   "title": "Hunger Strike",
-   "artist": "Temple of the Dog",
+   "title": "Pennyroyal Tea",
+   "artist": "Nirvana",
+   "year": 1992
+  },
+  {
+   "title": "Sliver",
+   "artist": "Nirvana",
    "year": 1990
   },
   {
@@ -229,7 +239,27 @@
    "year": 1993
   },
   {
-   "title": "Pennyroyal Tea",
+   "title": "Spoonman",
+   "artist": "Soundgarden",
+   "year": 1994
+  },
+  {
+   "title": "Don't Follow",
+   "artist": "Alice in Chains",
+   "year": 1994
+  },
+  {
+   "title": "Scentless Apprentice",
+   "artist": "Nirvana",
+   "year": 1993
+  },
+  {
+   "title": "Plush",
+   "artist": "Stone Temple Pilots",
+   "year": 1992
+  },
+  {
+   "title": "Negative Creep",
    "artist": "Nirvana",
    "year": 1992
   },
@@ -239,24 +269,9 @@
    "year": 1994
   },
   {
-   "title": "Negative Creep",
+   "title": "Downer",
    "artist": "Nirvana",
-   "year": 1992
-  },
-  {
-   "title": "Spoonman",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
-   "title": "Scentless Apprentice",
-   "artist": "Nirvana",
-   "year": 1993
-  },
-  {
-   "title": "Don't Follow",
-   "artist": "Alice in Chains",
-   "year": 1994
+   "year": 1989
   },
   {
    "title": "The Day I Tried to Live",
@@ -264,29 +279,14 @@
    "year": 1993
   },
   {
-   "title": "Plush",
-   "artist": "Stone Temple Pilots",
-   "year": 1992
-  },
-  {
-   "title": "Downer",
-   "artist": "Nirvana",
+   "title": "Sea of Sorrow",
+   "artist": "Alice in Chains",
    "year": 1989
   },
   {
    "title": "Anti-Hero",
    "artist": "Taylor Swift",
    "year": 2022
-  },
-  {
-   "title": "Sea of Sorrow",
-   "artist": "Alice in Chains",
-   "year": 1989
-  },
-  {
-   "title": "Last Kiss",
-   "artist": "Pearl Jam",
-   "year": 1999
   },
   {
    "title": "Grind",
@@ -299,24 +299,14 @@
    "year": 1993
   },
   {
-   "title": "Yellow Ledbetter",
-   "artist": "Pearl Jam",
-   "year": 1995
-  },
-  {
-   "title": "Check My Brain",
+   "title": "Sludge Factory",
    "artist": "Alice in Chains",
-   "year": 2009
+   "year": 1995
   },
   {
    "title": "Radio Friendly Unit Shifter",
    "artist": "Nirvana",
    "year": 1994
-  },
-  {
-   "title": "Sludge Factory",
-   "artist": "Alice in Chains",
-   "year": 1995
   },
   {
    "title": "tourette's",
@@ -329,19 +319,14 @@
    "year": 1996
   },
   {
-   "title": "It Ain't Like That",
-   "artist": "Alice in Chains",
-   "year": 1990
+   "title": "Yellow Ledbetter",
+   "artist": "Pearl Jam",
+   "year": 1995
   },
   {
-   "title": "Far Behind",
-   "artist": "Candlebox",
-   "year": 1992
-  },
-  {
-   "title": "Say Hello 2 Heaven",
-   "artist": "Temple of the Dog",
-   "year": 1990
+   "title": "Doll Parts",
+   "artist": "Hole",
+   "year": 1991
   },
   {
    "title": "Once",
@@ -349,9 +334,14 @@
    "year": 1990
   },
   {
-   "title": "Garden",
-   "artist": "Pearl Jam",
-   "year": 1991
+   "title": "It Ain't Like That",
+   "artist": "Alice in Chains",
+   "year": 1990
+  },
+  {
+   "title": "Check My Brain",
+   "artist": "Alice in Chains",
+   "year": 2009
   },
   {
    "title": "Again",
@@ -359,9 +349,24 @@
    "year": 1995
   },
   {
+   "title": "Garden",
+   "artist": "Pearl Jam",
+   "year": 1991
+  },
+  {
+   "title": "Say Hello 2 Heaven",
+   "artist": "Temple of the Dog",
+   "year": 1990
+  },
+  {
    "title": "Would?",
    "artist": "Alice in Chains",
    "year": 1992
+  },
+  {
+   "title": "Last Kiss",
+   "artist": "Pearl Jam",
+   "year": 1999
   },
   {
    "title": "Mr. Moustache",
@@ -369,24 +374,14 @@
    "year": 1989
   },
   {
+   "title": "Floyd the Barber",
+   "artist": "Nirvana",
+   "year": 1991
+  },
+  {
    "title": "Dive",
    "artist": "Nirvana",
    "year": 1990
-  },
-  {
-   "title": "Mailman",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
-   "title": "Paper Cuts",
-   "artist": "Nirvana",
-   "year": 1989
-  },
-  {
-   "title": "I Think That I Would Die",
-   "artist": "Hole",
-   "year": 1994
   },
   {
    "title": "Creep",
@@ -394,24 +389,29 @@
    "year": 1992
   },
   {
+   "title": "I Think That I Would Die",
+   "artist": "Hole",
+   "year": 1994
+  },
+  {
+   "title": "Far Behind",
+   "artist": "Candlebox",
+   "year": 1992
+  },
+  {
+   "title": "Paper Cuts",
+   "artist": "Nirvana",
+   "year": 1989
+  },
+  {
    "title": "Frogs",
    "artist": "Alice in Chains",
    "year": 1995
   },
   {
-   "title": "Softer, Softest",
-   "artist": "Hole",
-   "year": 1994
-  },
-  {
-   "title": "Blow Up the Outside World",
+   "title": "Mailman",
    "artist": "Soundgarden",
-   "year": 1996
-  },
-  {
-   "title": "Endless, Nameless",
-   "artist": "Nirvana",
-   "year": 1991
+   "year": 1994
   },
   {
    "title": "Shame in You",
@@ -419,14 +419,9 @@
    "year": 1995
   },
   {
-   "title": "Asking for It",
-   "artist": "Hole",
-   "year": 1994
-  },
-  {
-   "title": "Scoff",
-   "artist": "Nirvana",
-   "year": 1989
+   "title": "Blow Up the Outside World",
+   "artist": "Soundgarden",
+   "year": 1996
   },
   {
    "title": "Let Me Drown",
@@ -434,19 +429,14 @@
    "year": 1994
   },
   {
-   "title": "Malibu",
-   "artist": "Hole",
+   "title": "Endless, Nameless",
+   "artist": "Nirvana",
    "year": 1991
   },
   {
-   "title": "Plump",
+   "title": "Softer, Softest",
    "artist": "Hole",
-   "year": 1993
-  },
-  {
-   "title": "Sunshine",
-   "artist": "Alice in Chains",
-   "year": 1989
+   "year": 1994
   },
   {
    "title": "Brush Away",
@@ -459,8 +449,13 @@
    "year": 1991
   },
   {
-   "title": "Porch",
-   "artist": "Pearl Jam",
+   "title": "Scoff",
+   "artist": "Nirvana",
+   "year": 1989
+  },
+  {
+   "title": "Malibu",
+   "artist": "Hole",
    "year": 1991
   },
   {
@@ -474,9 +469,19 @@
    "year": 1994
   },
   {
-   "title": "Dead & Bloated",
-   "artist": "Stone Temple Pilots",
-   "year": 1992
+   "title": "Asking for It",
+   "artist": "Hole",
+   "year": 1994
+  },
+  {
+   "title": "Swap Meet",
+   "artist": "Nirvana",
+   "year": 1989
+  },
+  {
+   "title": "Sunshine",
+   "artist": "Alice in Chains",
+   "year": 1989
   },
   {
    "title": "Trippin' on a Hole in a Paper Heart",
@@ -484,13 +489,18 @@
    "year": 1996
   },
   {
-   "title": "Stone",
-   "artist": "Alice in Chains",
-   "year": 2013
+   "title": "Porch",
+   "artist": "Pearl Jam",
+   "year": 1991
   },
   {
-   "title": "Swing on This",
-   "artist": "Alice in Chains",
+   "title": "Plump",
+   "artist": "Hole",
+   "year": 1993
+  },
+  {
+   "title": "River of Deceit",
+   "artist": "Mad Season",
    "year": 1994
   },
   {
@@ -499,23 +509,13 @@
    "year": 1988
   },
   {
-   "title": "State of Love and Trust",
-   "artist": "Pearl Jam",
-   "year": 1991
-  },
-  {
-   "title": "Burden in My Hand",
-   "artist": "Soundgarden",
-   "year": 1996
-  },
-  {
-   "title": "Them Bones",
+   "title": "Swing on This",
    "artist": "Alice in Chains",
-   "year": 1992
+   "year": 1994
   },
   {
-   "title": "Pretend We're Dead",
-   "artist": "L7",
+   "title": "Dead & Bloated",
+   "artist": "Stone Temple Pilots",
    "year": 1992
   },
   {
@@ -524,19 +524,24 @@
    "year": 1994
   },
   {
-   "title": "Confusion",
-   "artist": "Alice in Chains",
-   "year": 1990
+   "title": "Burden in My Hand",
+   "artist": "Soundgarden",
+   "year": 1996
   },
   {
-   "title": "River of Deceit",
-   "artist": "Mad Season",
-   "year": 1994
+   "title": "Stone",
+   "artist": "Alice in Chains",
+   "year": 2013
   },
   {
-   "title": "Rooster",
-   "artist": "Alice in Chains",
+   "title": "Pretend We're Dead",
+   "artist": "L7",
    "year": 1992
+  },
+  {
+   "title": "State of Love and Trust",
+   "artist": "Pearl Jam",
+   "year": 1991
   },
   {
    "title": "My Wave",
@@ -544,29 +549,19 @@
    "year": 1994
   },
   {
-   "title": "I Can't Remember",
-   "artist": "Alice in Chains",
-   "year": 1989
-  },
-  {
    "title": "Superunknown",
    "artist": "Soundgarden",
    "year": 1994
   },
   {
-   "title": "God Am",
+   "title": "Them Bones",
    "artist": "Alice in Chains",
-   "year": 1995
+   "year": 1992
   },
   {
-   "title": "Call Me A Dog",
-   "artist": "Temple of the Dog",
+   "title": "Confusion",
+   "artist": "Alice in Chains",
    "year": 1990
-  },
-  {
-   "title": "Soldier Of Love",
-   "artist": "Pearl Jam",
-   "year": 1998
   },
   {
    "title": "Pretty Noose",
@@ -574,19 +569,29 @@
    "year": 1996
   },
   {
+   "title": "Rooster",
+   "artist": "Alice in Chains",
+   "year": 1992
+  },
+  {
+   "title": "Call Me A Dog",
+   "artist": "Temple of the Dog",
+   "year": 1990
+  },
+  {
+   "title": "I Can't Remember",
+   "artist": "Alice in Chains",
+   "year": 1989
+  },
+  {
    "title": "Like a Stone",
    "artist": "Audioslave",
    "year": 2002
   },
   {
-   "title": "Wake Up",
-   "artist": "Mad Season",
-   "year": 1994
-  },
-  {
-   "title": "Brother",
+   "title": "God Am",
    "artist": "Alice in Chains",
-   "year": 1992
+   "year": 1995
   },
   {
    "title": "Head Creeps",
@@ -594,34 +599,19 @@
    "year": 1995
   },
   {
-   "title": "Do the Evolution",
-   "artist": "Pearl Jam",
-   "year": 1998
-  },
-  {
-   "title": "Touch Me I'm Sick",
-   "artist": "Mudhoney",
-   "year": 1988
-  },
-  {
-   "title": "Oceans",
-   "artist": "Pearl Jam",
-   "year": 1991
-  },
-  {
-   "title": "Teenage Whore",
-   "artist": "Hole",
-   "year": 1991
-  },
-  {
-   "title": "Real Thing",
+   "title": "Brother",
    "artist": "Alice in Chains",
-   "year": 1989
+   "year": 1992
   },
   {
-   "title": "Sifting",
-   "artist": "Nirvana",
-   "year": 1989
+   "title": "Wake Up",
+   "artist": "Mad Season",
+   "year": 1994
+  },
+  {
+   "title": "Over Now",
+   "artist": "Alice in Chains",
+   "year": 1995
   },
   {
    "title": "Sappy",
@@ -629,9 +619,19 @@
    "year": 1989
   },
   {
-   "title": "She Walks on Me",
-   "artist": "Hole",
-   "year": 1993
+   "title": "Touch Me I'm Sick",
+   "artist": "Mudhoney",
+   "year": 1988
+  },
+  {
+   "title": "Sifting",
+   "artist": "Nirvana",
+   "year": 1989
+  },
+  {
+   "title": "Real Thing",
+   "artist": "Alice in Chains",
+   "year": 1989
   },
   {
    "title": "I Don't Know Anything",
@@ -639,34 +639,14 @@
    "year": 1994
   },
   {
-   "title": "Limo Wreck",
-   "artist": "Soundgarden",
-   "year": 1994
+   "title": "Do the Evolution",
+   "artist": "Pearl Jam",
+   "year": 1998
   },
   {
-   "title": "Stain",
-   "artist": "Nirvana",
-   "year": 1989
-  },
-  {
-   "title": "Head Down",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
-   "title": "Freak",
-   "artist": "Silverchair",
-   "year": 1996
-  },
-  {
-   "title": "Mexican Seafood",
-   "artist": "Nirvana",
-   "year": 1989
-  },
-  {
-   "title": "Down in a Hole",
-   "artist": "Alice in Chains",
-   "year": 1992
+   "title": "Teenage Whore",
+   "artist": "Hole",
+   "year": 1991
   },
   {
    "title": "Put You Down",
@@ -674,24 +654,44 @@
    "year": 1990
   },
   {
-   "title": "Down",
-   "artist": "Stone Temple Pilots",
-   "year": 1999
+   "title": "Stain",
+   "artist": "Nirvana",
+   "year": 1989
   },
   {
-   "title": "Credit in the Straight World",
-   "artist": "Hole",
+   "title": "Mexican Seafood",
+   "artist": "Nirvana",
+   "year": 1989
+  },
+  {
+   "title": "Limo Wreck",
+   "artist": "Soundgarden",
    "year": 1994
   },
   {
-   "title": "Deep",
+   "title": "Oceans",
    "artist": "Pearl Jam",
    "year": 1991
   },
   {
-   "title": "One Last Breath",
-   "artist": "Creed",
-   "year": 2001
+   "title": "Head Down",
+   "artist": "Soundgarden",
+   "year": 1994
+  },
+  {
+   "title": "She Walks on Me",
+   "artist": "Hole",
+   "year": 1993
+  },
+  {
+   "title": "Freak",
+   "artist": "Silverchair",
+   "year": 1996
+  },
+  {
+   "title": "Down in a Hole",
+   "artist": "Alice in Chains",
+   "year": 1992
   },
   {
    "title": "I Know Somethin (Bout You)",
@@ -699,9 +699,29 @@
    "year": 1990
   },
   {
+   "title": "Deep",
+   "artist": "Pearl Jam",
+   "year": 1991
+  },
+  {
    "title": "Right Turn",
    "artist": "Alice in Chains",
    "year": 1992
+  },
+  {
+   "title": "Soldier Of Love",
+   "artist": "Pearl Jam",
+   "year": 1998
+  },
+  {
+   "title": "One Last Breath",
+   "artist": "Creed",
+   "year": 2001
+  },
+  {
+   "title": "Interstate Love Song",
+   "artist": "Stone Temple Pilots",
+   "year": 1994
   },
   {
    "title": "Suicidal Dream",
@@ -719,9 +739,14 @@
    "year": 1990
   },
   {
-   "title": "Interstate Love Song",
-   "artist": "Stone Temple Pilots",
+   "title": "Credit in the Straight World",
+   "artist": "Hole",
    "year": 1994
+  },
+  {
+   "title": "So Close",
+   "artist": "Alice in Chains",
+   "year": 1995
   },
   {
    "title": "Long Gone Day",
@@ -739,39 +764,14 @@
    "year": 1992
   },
   {
-   "title": "Beeswax",
-   "artist": "Nirvana",
-   "year": 1991
-  },
-  {
-   "title": "So Close",
-   "artist": "Alice in Chains",
-   "year": 1995
-  },
-  {
-   "title": "Corduroy",
-   "artist": "Pearl Jam",
-   "year": 1995
-  },
-  {
-   "title": "Tomorrow",
-   "artist": "Silverchair",
-   "year": 1994
-  },
-  {
-   "title": "Awful",
-   "artist": "Hole",
-   "year": 1991
-  },
-  {
    "title": "My Hero",
    "artist": "Foo Fighters",
    "year": 1995
   },
   {
-   "title": "Israel's Son",
-   "artist": "Silverchair",
-   "year": 1995
+   "title": "Down",
+   "artist": "Stone Temple Pilots",
+   "year": 1999
   },
   {
    "title": "Nothin' Song",
@@ -779,24 +779,24 @@
    "year": 1995
   },
   {
-   "title": "Reasons to Be Beautiful",
-   "artist": "Hole",
+   "title": "Beeswax",
+   "artist": "Nirvana",
    "year": 1991
   },
   {
-   "title": "Honey Bucket",
-   "artist": "Melvins",
-   "year": 1993
+   "title": "Tomorrow",
+   "artist": "Silverchair",
+   "year": 1994
   },
   {
-   "title": "Given to Fly",
+   "title": "Israel's Son",
+   "artist": "Silverchair",
+   "year": 1995
+  },
+  {
+   "title": "Corduroy",
    "artist": "Pearl Jam",
-   "year": 1998
-  },
-  {
-   "title": "Big Long Now",
-   "artist": "Nirvana",
-   "year": 1992
+   "year": 1995
   },
   {
    "title": "Sirens",
@@ -809,24 +809,19 @@
    "year": 1991
   },
   {
-   "title": "The Pretender",
-   "artist": "Foo Fighters",
-   "year": 2007
+   "title": "Honey Bucket",
+   "artist": "Melvins",
+   "year": 1993
   },
   {
-   "title": "Blurry",
-   "artist": "Puddle of Mudd",
-   "year": 2001
+   "title": "Awful",
+   "artist": "Hole",
+   "year": 1991
   },
   {
-   "title": "Just Breathe",
-   "artist": "Pearl Jam",
-   "year": 2009
-  },
-  {
-   "title": "Touch, Peel And Stand",
-   "artist": "Days of the New",
-   "year": 1997
+   "title": "Reasons to Be Beautiful",
+   "artist": "Hole",
+   "year": 1991
   },
   {
    "title": "I'm Above",
@@ -834,33 +829,23 @@
    "year": 1994
   },
   {
-   "title": "Freak Scene",
-   "artist": "Dinosaur Jr.",
-   "year": 1988
+   "title": "The Pretender",
+   "artist": "Foo Fighters",
+   "year": 2007
   },
   {
-   "title": "Daughter",
+   "title": "Just Breathe",
    "artist": "Pearl Jam",
-   "year": 1993
+   "year": 2009
+  },
+  {
+   "title": "Big Long Now",
+   "artist": "Nirvana",
+   "year": 1992
   },
   {
    "title": "Dam That River",
    "artist": "Alice in Chains",
-   "year": 1992
-  },
-  {
-   "title": "Shitlist",
-   "artist": "L7",
-   "year": 1992
-  },
-  {
-   "title": "Black Gives Way to Blue",
-   "artist": "Alice in Chains",
-   "year": 2009
-  },
-  {
-   "title": "Bruise Violet",
-   "artist": "Babes in Toyland",
    "year": 1992
   },
   {
@@ -869,14 +854,34 @@
    "year": 1992
   },
   {
-   "title": "What The Hell Have I",
+   "title": "Given to Fly",
+   "artist": "Pearl Jam",
+   "year": 1998
+  },
+  {
+   "title": "Freak Scene",
+   "artist": "Dinosaur Jr.",
+   "year": 1988
+  },
+  {
+   "title": "Blurry",
+   "artist": "Puddle of Mudd",
+   "year": 2001
+  },
+  {
+   "title": "Black Gives Way to Blue",
    "artist": "Alice in Chains",
+   "year": 2009
+  },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
    "year": 1993
   },
   {
-   "title": "Dying",
-   "artist": "Hole",
-   "year": 1991
+   "title": "What The Hell Have I",
+   "artist": "Alice in Chains",
+   "year": 1993
   },
   {
    "title": "Lifeless Dead",
@@ -884,12 +889,57 @@
    "year": 1994
   },
   {
+   "title": "Touch, Peel And Stand",
+   "artist": "Days of the New",
+   "year": 1997
+  },
+  {
+   "title": "Shitlist",
+   "artist": "L7",
+   "year": 1992
+  },
+  {
+   "title": "Kickstand",
+   "artist": "Soundgarden",
+   "year": 1994
+  },
+  {
+   "title": "Dying",
+   "artist": "Hole",
+   "year": 1991
+  },
+  {
+   "title": "Sour Girl",
+   "artist": "Stone Temple Pilots",
+   "year": 1999
+  },
+  {
+   "title": "Bruise Violet",
+   "artist": "Babes in Toyland",
+   "year": 1992
+  },
+  {
    "title": "Vasoline",
    "artist": "Stone Temple Pilots",
    "year": 1994
   },
   {
-   "title": "Kickstand",
+   "title": "Nothingman",
+   "artist": "Pearl Jam",
+   "year": 1994
+  },
+  {
+   "title": "The Man Who Sold the World",
+   "artist": "Nirvana",
+   "year": 1994
+  },
+  {
+   "title": "Outshined",
+   "artist": "Soundgarden",
+   "year": 1991
+  },
+  {
+   "title": "Fresh Tendrils",
    "artist": "Soundgarden",
    "year": 1994
   },
@@ -899,59 +949,9 @@
    "year": 1996
   },
   {
-   "title": "Fine Again",
-   "artist": "Seether",
-   "year": 2002
-  },
-  {
-   "title": "Get Born Again",
+   "title": "Your Decision",
    "artist": "Alice in Chains",
-   "year": 1999
-  },
-  {
-   "title": "The Man Who Sold the World",
-   "artist": "Nirvana",
-   "year": 1994
-  },
-  {
-   "title": "Fresh Tendrils",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
-   "title": "Sour Girl",
-   "artist": "Stone Temple Pilots",
-   "year": 1999
-  },
-  {
-   "title": "Outshined",
-   "artist": "Soundgarden",
-   "year": 1991
-  },
-  {
-   "title": "Adhesive",
-   "artist": "Stone Temple Pilots",
-   "year": 1996
-  },
-  {
-   "title": "Like Suicide",
-   "artist": "Soundgarden",
-   "year": 1994
-  },
-  {
-   "title": "Four Walled World",
-   "artist": "Temple of the Dog",
-   "year": 1990
-  },
-  {
-   "title": "Nothingman",
-   "artist": "Pearl Jam",
-   "year": 1994
-  },
-  {
-   "title": "Sweet Young Thing Ain't Sweet No More",
-   "artist": "Mudhoney",
-   "year": 1988
+   "year": 2009
   },
   {
    "title": "Pushin' Forward Back",
@@ -959,39 +959,9 @@
    "year": 1990
   },
   {
-   "title": "You",
-   "artist": "Candlebox",
-   "year": 1992
-  },
-  {
-   "title": "X-Ray Mind",
-   "artist": "Mad Season",
-   "year": 1995
-  },
-  {
-   "title": "Hit So Hard",
-   "artist": "Hole",
-   "year": 1998
-  },
-  {
-   "title": "Immortality",
-   "artist": "Pearl Jam",
+   "title": "Like Suicide",
+   "artist": "Soundgarden",
    "year": 1994
-  },
-  {
-   "title": "Hollow",
-   "artist": "Alice in Chains",
-   "year": 2013
-  },
-  {
-   "title": "Your Decision",
-   "artist": "Alice in Chains",
-   "year": 2009
-  },
-  {
-   "title": "Wicked Garden",
-   "artist": "Stone Temple Pilots",
-   "year": 1991
   },
   {
    "title": "Rusty Cage",
@@ -999,9 +969,39 @@
    "year": 1991
   },
   {
+   "title": "X-Ray Mind",
+   "artist": "Mad Season",
+   "year": 1995
+  },
+  {
+   "title": "Immortality",
+   "artist": "Pearl Jam",
+   "year": 1994
+  },
+  {
+   "title": "Off He Goes",
+   "artist": "Pearl Jam",
+   "year": 1996
+  },
+  {
+   "title": "Get Born Again",
+   "artist": "Alice in Chains",
+   "year": 1999
+  },
+  {
+   "title": "Adhesive",
+   "artist": "Stone Temple Pilots",
+   "year": 1996
+  },
+  {
    "title": "Reach Down",
    "artist": "Temple of the Dog",
    "year": 1990
+  },
+  {
+   "title": "I Am Mine",
+   "artist": "Pearl Jam",
+   "year": 2001
   }
  ]
 }
