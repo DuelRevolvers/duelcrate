@@ -415,6 +415,21 @@
   .tq-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
   .tq-num{font-family:var(--display);color:var(--bulb);font-size:15px}
   .tq-head .spacer{flex:1}
+  /* cards you can reorder: ↑ ↓ buttons, or drag by the header */
+  .tq-card.sortable{position:relative}
+  .tq-card.sortable .tq-head{cursor:grab}
+  .tq-card.sortable .tq-head button{cursor:pointer}
+  .tq-head .slot-btn:disabled{opacity:.35;cursor:default}
+  .tq-grip{color:#5D4F86;font-size:16px;line-height:1;user-select:none}
+  .tq-card.sortable .tq-head:hover .tq-grip{color:var(--bulb)}
+  .tq-card.dragging{opacity:.4;border-color:var(--bulb)}
+  .tq-card.drop-before::before,
+  .tq-card.drop-after::after{
+    content:'';position:absolute;left:-3px;right:-3px;height:4px;
+    background:var(--bulb);border-radius:3px;pointer-events:none;
+  }
+  .tq-card.drop-before::before{top:-11px}
+  .tq-card.drop-after::after{bottom:-11px}
   .tq-q{
     width:100%;padding:11px 13px;font-size:16px;font-family:var(--body);resize:vertical;
     background:#150E2D;border:2px solid #3A2A72;border-radius:10px;color:var(--ink);margin-bottom:10px;
@@ -4483,6 +4498,85 @@
     return b;
   }
 
+  /* ---- reorder editor cards ----
+     sectionTools(head, card, arr, i, redraw) adds a grip, a spacer and
+     ↑ ↓ buttons to a card's header (call it before adding ✕), and lets
+     you drag the card by its header onto another card in the same list. */
+  var secDrag = null;   /* { arr, from } while a card is being dragged */
+  function secMove(arr, from, to, redraw){
+    if(to < 0 || to >= arr.length || to === from) return;
+    arr.splice(to, 0, arr.splice(from, 1)[0]);
+    touch(); redraw();
+  }
+  function secClearMarks(list){
+    if(!list) return;
+    list.querySelectorAll('.drop-before, .drop-after').forEach(function(el){
+      el.classList.remove('drop-before', 'drop-after');
+    });
+  }
+  function sectionTools(head, card, arr, i, redraw){
+    card.classList.add('sortable');
+    var grip = document.createElement('span');
+    grip.className = 'tq-grip'; grip.textContent = '⠿';
+    grip.setAttribute('aria-hidden', 'true');
+    head.insertBefore(grip, head.firstChild);
+    head.title = 'Drag to reorder';
+    if(!head.querySelector('.spacer')){
+      var sp = document.createElement('span'); sp.className = 'spacer';
+      head.appendChild(sp);
+    }
+    var up = toolBtn('↑', function(){ secMove(arr, i, i - 1, redraw); });
+    var dn = toolBtn('↓', function(){ secMove(arr, i, i + 1, redraw); });
+    up.title = 'Move up'; dn.title = 'Move down';
+    up.disabled = i === 0; dn.disabled = i === arr.length - 1;
+    head.appendChild(up); head.appendChild(dn);
+
+    /* only the header starts a drag, so the fields inside still select text */
+    card.addEventListener('pointerdown', function(ev){
+      card.draggable = head.contains(ev.target) &&
+        !ev.target.closest('button, input, textarea, select, label');
+    });
+    card.addEventListener('dragstart', function(ev){
+      if(!card.draggable) return;
+      secDrag = { arr: arr, from: i };
+      card.classList.add('dragging');
+      if(ev.dataTransfer){
+        ev.dataTransfer.effectAllowed = 'move';
+        try{ ev.dataTransfer.setData('text/plain', ''); }catch(e){}
+        /* drag just the header bar, not the whole (often tall) card */
+        var r = head.getBoundingClientRect();
+        try{ ev.dataTransfer.setDragImage(head, ev.clientX - r.left, ev.clientY - r.top); }catch(e){}
+      }
+    });
+    card.addEventListener('dragend', function(){
+      secDrag = null; card.draggable = false;
+      card.classList.remove('dragging');
+      secClearMarks(card.parentNode);
+    });
+    function dropAfter(ev){
+      var box = card.getBoundingClientRect();
+      return ev.clientY - box.top > box.height / 2;
+    }
+    card.addEventListener('dragover', function(ev){
+      if(!secDrag || secDrag.arr !== arr) return;
+      ev.preventDefault();
+      if(ev.dataTransfer) ev.dataTransfer.dropEffect = 'move';
+      var cls = dropAfter(ev) ? 'drop-after' : 'drop-before';
+      if(card.classList.contains(cls)) return;
+      secClearMarks(card.parentNode);
+      if(secDrag.from !== i) card.classList.add(cls);
+    });
+    card.addEventListener('drop', function(ev){
+      if(!secDrag || secDrag.arr !== arr) return;
+      ev.preventDefault();   /* also stops a field inside from taking the drop as text */
+      var from = secDrag.from, to = i + (dropAfter(ev) ? 1 : 0);
+      if(from < to) to--;    /* it left a gap behind it */
+      secDrag = null;
+      secClearMarks(card.parentNode);
+      secMove(arr, from, to, redraw);
+    });
+  }
+
   /* ============ Jeopardy editor ============ */
   function renderJeopardyEditor(g, wrap){
     var bar = editorHeader(g, wrap);
@@ -4680,6 +4774,7 @@
         var num = document.createElement('span'); num.className = 'tq-num';
         num.textContent = 'Survey ' + (qi+1);
         head.appendChild(num);
+        sectionTools(head, card, d.questions, qi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one survey'); return; }
           if(q.img) DC.imgDelete(q.img);
@@ -4751,6 +4846,7 @@
         var num = document.createElement('span'); num.className = 'tq-num';
         num.textContent = 'Question ' + (qi+1);
         head.appendChild(num);
+        sectionTools(head, card, d.questions, qi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one question'); return; }
           if(q.img) DC.imgDelete(q.img);
@@ -5071,6 +5167,7 @@
         var num = document.createElement('span'); num.className = 'tq-num';
         num.textContent = 'Puzzle ' + (pi+1);
         head.appendChild(num);
+        sectionTools(head, card, d.puzzles, pi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.puzzles.length === 1){ DC.toast('Keep at least one puzzle'); return; }
           if(p.img) DC.imgDelete(p.img);
@@ -5699,6 +5796,7 @@
         var num = document.createElement('span'); num.className = 'tq-num';
         num.textContent = 'Prompt ' + (pi+1);
         head.appendChild(num);
+        sectionTools(head, card, d.prompts, pi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.prompts.length === 1){ DC.toast('Keep at least one prompt'); return; }
           if(p.img) DC.imgDelete(p.img);
@@ -5836,16 +5934,7 @@
         num.textContent = 'Q'+(qi+1);
         var sp = document.createElement('span'); sp.className = 'spacer';
         head.appendChild(num); head.appendChild(sp);
-        head.appendChild(toolBtn('↑', function(){
-          if(qi === 0) return;
-          d.questions.splice(qi-1, 0, d.questions.splice(qi,1)[0]);
-          touch(); drawQuestions();
-        }));
-        head.appendChild(toolBtn('↓', function(){
-          if(qi === d.questions.length-1) return;
-          d.questions.splice(qi+1, 0, d.questions.splice(qi,1)[0]);
-          touch(); drawQuestions();
-        }));
+        sectionTools(head, card, d.questions, qi, drawQuestions);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one question'); return; }
           if(q.img) DC.imgDelete(q.img);
