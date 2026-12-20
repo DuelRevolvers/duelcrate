@@ -18,6 +18,8 @@ DuelCrate is a Jackbox-style party game platform that runs entirely in the brows
 - **Bulk import from a text file** — write a whole game in Notepad and load it in one go. Every editor has an **⬆ Import questions** button and a **⬇ Template** button that hands you a pre-formatted, commented sheet for that exact style. See [Building a game from a text file](#building-a-game-from-a-text-file)
 - **Question images** — add a picture to any question in any game style
 - **Reorder questions** — in Trivia, Feud Survey, Closest Wins, Wheel Puzzle and Punchline Showdown, move a question, survey, puzzle or prompt with the **↑** and **↓** buttons on its card, or drag the card by its header
+- **Undo** — every editor has an **↶ Undo** button that steps back one change at a time, including deleted cards and images. A pause in typing ends one step.
+- **Delete Jeopardy categories and rows** — click the **✕** above a category or to the right of a row. A board keeps at least two of each.
 - **Daily Doubles** — mark any Jeopardy clue as a surprise 2× value
 - **No negative points** — an optional Jeopardy setting so a wrong buzz-in and a missed Final Jeopardy cost nothing, and nobody ever goes backwards
 - **Final Jeopardy** — players wager points and type answers on their phones; the host judges each one

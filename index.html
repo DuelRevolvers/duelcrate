@@ -389,6 +389,7 @@
   /* ---------- jeopardy board editor ---------- */
   .jb-grid{display:grid;gap:8px;width:100%}
   .jb-corner{}
+  .jb-grid .jb-del{justify-self:center;align-self:center;padding:2px 8px;font-size:12px;line-height:1.4}
   .jb-cat{
     padding:10px 8px;font-size:14px;font-weight:700;text-align:center;font-family:var(--body);
     background:var(--stage-3);border:2px solid #3A2A72;border-radius:10px;color:var(--ink);
@@ -3210,13 +3211,13 @@
       if(!f) return;
       saveQuestionImage(f).then(function(id){
         var old = getId();
-        if(old) DC.imgDelete(old);
+        edImgDel(old);
         setId(id); refresh();
       }).catch(imgErrToast);
     });
     rm.addEventListener('click', function(){
       var id = getId();
-      if(id) DC.imgDelete(id);
+      edImgDel(id);
       setId(null); refresh();
     });
     refresh();
@@ -3451,6 +3452,7 @@
   var elCreateInner= document.getElementById('create-inner');
 
   function showCreateView(v){
+    if(v !== 'editor') imgFlush();
     createView = v;
     elListView.hidden = v !== 'list';
     elTypeView.hidden = v !== 'type';
@@ -3485,7 +3487,75 @@
         setTimeout(function(){ savedNoteEl && savedNoteEl.classList.remove('flash'); }, 900);
       }
     }, 350);
+    clearTimeout(undoTimer);
+    undoTimer = setTimeout(undoCommit, 700);
   }
+
+  /* ---- editor undo ----
+     undoStack holds snapshots of the game being edited. Typing groups into
+     one step once it pauses; each editor button press is its own step.
+     Images that a change drops wait in imgDrop until you leave the editor,
+     so Undo can bring them back. */
+  var undoStack = [], undoBase = null, undoTimer = null, undoBtn = null;
+  var imgDrop = { gid:null, ids:[] };
+  function undoSnap(g){
+    var o = {};
+    Object.keys(g).forEach(function(k){ if(k !== 'updated') o[k] = g[k]; });
+    return JSON.stringify(o);
+  }
+  function undoSync(){
+    if(undoBtn) undoBtn.disabled = !undoStack.length;
+  }
+  function undoReset(g){
+    clearTimeout(undoTimer); undoTimer = null;
+    undoStack = []; undoBase = g ? undoSnap(g) : null;
+    undoSync();
+  }
+  function undoCommit(){
+    clearTimeout(undoTimer); undoTimer = null;
+    var g = findGame(editingId);
+    if(!g || undoBase === null) return;
+    var now = undoSnap(g);
+    if(now === undoBase) return;
+    undoStack.push(undoBase);
+    if(undoStack.length > 80) undoStack.shift();
+    undoBase = now;
+    undoSync();
+  }
+  function undoLast(){
+    undoCommit();
+    var g = findGame(editingId);
+    if(!g || !undoStack.length) return;
+    var prev = JSON.parse(undoStack.pop());
+    var had = collectImgIds(g);
+    Object.keys(g).forEach(function(k){ if(k !== 'updated') delete g[k]; });
+    Object.keys(prev).forEach(function(k){ g[k] = prev[k]; });
+    var keep = collectImgIds(g);
+    had.forEach(function(id){ if(keep.indexOf(id) < 0) edImgDel(id); });
+    var y = window.scrollY;
+    elEditor.innerHTML = '';
+    GAME_TYPES[g.type].renderEditor(g, elEditor);
+    window.scrollTo(0, y);
+    touch();
+    clearTimeout(undoTimer); undoTimer = null;
+    undoBase = undoSnap(g);
+    undoSync();
+  }
+  /* editor image deletes go through here instead of DC.imgDelete */
+  function edImgDel(id){
+    if(!id) return;
+    if(!editingId){ DC.imgDelete(id); return; }
+    if(imgDrop.gid !== editingId){ imgFlush(); imgDrop.gid = editingId; }
+    imgDrop.ids.push(id);
+  }
+  function imgFlush(){
+    if(!imgDrop.ids.length) return;
+    var g = imgDrop.gid && findGame(imgDrop.gid);
+    var keep = g ? collectImgIds(g) : [];
+    imgDrop.ids.forEach(function(id){ if(keep.indexOf(id) < 0) DC.imgDelete(id); });
+    imgDrop = { gid:null, ids:[] };
+  }
+  window.addEventListener('pagehide', imgFlush);
 
   /* ---- type chooser ---- */
   (function buildTypeCards(){
@@ -3594,10 +3664,12 @@
   }
 
   function openEditor(id){
+    imgFlush();
     editingId = id;
     var g = findGame(id);
     elEditor.innerHTML = '';
     GAME_TYPES[g.type].renderEditor(g, elEditor);
+    undoReset(g);
     showCreateView('editor');
   }
 
@@ -3718,6 +3790,10 @@
     wrap.appendChild(mpRow);
     var bar = document.createElement('div'); bar.className = 'ed-toolbar';
     wrap.appendChild(bar);
+    undoBtn = toolBtn('↶ Undo', undoLast);
+    undoBtn.title = 'Undo the last change';
+    undoBtn.disabled = !undoStack.length;
+    bar.appendChild(undoBtn);
     savedNoteEl = document.createElement('span');
     savedNoteEl.className = 'saved-note'; savedNoteEl.textContent = 'Autosaves as you type';
     return bar;
@@ -4494,7 +4570,11 @@
   function toolBtn(label, fn){
     var b = document.createElement('button');
     b.className = 'slot-btn'; b.textContent = label;
-    b.addEventListener('click', fn);
+    b.addEventListener('click', function(ev){
+      undoCommit();   /* typing so far is its own undo step */
+      fn.call(this, ev);
+      undoCommit();
+    });
     return b;
   }
 
@@ -4505,8 +4585,9 @@
   var secDrag = null;   /* { arr, from } while a card is being dragged */
   function secMove(arr, from, to, redraw){
     if(to < 0 || to >= arr.length || to === from) return;
+    undoCommit();
     arr.splice(to, 0, arr.splice(from, 1)[0]);
-    touch(); redraw();
+    touch(); undoCommit(); redraw();
   }
   function secClearMarks(list){
     if(!list) return;
@@ -4591,25 +4672,10 @@
       d.categories.push({ name:'Category '+(d.categories.length+1), clues:clues });
       touch(); drawBoard();
     }));
-    bar.appendChild(toolBtn('− Category', function(){
-      if(d.categories.length <= 2){ DC.toast('Keep at least two categories'); return; }
-      var gone = d.categories.pop();
-      gone.clues.forEach(function(cl){ if(cl.img) DC.imgDelete(cl.img); });
-      touch(); drawBoard();
-    }));
     bar.appendChild(toolBtn('+ Row', function(){
       if(d.values.length >= 6){ DC.toast('Six rows max'); return; }
       d.values.push((d.values[d.values.length-1]||0) + (d.values[1]-d.values[0] || 100));
       d.categories.forEach(function(c){ c.clues.push({q:'',a:'',dbl:false,img:null}); });
-      touch(); drawBoard();
-    }));
-    bar.appendChild(toolBtn('− Row', function(){
-      if(d.values.length <= 2){ DC.toast('Keep at least two rows'); return; }
-      d.values.pop();
-      d.categories.forEach(function(c){
-        var cl = c.clues.pop();
-        if(cl && cl.img) DC.imgDelete(cl.img);
-      });
       touch(); drawBoard();
     }));
     bulkControls(g, bar);
@@ -4618,7 +4684,7 @@
     var grid = document.createElement('div'); grid.className = 'jb-grid';
     wrap.appendChild(grid);
     var hint = document.createElement('p'); hint.className = 'jb-hint';
-    hint.textContent = 'Click a point value to write its clue. Gold cells are done, a magenta border marks a Daily Double (2\u00D7 points), and \uD83D\uDCF7 means the clue has an image. Point values on the left are editable.';
+    hint.textContent = 'Click a point value to write its clue. Gold cells are done, a magenta border marks a Daily Double (2\u00D7 points), and \uD83D\uDCF7 means the clue has an image. Point values on the left are editable. \u2715 above a column or right of a row deletes it.';
     wrap.appendChild(hint);
 
     /* scoring rules */
@@ -4664,9 +4730,37 @@
     fs.appendChild(fnote);
     wrap.appendChild(fs);
 
+    function delCategory(ci){
+      if(d.categories.length <= 2){ DC.toast('Keep at least two categories'); return; }
+      d.categories.splice(ci, 1)[0].clues.forEach(function(cl){ edImgDel(cl.img); });
+      touch(); drawBoard();
+    }
+    function delRow(ri){
+      if(d.values.length <= 2){ DC.toast('Keep at least two rows'); return; }
+      d.values.splice(ri, 1);
+      d.categories.forEach(function(c){
+        var cl = c.clues.splice(ri, 1)[0];
+        if(cl) edImgDel(cl.img);
+      });
+      touch(); drawBoard();
+    }
+    function delBtn(label, fn){
+      var b = toolBtn('✕', fn);
+      b.className += ' jb-del'; b.title = label;
+      b.setAttribute('aria-label', label);
+      return b;
+    }
+    function gap(){ return document.createElement('div'); }
+
     function drawBoard(){
       grid.innerHTML = '';
-      grid.style.gridTemplateColumns = '64px repeat('+d.categories.length+', 1fr)';
+      grid.style.gridTemplateColumns = '64px repeat('+d.categories.length+', 1fr) 34px';
+      /* ✕ above each column */
+      grid.appendChild(gap());
+      d.categories.forEach(function(cat, ci){
+        grid.appendChild(delBtn('Delete this category', function(){ delCategory(ci); }));
+      });
+      grid.appendChild(gap());
       grid.appendChild(Object.assign(document.createElement('div'),{className:'jb-corner'}));
       d.categories.forEach(function(cat){
         var inp = document.createElement('input');
@@ -4674,6 +4768,7 @@
         inp.addEventListener('input', function(){ cat.name = this.value; touch(); });
         grid.appendChild(inp);
       });
+      grid.appendChild(gap());
       d.values.forEach(function(v, ri){
         var vin = document.createElement('input');
         vin.className = 'jb-val'; vin.type = 'text'; vin.inputMode = 'numeric';
@@ -4690,6 +4785,8 @@
           cell.addEventListener('click', function(){ openCellModal(g, ci, ri, cell); });
           grid.appendChild(cell);
         });
+        /* ✕ right of each row */
+        grid.appendChild(delBtn('Delete this row', function(){ delRow(ri); }));
       });
     }
     drawBoard();
@@ -4777,7 +4874,7 @@
         sectionTools(head, card, d.questions, qi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one survey'); return; }
-          if(q.img) DC.imgDelete(q.img);
+          if(q.img) edImgDel(q.img);
           d.questions.splice(qi,1); touch(); draw();
         }));
         card.appendChild(head);
@@ -4849,7 +4946,7 @@
         sectionTools(head, card, d.questions, qi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one question'); return; }
-          if(q.img) DC.imgDelete(q.img);
+          if(q.img) edImgDel(q.img);
           d.questions.splice(qi,1); touch(); draw();
         }));
         card.appendChild(head);
@@ -5170,7 +5267,7 @@
         sectionTools(head, card, d.puzzles, pi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.puzzles.length === 1){ DC.toast('Keep at least one puzzle'); return; }
-          if(p.img) DC.imgDelete(p.img);
+          if(p.img) edImgDel(p.img);
           d.puzzles.splice(pi,1); touch(); draw();
         }));
         card.appendChild(head);
@@ -5692,7 +5789,7 @@
         }));
         head.appendChild(toolBtn('✕', function(){
           if(d.evidence.length <= 6){ DC.toast('Keep at least six cards'); return; }
-          if(c.img) DC.imgDelete(c.img);
+          if(c.img) edImgDel(c.img);
           d.evidence.splice(ci, 1); touch(); draw();
           deckNote.textContent = deckAdvice();
         }));
@@ -5799,7 +5896,7 @@
         sectionTools(head, card, d.prompts, pi, draw);
         head.appendChild(toolBtn('✕', function(){
           if(d.prompts.length === 1){ DC.toast('Keep at least one prompt'); return; }
-          if(p.img) DC.imgDelete(p.img);
+          if(p.img) edImgDel(p.img);
           d.prompts.splice(pi,1); touch(); draw();
         }));
         card.appendChild(head);
@@ -5889,7 +5986,7 @@
     cl.a = document.getElementById('modal-answer').value;
     cl.dbl = document.getElementById('modal-dd').checked;
     if(modalCtx.pending !== modalCtx.orig){
-      if(modalCtx.orig) DC.imgDelete(modalCtx.orig);
+      if(modalCtx.orig) edImgDel(modalCtx.orig);
       cl.img = modalCtx.pending;
     }
     modalCtx.committed = true;
@@ -5901,7 +5998,7 @@
     var cl = modalCtx.g.data.categories[modalCtx.ci].clues[modalCtx.ri];
     cl.q = ''; cl.a = ''; cl.dbl = false;
     if(modalCtx.pending && modalCtx.pending !== modalCtx.orig) DC.imgDelete(modalCtx.pending);
-    if(modalCtx.orig) DC.imgDelete(modalCtx.orig);
+    if(modalCtx.orig) edImgDel(modalCtx.orig);
     cl.img = null;
     modalCtx.committed = true;
     decorateCell(modalCtx.cellEl, cl, modalCtx.g.data.values[modalCtx.ri]);
@@ -5937,7 +6034,7 @@
         sectionTools(head, card, d.questions, qi, drawQuestions);
         head.appendChild(toolBtn('✕', function(){
           if(d.questions.length === 1){ DC.toast('Keep at least one question'); return; }
-          if(q.img) DC.imgDelete(q.img);
+          if(q.img) edImgDel(q.img);
           d.questions.splice(qi,1); touch(); drawQuestions();
         }));
         card.appendChild(head);
