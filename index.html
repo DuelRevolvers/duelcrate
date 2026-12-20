@@ -5975,7 +5975,7 @@
     modal.hidden = true; modalCtx = null;
   }
   document.getElementById('modal-cancel').addEventListener('click', closeModal);
-  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  /* no close on a backdrop click: a text drag that ends outside the box would lose the clue */
   document.addEventListener('keydown', function(e){
     if(e.key === 'Escape' && !modal.hidden) closeModal();
   });
